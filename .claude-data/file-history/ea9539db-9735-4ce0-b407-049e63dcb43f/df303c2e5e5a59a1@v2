@@ -1,0 +1,15 @@
+# Copier en .env et remplir. .env est ignoré par git.
+
+# --- Haloscan (analyse SEO) ---
+# NB: le serveur MCP haloscan lit sa clé depuis sa propre config (~/.claude.json
+# > projects > /workspaces/Hs > mcpServers > haloscan > env > HALOSCAN_API_KEY),
+# PAS depuis ce .env. Cette variable sert aux scripts locaux éventuels.
+HALOSCAN_API_KEY=
+
+# --- Déploiement Vercel (API) ---
+VERCEL_TOKEN=
+VERCEL_TEAM_ID=
+
+# --- Analytics / mesure ---
+PLAUSIBLE_DOMAIN=
+GSC_PROPERTY=

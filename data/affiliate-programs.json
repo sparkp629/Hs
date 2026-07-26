@@ -1,0 +1,17 @@
+{
+  "_comment": "Registre des programmes d'affiliation. Rempli au fil de l'analyse par niche. La divulgation d'affiliation + mentions légales + RGPD sont obligatoires (FR/UE).",
+  "programs": [
+    {
+      "niche": "",
+      "network": "",
+      "advertiser": "",
+      "commission_rate": "",
+      "avg_order_value_eur": null,
+      "cookie_days": null,
+      "tracking_id": "",
+      "signup_url": "",
+      "status": "prospection",
+      "notes": ""
+    }
+  ]
+}

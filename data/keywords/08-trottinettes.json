@@ -1,0 +1,14 @@
+{
+  "niche": "Trottinettes électriques + pièces détachées",
+  "tier": "A (rétrogradée après analyse)",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview trottinette électrique + match pièce détachée trottinette)",
+  "verdict_strategique": "Downgrade. L'hypothèse 'pièces = inefficience' (valable pour l'auto) ÉCHOUE : head produit 100% verrouillé par le retail (Decathlon 150, Fnac 83, Amazon 76, Boulanger, Auchan, Cdiscount) + pièces détachées à volume NUL (traîne par marque Wegoboard/Kugoo/Xiaomi M365 entièrement en NA, filtered_result_volume 0).",
+  "raison_echec_vs_auto": "L'auto a un parc installé énorme + requêtes prix/how-to à VRAI volume. La trottinette est trop jeune/fragmentée : chaque modèle génère trop peu de recherches.",
+  "volume_head": {"trottinette électrique": 23700, "tout terrain": 12067, "xiaomi": 2500, "adulte": 1100},
+  "sliver_residuel": "How-to réparation (changer pneu/batterie trottinette xiaomi) — volume faible.",
+  "concurrents_serp": ["decathlon.fr(150)", "fnac.com(83)", "amazon.fr(76)", "boulanger.com(60)", "auchan.fr(54)", "cdiscount(35)", "wee-bot.com(33)"],
+  "recommandation": "Pas de site dédié.",
+  "decision": "DOWNGRADE",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

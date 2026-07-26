@@ -1,0 +1,17 @@
+{
+  "name": "AquaGuide",
+  "niche": "Aquariophilie eau douce",
+  "domain": "https://aquaguide.example",
+  "locale": "fr-FR",
+  "tagline": "Guides d'aquariophilie eau douce pour débutants",
+  "description": "Conseils clairs pour démarrer et entretenir votre aquarium d'eau douce : poissons, matériel, paramètres de l'eau.",
+  "affiliate": {
+    "amazon_tag": "TODO-amazon-tag",
+    "disclosure": "Certains liens sont des liens d'affiliation : un achat via ces liens peut nous rémunérer, sans surcoût pour vous."
+  },
+  "legal": {
+    "editeur": "TODO — Nom / société",
+    "contact": "TODO@aquaguide.example",
+    "hebergeur": "Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA"
+  }
+}

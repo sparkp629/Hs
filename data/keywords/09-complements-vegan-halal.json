@@ -1,0 +1,23 @@
+{
+  "niche": "Compléments alimentaires vegan/halal",
+  "tier": "B (rétrogradée après analyse)",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview protéine vegan + match complément alimentaire halal + match whey halal)",
+  "verdict_strategique": "Downgrade. Hypothèse halal RÉFUTÉE par la donnée : aucune demande d'achat. Vegan = money mais imprenable (YMYL + Decathlon/DTC).",
+  "angle_halal_refute": {
+    "complément alimentaire halal": "3 résultats, volume nul",
+    "whey halal": "31 résultats, filtered_result_volume 0",
+    "nature_intention": "RELIGIEUSE/INFORMATIONNELLE (whey halal ou haram, is whey halal hanafi/islamqa) — permissibilité, PAS achat.",
+    "conclusion": "Pas de demande commerciale halal."
+  },
+  "angle_vegan": {
+    "cpc": 3.20, "competition": 1,
+    "blocage": "YMYL santé + Decathlon score 201 + DTC (MyProtein, Nutripure, nu3, EAFit, Alter Nutrition, Darwin)",
+    "signaux": ["meilleur protéine vegan (191)", "protéine (3800)", "protéine végétale (600)"]
+  },
+  "micro_sliver": "Capter trafic info 'la whey est-elle halal ?' → recommander whey certifiée halal en affiliation. Volume non mesuré, trop mince pour site dédié.",
+  "concurrents_serp": ["decathlon.fr(201)", "alter-nutrition.com(60)", "nutripure.fr(46)", "myprotein.com(31)", "nu3.fr(24)", "eafit.com(20)"],
+  "recommandation": "Pas de site dédié.",
+  "decision": "DOWNGRADE",
+  "credits_utilises": {"creditKeyword_approx": 5}
+}

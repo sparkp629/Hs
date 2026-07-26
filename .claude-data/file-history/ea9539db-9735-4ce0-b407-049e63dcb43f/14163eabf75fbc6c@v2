@@ -1,0 +1,11 @@
+{
+  "niche": "Soin barbe / cosmétiques homme",
+  "tier": "B (rétrogradée)",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview huile de barbe + match entretien barbe)",
+  "verdict_strategique": "Downgrade. Hyper-concurrentiel (Aroma-Zone 132, Amazon 105, Carrefour, DTC Big Moustache), KGR 159. Requête la plus forte anti-commerciale (huile barbe maison 260 = DIY). How-to à volume nul. Tendance en déclin (pic barbe 2018-2020).",
+  "concurrents_serp": ["aroma-zone.com(132)", "amazon.fr(105)", "cavabarber.fr(67)", "carrefour.fr(60)", "sapiens.co(37)"],
+  "recommandation": "Pas de site dédié.",
+  "decision": "DOWNGRADE",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

@@ -1,0 +1,174 @@
+{
+  "audit_id": "aquaguide-content-seo-evidence-2026-07-25",
+  "site": "AquaGuide",
+  "niche": "Aquariophilie eau douce débutant",
+  "method": "Chaque preuve associe une donnée SEO issue d'un fichier JSON à un élément de contenu réellement rendu. Les numéros de ligne sont indexés à partir de 1.",
+  "seo_dataset": {
+    "file": "data/keywords/04-animalerie.json",
+    "analysis_date_line": 4,
+    "source_line": 5,
+    "source_value": "Haloscan (overview aquariophilie + match aquarium + match terrarium)"
+  },
+  "rendering_contract": {
+    "metadata_source": { "file": "apps/aquariophilie/app/[slug]/page.tsx", "line": 18, "proof": "Le title et la meta description sont construits depuis article.title et article.description." },
+    "h1_source": { "file": "apps/aquariophilie/app/[slug]/page.tsx", "line": 33, "proof": "Le H1 rendu reprend article.title." },
+    "article_body_source": { "file": "apps/aquariophilie/app/[slug]/page.tsx", "line": 39, "proof": "Le Markdown contenant les H2 et les réponses est rendu dans la page." },
+    "commercial_cta_source": { "file": "apps/aquariophilie/app/[slug]/page.tsx", "line": 40, "proof": "Le CTA marchand est placé après la réponse éditoriale." },
+    "structured_data_source": { "file": "apps/aquariophilie/lib/seo.ts", "lines": [26, 36], "proof": "Schema.org Article reprend headline, description et dateModified." }
+  },
+  "evidence": [
+    {
+      "id": "SEO-AQUA-001",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 10, "value": "poisson eau douce aquarium (4909)", "metric": { "search_volume": 4909 } },
+      "search_intent": "Choisir des poissons d'eau douce adaptés à un aquarium de débutant.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 2, "value": "Poissons d'eau douce pour débuter : le top des espèces faciles" },
+        { "element": "meta_description", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 3, "value": "Espèces robustes, paisibles et faciles, avec volume et température conseillés." },
+        { "element": "h2", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 10, "value": "Les critères d'un bon poisson de débutant" },
+        { "element": "h2", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 17, "value": "Le top des espèces faciles" },
+        { "element": "h2", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 30, "value": "Combien de poissons ? La règle du volume" }
+      ],
+      "coverage": { "score": 1, "status": "complete", "reason": "La page répond au choix d'espèce, au volume, à la température, au nombre et à la cohabitation." },
+      "funnel": { "stage": "middle", "next_action": "Découvrir les contraintes puis consulter l'équipement adapté." }
+    },
+    {
+      "id": "SEO-AQUA-002",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 10, "value": "quel poisson pour débuter", "metric": { "search_volume": null } },
+      "search_intent": "Obtenir une recommandation simple et sûre pour un premier peuplement.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 2, "value": "Poissons d'eau douce pour débuter" },
+        { "element": "answer_constraint", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 15, "value": "Adapté au volume de votre bac." },
+        { "element": "h2", "file": "apps/aquariophilie/content/poissons-eau-douce-debutant.md", "line": 34, "value": "Cohabitation : éviter les erreurs" },
+        { "element": "homepage_entry_cta", "file": "apps/aquariophilie/app/page.tsx", "line": 19, "value": "Je choisis mes poissons — Découvrir" }
+      ],
+      "coverage": { "score": 0.95, "status": "complete", "reason": "L'accès homepage et l'article répondent ensemble à la recommandation et aux contraintes." },
+      "funnel": { "stage": "top", "next_action": "Lire le guide espèce avant toute proposition commerciale." }
+    },
+    {
+      "id": "SEO-AQUA-003",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 10, "value": "comment débuter en aquariophilie", "metric": { "search_volume": null } },
+      "search_intent": "Suivre l'ordre de mise en route d'un premier aquarium.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/demarrer-premier-aquarium.md", "line": 2, "value": "Comment démarrer son premier aquarium, étape par étape" },
+        { "element": "meta_description", "file": "apps/aquariophilie/content/demarrer-premier-aquarium.md", "line": 3, "value": "De la mise en eau au premier poisson, sans erreur de débutant." },
+        { "element": "h2_sequence", "file": "apps/aquariophilie/content/demarrer-premier-aquarium.md", "lines": [10, 34], "value": "Six étapes, de l'emplacement à l'entretien de routine." },
+        { "element": "homepage_primary_cta", "file": "apps/aquariophilie/app/page.tsx", "line": 13, "value": "Démarrer mon aquarium" },
+        { "element": "homepage_path", "file": "apps/aquariophilie/app/page.tsx", "line": 18, "value": "Je me lance — Volume, emplacement, cycle" }
+      ],
+      "coverage": { "score": 1, "status": "complete", "reason": "La promesse, l'accès et les six étapes correspondent directement à l'intention how-to." },
+      "funnel": { "stage": "top", "next_action": "Démarrer le guide puis recevoir la checklist." }
+    },
+    {
+      "id": "SEO-AQUA-004",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 13, "value": "comment cycler un aquarium", "metric": { "search_volume": null } },
+      "search_intent": "Comprendre et réaliser le cycle de l'azote sans mettre les poissons en danger.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/cycle-azote-aquarium.md", "line": 2, "value": "Le cycle de l'azote en aquarium expliqué simplement" },
+        { "element": "meta_description", "file": "apps/aquariophilie/content/cycle-azote-aquarium.md", "line": 3, "value": "Ammoniaque, nitrites, nitrates : lancer le bac sans tuer les poissons." },
+        { "element": "h2", "file": "apps/aquariophilie/content/cycle-azote-aquarium.md", "line": 20, "value": "Combien de temps ça prend" },
+        { "element": "h2", "file": "apps/aquariophilie/content/cycle-azote-aquarium.md", "line": 24, "value": "La méthode recommandée : le cycle sans poisson" },
+        { "element": "answer", "file": "apps/aquariophilie/content/cycle-azote-aquarium.md", "line": 30, "value": "Mesurez régulièrement avec un test en gouttes." },
+        { "element": "quick_answer", "file": "apps/aquariophilie/components/ArticleEnhancements.tsx", "line": 7, "value": "Attendre que les nitrites reviennent durablement à zéro ; cycle sans poisson." }
+      ],
+      "coverage": { "score": 1, "status": "complete", "reason": "La réponse courte, le délai, la méthode et la mesure couvrent l'intention." },
+      "funnel": { "stage": "top_to_middle", "next_action": "Consulter les tests utiles après compréhension de la méthode." }
+    },
+    {
+      "id": "SEO-AQUA-005",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 13, "value": "paramètres eau [poisson]", "metric": { "search_volume": null } },
+      "search_intent": "Savoir quels paramètres mesurer, avec quelles valeurs et quel type de test.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/nitrites-nitrates-ph-aquarium.md", "line": 2, "value": "Nitrites, nitrates et pH : bien mesurer l'eau de son aquarium" },
+        { "element": "direct_answer", "file": "apps/aquariophilie/content/nitrites-nitrates-ph-aquarium.md", "line": 8, "value": "Seuls les tests révèlent l'état réel de l'aquarium." },
+        { "element": "h2", "file": "apps/aquariophilie/content/nitrites-nitrates-ph-aquarium.md", "lines": [20, 32], "value": "Nitrites, nitrates, pH et choix du test." },
+        { "element": "product_criterion", "file": "apps/aquariophilie/content/nitrites-nitrates-ph-aquarium.md", "line": 34, "value": "Préférez les tests en gouttes aux bandelettes." }
+      ],
+      "coverage": { "score": 0.9, "status": "strong", "reason": "La page couvre les paramètres généraux ; des fiches par espèce restent à produire pour la matrice programmatique complète." },
+      "gap": { "priority": "medium", "recommended_content": "Ajouter des tableaux de paramètres par espèce avec sources scientifiques." },
+      "funnel": { "stage": "middle", "next_action": "Voir les tests adaptés après lecture des valeurs cibles." }
+    },
+    {
+      "id": "SEO-AQUA-006",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 13, "value": "guides d'achat meilleur filtre [volume]", "metric": { "search_volume": null } },
+      "search_intent": "Comparer un filtre compatible avec le volume du bac avant achat.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/meilleur-filtre-aquarium.md", "line": 2, "value": "Meilleur filtre d'aquarium : comment bien choisir (par volume)" },
+        { "element": "meta_description", "file": "apps/aquariophilie/content/meilleur-filtre-aquarium.md", "line": 3, "value": "Débit conseillé selon le volume, types de filtration et critères de choix." },
+        { "element": "h2", "file": "apps/aquariophilie/content/meilleur-filtre-aquarium.md", "line": 10, "value": "Le critère n°1 : le débit" },
+        { "element": "direct_answer", "file": "apps/aquariophilie/content/meilleur-filtre-aquarium.md", "line": 12, "value": "Débit de 4 à 5 fois le volume du bac par heure." },
+        { "element": "h2", "file": "apps/aquariophilie/content/meilleur-filtre-aquarium.md", "line": 38, "value": "Comment choisir en pratique" },
+        { "element": "quick_answer", "file": "apps/aquariophilie/components/ArticleEnhancements.tsx", "line": 9, "value": "Noter le volume, calculer le débit, comparer l'entretien." },
+        { "element": "transactional_cta", "file": "apps/aquariophilie/app/[slug]/page.tsx", "line": 40, "value": "Voir le prix et la disponibilité" }
+      ],
+      "coverage": { "score": 0.9, "status": "strong", "reason": "Les critères et le CTA sont présents ; un tableau de produits réels par tranche de volume améliorerait encore la comparaison." },
+      "gap": { "priority": "high", "recommended_content": "Ajouter des références produit vérifiées, disponibilité et date de contrôle, sans prix statique non maintenu." },
+      "funnel": { "stage": "bottom", "next_action": "Redirection marchande rémunérée après comparaison." }
+    },
+    {
+      "id": "SEO-AQUA-007",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 8, "value": "gear 30-300€ : filtres, chauffage, éclairage UV, bacs", "metric": { "price_range_eur": [30, 300] } },
+      "search_intent": "Constituer le matériel indispensable et anticiper le budget.",
+      "content_matches": [
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/materiel-aquarium-debutant.md", "line": 2, "value": "Quel matériel pour débuter en aquarium : la liste complète" },
+        { "element": "h2", "file": "apps/aquariophilie/content/materiel-aquarium-debutant.md", "line": 10, "value": "L'essentiel (à avoir dès le départ)" },
+        { "element": "product_criterion", "file": "apps/aquariophilie/content/materiel-aquarium-debutant.md", "lines": [12, 18], "value": "Volume, filtre, chauffage, éclairage, substrat et tests." },
+        { "element": "h2", "file": "apps/aquariophilie/content/materiel-aquarium-debutant.md", "line": 25, "value": "Budget indicatif" },
+        { "element": "quick_answer", "file": "apps/aquariophilie/components/ArticleEnhancements.tsx", "line": 8, "value": "Bac 60–100 L, filtre 4–5 fois le volume, chauffage, éclairage et tests." },
+        { "element": "homepage_cta", "file": "apps/aquariophilie/app/page.tsx", "line": 26, "value": "L'essentiel pour démarrer sans achat inutile — Consulter la checklist" }
+      ],
+      "coverage": { "score": 0.95, "status": "complete", "reason": "La page relie liste, dimensionnement, budget et prévention du surachat." },
+      "funnel": { "stage": "middle_to_bottom", "next_action": "Checklist puis vérification de disponibilité chez le marchand." }
+    },
+    {
+      "id": "SEO-AQUA-008",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 10, "value": "aquarium prix (590) et prix poisson aquarium (536)", "metric": { "search_volume": { "aquarium_prix": 590, "prix_poisson_aquarium": 536 } } },
+      "search_intent": "Évaluer le coût du bac, du matériel et éventuellement d'une espèce.",
+      "content_matches": [
+        { "element": "h2", "file": "apps/aquariophilie/content/materiel-aquarium-debutant.md", "line": 25, "value": "Budget indicatif" },
+        { "element": "title_meta_and_h1", "file": "apps/aquariophilie/content/combattant-betta-prix-entretien.md", "line": 2, "value": "Poisson combattant (Betta) : prix, entretien et vérités" },
+        { "element": "h2", "file": "apps/aquariophilie/content/combattant-betta-prix-entretien.md", "line": 10, "value": "Prix" },
+        { "element": "direct_answer", "file": "apps/aquariophilie/content/combattant-betta-prix-entretien.md", "line": 12, "value": "5 à 15 € en animalerie ; 20 à 40 € pour certaines variétés d'élevage." }
+      ],
+      "coverage": { "score": 0.65, "status": "partial", "reason": "Le budget matériel et un exemple d'espèce sont couverts, mais aucune page pilier dédiée au coût total d'un aquarium n'existe encore." },
+      "gap": { "priority": "high", "recommended_content": "Créer /prix-aquarium avec coût initial, coût mensuel, coût par volume et date de relevé." },
+      "funnel": { "stage": "middle", "next_action": "Comparer un budget réaliste avant redirection marchande." }
+    },
+    {
+      "id": "SEO-AQUA-009",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 8, "value": "consommables récurrents : nourriture, traitement eau, substrat, ampoules UV", "metric": { "revenue_pattern": "recurring" } },
+      "search_intent": "Maintenir l'aquarium et renouveler les consommables pertinents.",
+      "content_matches": [
+        { "element": "h2", "file": "apps/aquariophilie/content/eau-aquarium-trouble.md", "line": 34, "value": "Le bon réflexe : mesurer avant d'agir" },
+        { "element": "answer", "file": "apps/aquariophilie/content/eau-aquarium-trouble.md", "line": 36, "value": "Mesurer ammoniaque, nitrites, nitrates et pH avant tout traitement." },
+        { "element": "h2", "file": "apps/aquariophilie/content/nitrites-nitrates-ph-aquarium.md", "line": 32, "value": "Quel test choisir" },
+        { "element": "email_cta", "file": "apps/aquariophilie/components/ArticleEnhancements.tsx", "line": 17, "value": "M'envoyer les recommandations" }
+      ],
+      "coverage": { "score": 0.55, "status": "partial", "reason": "Les tests récurrents sont couverts ; nourriture, substrat et calendrier de renouvellement nécessitent des contenus dédiés." },
+      "gap": { "priority": "medium", "recommended_content": "Créer un calendrier d'entretien et de renouvellement par type de bac." },
+      "funnel": { "stage": "retention", "next_action": "Conseils e-mail puis sélection de consommables au bon moment." }
+    },
+    {
+      "id": "SEO-AQUA-010",
+      "seo_data": { "file": "data/keywords/04-animalerie.json", "line": 15, "value": "Aquariums touristiques = intention visite, sans valeur affiliation", "metric": { "excluded": true } },
+      "search_intent": "Exclure les requêtes de visite touristique hors niche éditoriale.",
+      "content_matches": [
+        { "element": "site_scope", "file": "apps/aquariophilie/app/page.tsx", "line": 13, "value": "L'aquariophilie, simplement — démarrer mon aquarium" },
+        { "element": "site_paths", "file": "apps/aquariophilie/app/page.tsx", "lines": [18, 21], "value": "Démarrage, poissons, problèmes d'eau et matériel uniquement." }
+      ],
+      "coverage": { "score": 1, "status": "excluded_as_required", "reason": "Aucun contenu ni navigation ne cible les aquariums touristiques." },
+      "funnel": { "stage": "scope_control", "next_action": null }
+    }
+  ],
+  "summary": {
+    "seo_signals_audited": 10,
+    "complete_or_strong": 7,
+    "partial": 2,
+    "excluded_as_required": 1,
+    "priority_gaps": [
+      "Créer une page pilier dédiée au prix total d'un aquarium.",
+      "Ajouter des comparaisons de produits réels par volume avec date de vérification.",
+      "Déployer les fiches de paramètres par espèce.",
+      "Créer un calendrier de consommables et d'entretien."
+    ]
+  }
+}

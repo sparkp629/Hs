@@ -1,0 +1,26 @@
+{
+  "niche": "Pièces / accessoires auto",
+  "tier": "S",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (get_keywords_overview + get_keywords_match)",
+  "verdict_strategique": "La vente transactionnelle de pièces (terme générique 'pièces détachées auto', vol ~18100 ads / KGR 435) est VERROUILLÉE par des géants (Oscaro DA78, Mister-Auto, Autodoc, Norauto, Cdiscount, Leboncoin, PagesJaunes). Un site neuf NE PEUT PAS ranker sur le transactionnel head. => Pivot recommandé : couche INFORMATIONNELLE / PRIX / HOW-TO en longue traîne, quasi non optimisée (KGR proche de 0), monétisée par affiliation produits (ampoules, kits nettoyage/peinture phare, outillage, aérosols) + lead-gen garages + display.",
+  "inefficiences_detectees": [
+    {"keyword": "réglage phare voiture", "volume": 1600, "allintitle": 271, "kgr": 0.17, "competition": 0.1, "intention": "info/how-to", "monetisation": "affiliation outil réglage + lead garage"},
+    {"keyword": "reglage phare voiture", "volume": 900, "allintitle": 10, "kgr": 0.01, "competition": 0.1, "intention": "info/how-to", "monetisation": "idem"},
+    {"keyword": "prix d'un pare choc arrière", "volume": 720, "allintitle": 6, "kgr": 0.008, "competition": 0.26, "intention": "prix/commercial", "monetisation": "affiliation pare-choc + lead carrosserie"},
+    {"keyword": "prix pare choc arriere", "volume": 421, "allintitle": 1, "kgr": 0.002, "competition": 0.18, "intention": "prix/commercial", "monetisation": "idem"},
+    {"keyword": "nettoyer phare voiture bicarbonate et vinaigre blanc", "volume": 536, "allintitle": "NA", "competition": 0.02, "intention": "how-to", "monetisation": "affiliation kit rénovation phare"},
+    {"keyword": "prix peinture pare choc", "volume": 480, "allintitle": 96, "kgr": 0.2, "competition": 0.14, "intention": "prix", "monetisation": "affiliation aérosol peinture + lead"},
+    {"keyword": "régler phare voiture", "volume": 320, "allintitle": 4, "kgr": 0.0125, "competition": 0.02, "intention": "how-to", "monetisation": "affiliation outil"},
+    {"keyword": "condensation phare voiture", "volume": 170, "allintitle": "NA", "competition": 0.05, "intention": "problème/how-to", "monetisation": "affiliation kit anti-buée / joint"},
+    {"keyword": "prix réparation pare-choc arrière", "volume": 320, "intention": "prix/lead", "monetisation": "lead carrosserie"}
+  ],
+  "pistes_programmatiques": [
+    "Matrice PRIX : 'prix pare choc [avant/arrière] [marque modèle]' — volume diffus, allintitle ~0.",
+    "Matrice HOW-TO : 'régler/nettoyer/changer [pièce] [modèle]'.",
+    "Sous-segment CAMPING-CAR détecté (pare-choc camping-car Chausson/Burstner, vol 236-390, indexation quasi nulle) => recoupe la niche 11."
+  ],
+  "concurrents_serp": ["oscaro.com(78)", "pieceauto-discount.com(56)", "mister-auto.com(54)", "vroomly.com/blog (contenu info qui perce)", "youtube"],
+  "conclusion": "GO en mode site de contenu 'entretien/réparation auto' (how-to + prix) plutôt que boutique. Fort potentiel programmatique, concurrence éditoriale faible. Panier affiliation modeste mais volume massif.",
+  "credits_utilises": {"creditKeyword_approx": 3}
+}

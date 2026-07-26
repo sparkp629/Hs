@@ -1,0 +1,36 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { site } from "@/lib/site";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.domain),
+  title: { default: `${site.name} — ${site.tagline}`, template: `%s | ${site.name}` },
+  description: site.description,
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="fr">
+      <body>
+        <header className="site">
+          <div className="container">
+            <Link href="/" className="brand">{site.name}</Link>
+          </div>
+        </header>
+        <main>
+          <div className="container">{children}</div>
+        </main>
+        <footer className="site">
+          <div className="container">
+            <nav>
+              <Link href="/mentions-legales">Mentions légales</Link>
+              <Link href="/politique-confidentialite">Confidentialité</Link>
+            </nav>
+            <p>© {site.name}. {site.affiliate.disclosure}</p>
+          </div>
+        </footer>
+      </body>
+    </html>
+  );
+}
