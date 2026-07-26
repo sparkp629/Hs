@@ -1,0 +1,24 @@
+{
+  "niche": "Sports extrêmes / réservation d'expériences",
+  "tier": "B",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview saut en parachute + match baptême de l'air parapente)",
+  "verdict_strategique": "GO conditionnel. Contraste avec la randonnée : l'angle annuaire géographique a un VRAI volume ET reste monétisable. Head 'saut en parachute' 20250 vol, KGR 0.98 (presque rankable). Espace d'agrégateurs (pas monopole unique) + forte monétisation (expériences 150-300€).",
+  "axe_marge": "BONNE (expériences 150-300€, ~8-15% via plateformes ou lead-gen direct prestataires)",
+  "axe_rankabilite": "MOYENNE (agrégateurs présents mais KGR bas + traîne géo énorme)",
+  "signaux_geo": [
+    {"keyword": "saut en parachute", "volume": 20250, "kgr": 0.98},
+    {"keyword": "saut en parachute paris", "volume": 2000},
+    {"keyword": "saut en parachute tallard", "volume": 1900},
+    {"keyword": "saut en parachute lyon", "volume": 1000},
+    {"keyword": "saut en parachute âge", "volume": 1000, "intention": "info"},
+    {"keyword": "baptême parapente [pays basque/chamonix/millau/puy de dôme]", "volume": "NA géo-fragmenté"}
+  ],
+  "angle_gagnant": "Pages activité × ville/massif (baptême parapente [ville], saut parachute [ville] prix/âge/avis) + comparatif. Template directory.tsx.",
+  "activites": ["parachute", "parapente", "hélicoptère", "avion de chasse", "ULM", "saut à l'élastique", "ski hors-piste"],
+  "concurrents_serp": ["sport-decouverte.com(119)", "cap-adrenaline.com(92)", "funbooker.com(79)", "4000m.com(65)", "adrenactive.com(60)"],
+  "monetisation": "Programmes d'affiliation des plateformes (sport-decouverte, funbooker, cap-adrenaline) OU partenariats/lead-gen directs prestataires.",
+  "recommandation": "GO conditionnel. Directory activité×géo + guides (prix/âge/conditions). Marge bonne.",
+  "decision": "GO conditionnel",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

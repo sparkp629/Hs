@@ -1,0 +1,15 @@
+{
+  "niche": "Camping-car / caravane (location + achat + accessoires)",
+  "tier": "B",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (match accessoire camping car + match aménagement camping car ; overview location = erreur 500)",
+  "verdict_strategique": "GO faible/conditionnel. Niche passionnée mais demande fragmentée et peu monétisable directement. Accessoires = local. Aménagement = local + DIY par modèle à volume NA. Location/aires = verrouillé par agrégateurs (Yescapa, Wikicampers, park4night).",
+  "accessoires": "Intention locale (magasin accessoire camping car autour de moi 554 + villes Nantes/Caen/Orléans). Piège local, mauvais pour affiliation nationale.",
+  "amenagement_vanlife": "Local + DIY par modèle (fiat ducato, kit master l2h2, jumpy 2019, tuto, prix kit aménagement). filtered_result_volume 0. Communauté passionnée mais volumes individuels faibles + blogs/YouTubeurs installés.",
+  "location_aires": "Verrouillé : Yescapa/Wikicampers (P2P), park4night (aires). Overview location = erreur 500.",
+  "angle_defendable": "Site contenu van-life/aménagement DIY (guides + affiliation kits/équipement, panier correct), pari agrégat longue traîne (profil pêche).",
+  "fold_in": "Pièces/entretien camping-car dans le site AUTO (pare-choc camping-car Chausson/Burstner vu à 236-390 vol en niche #1).",
+  "recommandation": "GO faible, sous les sports extrêmes. Fold-in partiel plutôt que site autonome ambitieux.",
+  "decision": "GO faible / fold-in",
+  "credits_utilises": {"creditKeyword_approx": 5}
+}

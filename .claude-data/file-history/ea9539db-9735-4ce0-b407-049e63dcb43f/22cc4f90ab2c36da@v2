@@ -1,0 +1,35 @@
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { getAllSlugs, getArticle } from "@/lib/content";
+import { pageMetadata, articleJsonLd } from "@/lib/seo";
+import { AffiliateDisclosure } from "@/components/AffiliateDisclosure";
+
+export function generateStaticParams() {
+  return getAllSlugs().map((slug) => ({ slug }));
+}
+
+export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
+  const article = getArticle(params.slug);
+  if (!article) return {};
+  return pageMetadata({ title: article.title, description: article.description, path: `/${article.slug}` });
+}
+
+export default function ArticlePage({ params }: { params: { slug: string } }) {
+  const article = getArticle(params.slug);
+  if (!article) notFound();
+
+  return (
+    <article>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd(article)) }}
+      />
+      <h1>{article.title}</h1>
+      {article.updated && (
+        <p style={{ color: "var(--muted)", fontSize: "0.9rem" }}>Mis à jour le {article.updated}</p>
+      )}
+      <AffiliateDisclosure />
+      <div dangerouslySetInnerHTML={{ __html: article.html }} />
+    </article>
+  );
+}

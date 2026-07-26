@@ -1,0 +1,22 @@
+{
+  "niche": "Randonnée / alpinisme / plongée",
+  "tier": "A (rétrogradée après analyse)",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview randonnée + match matériel de plongée)",
+  "verdict_strategique": "Downgrade. L'angle annuaire (qui marchait pour la carpe) est ICI verrouillé : Visorando (score 92) tient un quasi-monopole sur les sentiers, + Komoot/ffrandonnee/Decathlon-outdoor. Trafic sentiers peu monétisable (CPC 1.12, affiliation faible). Plongée = volumes très minces + intention locale/location.",
+  "randonnee": {
+    "signaux": ["randonnée autour de moi (24636)", "randonnée pédestre (9526)", "régions: Martinique 1500, Cantal 1300, Pyrénées 450, Fontainebleau 415"],
+    "blocage": "Visorando monopole annuaire + Decathlon gear + faible monétisation",
+    "kgr_head": 69.46
+  },
+  "plongee": {
+    "signaux": ["magasin de matériel de plongée (140, local)", "location Marseille/Nice/Lorient", "comment choisir / meilleur matériel de plongée (how-to)"],
+    "blocage": "volume faible, intention locale/location, niche"
+  },
+  "sliver_residuel": "Contenu comparatif gear randonnée (meilleur/comment choisir sac/chaussures/tente) — concurrentiel, faible priorité.",
+  "lecon_strategique": "L'archétype ANNUAIRE n'est exploitable que sur un segment ORPHELIN (étangs carpe = ouvert), pas contre un incumbent installé (Visorando).",
+  "concurrents_serp": ["visorando.com(92)", "decathlon-outdoor.com(47)", "ffrandonnee.fr(47)", "komoot.com(21)", "terdav.com", "routard.com"],
+  "recommandation": "Pas de site dédié. Éventuellement un rayon gear-comparatif basse priorité.",
+  "decision": "DOWNGRADE",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

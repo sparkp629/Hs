@@ -1,0 +1,33 @@
+import Link from "next/link";
+import { site } from "@/lib/site";
+import { getAllArticles } from "@/lib/content";
+
+export default function Home() {
+  const articles = getAllArticles();
+  const clusters = Array.from(new Set(articles.map((a) => a.cluster)));
+
+  return (
+    <>
+      <h1>{site.tagline}</h1>
+      <p>{site.description}</p>
+
+      {clusters.map((cluster) => (
+        <section className="cluster" key={cluster}>
+          <h2>{cluster}</h2>
+          <ul className="card-list">
+            {articles
+              .filter((a) => a.cluster === cluster)
+              .map((a) => (
+                <li key={a.slug}>
+                  <Link href={`/${a.slug}`}>{a.title}</Link>
+                  <div style={{ color: "var(--muted)", fontSize: "0.9rem" }}>{a.description}</div>
+                </li>
+              ))}
+          </ul>
+        </section>
+      ))}
+
+      {articles.length === 0 && <p>Contenu en cours de préparation.</p>}
+    </>
+  );
+}

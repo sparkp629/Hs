@@ -1,0 +1,199 @@
+Avant d'effectuer la moindre recherche, je pense qu'il serait bien de d'abord évaluer les niches ou sous niches sur lesquelles il est intéressant de te concentrer, avec les données statistiques que tu peux trouver, même si elles peuvent ne pas être exacte, c'est pour te faire une idée plus claire, afin de maximiser les probabilité de se concentrer sur les niches et les sous niches dans lesquelles il y a de la demande.
+
+Voici ci-dessous un exemple d'arborescence de projet GitHub pensée, la partie technique de l'arborescence doit être minimaliste (à toi de me préciser si pour exécuter le workflow de l'exemple de l'arborescence ci-dessous suffit, ou s'il est fondamental d'y ajouter quelque chose, et tu dois justifier ta réponse pour effectuer les tâches initiales, ainsi que d'autres tâches relatives à une niche et dont j'ignore le besoin technique et peut-être manquant dans l'exemple d'arborescence actuelle.
+
+Tout les niches et sous niches de la partie en dessous de la partie technique est vrai, c'est juste un exemple non fictif d'ensemble de variété de niches, soumise à élimination pour en garder que 10 ou 20, dans l'objectif de faire un nombre de sites qui sera à déterminer en fonction de la difficulté de positionnement/volume de recherches/inefficiences. but final : 1000€/mois minimum, et scaler.
+
+├── /packages
+│   ├── ui (components réutilisables)
+│   ├── seo (meta, schema.org, etc)
+│   ├── content-engine (templates IA)
+│
+├── /segments affiliations
+│   ├── survivaliste matériels équipements et kit alimentaires de survie spécial militaire
+│   │   ├── achat modèle pompe à eau
+│   │   ├── Filtres
+│   │   └── Modèles
+│   │   ├── config.json
+│   │   ├── pages/
+│   │   └── content/
+│   │
+ |    ├── Objets de Collections Rares / Vintage
+│   │   ├── café Bourbon pointu
+│   │
+│   ├── Montres de luxes Suisses
+│   │    └── marques/modèles
+│   │
+│   ├── Soin Barbe / cosmétiques crème visage
+│   │
+│   ├── prêt à porter
+│   │
+│   ├── Maison préfabriquées
+│   │   └── Accessoires
+│   │   ├── Pièce(s) détachée(s) spécifique(s) 
+│   │             pour modèle(s) spécifique(s)
+│   │
+│   ├── Panneaux solaires/photovoltaïques
+│   │   ├── Accessoires et pièces détachées
+│   │
+│   │   ├── Stores électriques
+│   │   ├── Accessoires et pièces détachées
+│   │
+│   ├── Camping-car/caravane hybrides
+│   ├──  Location
+│   │  └── Achat
+│   │
+│    ├── Bunkers
+│   │   ├── Achat
+│   │   ├── Location
+│   │     └── Accessoires
+│   │
+│   ├── Équipements électroniques de sport intérieur
+│   │   ├── Modèles
+│   │   │  └── Accessoires
+│   │
+│   ├── Équipements de randonnées
+│   ├──  Localisation géographique
+│   ├── Auberges de jeunesse / Hôtels
+│     └── Accessoires de randonnées
+│   │
+│   ├── Équipements alpinisme
+│   │
+│   ├── location/réservation/ forfaits à la 
+│   │ journée/heure d'un sport extrême (premier │   │ saut en parachute : baptème de l'air), 
+│   │ parapente, type de ski (ex: de fonds, hors 
+│   │ pistes), hélicoptère, avion de chasse, et 
+│   │ autres genre de sport extrêmes.
+│   │── Golf
+│   ├── Équipements
+│   └── réservation terrain
+│   │
+│   │── Nutrition / compléments alimentaires (protéines vegan / halal)
+ │   │
+ │   │── Pêche
+ │   │
+ │   │── La Théorie des jeux (offre commerciale d'un produit digital à réfléchir)
+ │   │   │── Art de convaincre
+ │   │   │── Persuasion
+ │   │   │── La négociation
+ │   │   │   └──La domination
+ │   │
+ │   ├── Équitation
+ │   ├── Achat / Location Centre équestre / site spécifique pour offrir visibilité internet cheval / transport cheval / événement course de cheval
+ │   └── Accessoires
+│   │
+│   ├──  Literie, Accessoiring
+│   │
+ |    ├── Décoration intérieure maisons et appartements
+│   │
+│   ├── Sols intérieurs interactifs
+│   │
+│   ├── Animalerie
+│   │   ├── Animaux domestiques
+Éducation / Alimentation (saine) / Toilettages / Vestimentaire / Obsèques / Autre
+│   │   ├── Aquariums
+│   │   ├── Alimentation Autre Reptiles
+│   │   ├── Alimentation autre Oiseaux
+│   │ 
+│   │ desinsectisation
+│   │
+│   │   ├── Plongée sous-marine
+│   │   ├── Équipements de plongée
+│   │
+│   ├── Location bureaux professionnels
+│   │  └── Villes - départements - Régions
+│   │
+│   ├── Équipements handicapés
+│   │   └── Mobilité / Déplacement
+│   │
+│   ├── Accessoires et pièces détachées
+│   ├── Voitures
+│   ├── Pares-chocs
+│   ├── Phares
+│   ├── Pneus
+│   ├──  Roue de secours
+│   ├── Accessoires variés en tout genre
+│   ├── Motos
+│   ├── Pares-chocs
+│   ├── Phares
+│   ├── Pneus
+│   ├──  Roue de secours
+│   ├── eleron
+│   ├── bas de caisse
+│   ├── jantes
+│   ├── Volant
+│   ├── boite de vitesse
+│   ├── Accessoires variés en tout genre
+│   └── Tunning
+│   │   ├──Motos cross
+│   │
+│   ├── Trottinettes électriques
+│   │
+│   ├── Yubiko
+│   │
+│   ├── Système io
+│   │
+│   ├── Turquie
+│   │
+│   ├── Comparateur de vols
+│   │
+│   ├── Bateau
+│   │
+│   ├── Harley-Davidson
+│   │
+│   ├── Self défense
+│   │
+│   ├── Allergies
+│   │
+│   ├── Offres Abonnements Services
+│   │   │   ├── Sem Rush
+│   │   │   ├── Lebara
+│   │   │   ├── forfaits ou formules mensuelle ou │   │   │   │      annuelle d'hôtels de luxe
+│   │   │   ├── Hostinger
+│   │   │   ├── Vercel
+│   │   │   ├── AWS
+│   │   │   ├── Système io
+│   │   │   │   ├── Landing Page Abonnements
+│   │   │   │   │   ├── segment
+│   │   │   │   │   ├── segment
+│   │   │   │   ├── Landing Page Programme Affiliation
+│   │   │   │   │   ├── segment
+│   │   │   │   │   ├── segment
+│   │
+│   ├── Produits Hors Affiliation
+│   │
+│   │   │   ├── SEO Lexona
+│   │   │   │   ├── landing Page A testing nature produit indéterminée
+│   │   │   │   │   ├──Paiement unique
+│   │
+│   │   │   ├── Landing page B testing Premium - offre abonnement mensuelle et annuelle p2p et b2b
+│   │   │   │   │   ├── Dashboard Personal
+│   │
+│   │   │   ├── IA Agency Rent & Buy
+│   │
+│   │   │   ├── levasion-zanzibar/
+│   │   ├── index.html                 ← votre homePageLunedemiel.html renommée
+│   │   ├── lune-de-miel.html
+│   │   ├── mariage-swahili.html
+│   │   ├── contact.html
+│   │   ├── a-propos.html
+│   │   ├── experiences.html
+│   │   ├── images/                    ← toutes les photos locales
+│   │   ├── vercel.json                ← fichier de configuration (fourni précédemment)
+│   │   │ └── favicon.ico
+│   │ 
+├── /templates
+│   ├── landing.tsx
+│   ├── article.tsx
+│   ├── directory.tsx
+│
+├── /lib
+│   ├── segment-loader.ts
+│   ├── seo-builder.ts
+│
+├── /public
+│
+├── package.json
+└── turbo.json (si Turborepo)`
+
+Tu t'occupes aussi de la mise en ligne des sites avec l'API Vercel, aucune ligne éditoriale précise à l'exception de méthodes illégales ou immorales (à me présenter pour valider), parce que j'ai juste envie de te superviser.

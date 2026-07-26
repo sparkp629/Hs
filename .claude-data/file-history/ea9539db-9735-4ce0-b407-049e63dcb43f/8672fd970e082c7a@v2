@@ -1,0 +1,23 @@
+{
+  "niche": "Animalerie",
+  "tier": "S",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview aquariophilie + match aquarium + match terrarium)",
+  "verdict_strategique": "MEILLEURE niche jusqu'ici sur le plan concurrentiel : concurrence MODÉRÉE et attaquable, aucun mastodonte type Decathlon/Oscaro. Segment gagnant = animaux de passion 'exotiques' (aquariophilie + terrariophilie/reptiles), combinant rankabilité forte + consommables récurrents + fort potentiel programmatique.",
+  "axe_rankabilite": "FORTE (aquariophilie KGR 9.2, competition 0.03-0.13 ; concurrents PA modérée : materiel-aquatique.com 75, animalis 72, aquariophilie.org, fishipedia)",
+  "axe_marge": "MOYENNE + RÉCURRENTE (gear 30-300€ : filtres, chauffage, éclairage UV, bacs ; consommables : nourriture, traitement eau, substrat, ampoules UV)",
+  "segments_gagnants": [
+    {"segment": "Aquariophilie (eau douce/marine)", "signaux": ["poisson eau douce aquarium (4909)", "aquarium prix (590)", "prix poisson aquarium (536)", "comment débuter en aquariophilie", "quel poisson pour débuter"]},
+    {"segment": "Terrariophilie / reptiles", "signaux": ["comment faire terrarium (720)", "entretien terrarium (480)", "comment entretenir un terrarium (170)", "aménagement terrarium [tortue léopard/caméléon] (NA, programmatique)"]}
+  ],
+  "strategie_programmatique": "Matrices : 'quel poisson/reptile pour débuter', 'comment cycler un aquarium', 'aménagement terrarium [espèce]', 'paramètres eau [poisson]', 'maladie [espèce] symptômes', guides d'achat 'meilleur filtre/chauffage/UV [volume]'. + consommables récurrents.",
+  "a_exclure": [
+    "Aquariums touristiques (La Rochelle 78k, Lyon 45k, Biarritz 41k, Saint-Malo) = intention visite, sans valeur affiliation",
+    "Terrariums-plantes DIY / bocal / manga 'Terrarium'",
+    "Alimentation chien/chat = verrouillée par Zooplus/Amazon"
+  ],
+  "concurrents_serp": ["materiel-aquatique.com(75)", "animalis.com(72)", "poisson-or.com(58)", "aquariophilie.org(52)", "fishipedia.fr(45)", "aquaplante.fr(39)"],
+  "recommandation": "GO fort. Candidat n°1 ou ex-aequo avec l'auto. Meilleur couple rankabilité x récurrence. Angles : aquariophilie d'abord (volume), reptiles ensuite (concurrence encore plus faible).",
+  "decision": "GO fort",
+  "credits_utilises": {"creditKeyword_approx": 5}
+}

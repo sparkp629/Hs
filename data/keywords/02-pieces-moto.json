@@ -1,0 +1,17 @@
+{
+  "niche": "Pièces / accessoires moto + cross",
+  "tier": "S (rétrogradée après analyse)",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview + 2x match)",
+  "verdict_strategique": "PAS de poche d'inefficience exploitable par un site d'affiliation national. 3 axes fermés : (1) pièces head verrouillées par géants (Oscaro/Surplusmotos/La Bécanerie/Dafy, KGR 3065), (2) pièces moto-cross longue traîne = volumes NA/nuls (trop fragmenté), (3) accessoires = intention quasi 100% LOCALE (magasin physique par ville) inadaptée à l'affiliation.",
+  "axes_testes": [
+    {"axe": "pièces détachées moto (head)", "volume_organique": 76, "kgr": 3065.79, "verdict": "verrouillé"},
+    {"axe": "pièce moto cross (modèles)", "volume": "NA/nul", "verdict": "pas de trafic mesurable"},
+    {"axe": "accessoire moto + ville", "intention": "locale (si_local=true)", "verdict": "inadapté affiliation"}
+  ],
+  "veine_residuelle": "Entretien/how-to moto (ex: 'changer roulement roue moto', 'prix roulement direction moto') — volumes plus minces qu'en auto.",
+  "concurrents_serp": ["oscaro.com", "surplusmotos.com", "accimoto.com", "la-becanerie.com", "dafy-moto.com", "motoblouz.com"],
+  "recommandation": "NE PAS créer de site moto dédié. Option A (recommandée) : fold-in d'un rayon 'entretien moto' dans le site AUTO (niche #1). Option B : abandon.",
+  "decision": "DOWNGRADE — hors portefeuille en tant que site autonome",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

@@ -1,0 +1,24 @@
+{
+  "niche": "Survivalisme / kits de survie",
+  "tier": "A",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview survivalisme + match kit de survie)",
+  "verdict_strategique": "GO modéré. Head 'survivalisme' presque rankable directement (KGR 0.87, allintitle 3490 / volume 4000). Mais marché de taille moyenne : sous-termes maigres, volume concentré sur head + informationnel. Joueurs installés de PA correcte mais long tail de sites faibles.",
+  "axe_rankabilite": "MOYENNE-FORTE (KGR head 0.87, mais qq acteurs établis : resilience-urbaine 92, survivalisme-boutique 88, mouton-resilient 66)",
+  "axe_marge": "MOYENNE (gear couteaux/filtres/réchauds 20-150€ + nourriture lyophilisée récurrente)",
+  "gisement": "Contenu guides (sac d'évacuation/BOB, stock nourriture, purification eau, autonomie électrique) + gear reviews + nourriture lyophilisée (lyophilise.fr).",
+  "intentions_cles": [
+    {"keyword": "survivalisme", "volume": 4000, "kgr": 0.87, "intention": "info/pilier"},
+    {"keyword": "quel stock de nourriture survivaliste", "intention": "how-to/guide"},
+    {"keyword": "comment faire du survivalisme", "intention": "how-to"},
+    {"keyword": "ou acheter un kit de survie", "intention": "commercial"},
+    {"keyword": "dans un kit de survie top 7", "volume": 90, "intention": "comparatif"}
+  ],
+  "a_exclure": ["kit de survie maîtresse/maman/mariage/prof/comptable (cadeaux humour)", "kit de survie comptable/publicitaire (métaphores)"],
+  "alertes": ["Angle 'arme' présent (quelle arme survivalisme) : contenu informationnel OK mais affiliation armes restreinte/à éviter."],
+  "expansions": ["Bushcraft", "préparation urgence / autonomie", "recoupe randonnée (#7) et énergie solaire portable (#6)"],
+  "concurrents_serp": ["resilience-urbaine.com(92)", "survivalisme-boutique.fr(88)", "mouton-resilient.com(66)", "hattila.com(34)", "france-survivalisme.com(33)", "lyophilise.fr(27)"],
+  "recommandation": "GO modéré. Site de contenu guides + gear/lyophilisé. Classer ~niveau pêche.",
+  "decision": "GO modéré",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

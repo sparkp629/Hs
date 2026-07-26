@@ -1,0 +1,24 @@
+{
+  "niche": "Panneaux solaires / photovoltaïques",
+  "tier": "A",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview panneau solaire + match kit panneau solaire)",
+  "verdict_strategique": "Niche 'money' : head 78600 vol, CPC 3.65€, competition 1.0 => valeur commerciale majeure (installateurs paient cher). Meilleure marge du portefeuille jusqu'ici. Deux angles distincts.",
+  "angle_1_leadgen_residentiel": {
+    "keywords": ["coût installation photovoltaïque", "est-ce rentable d'installer des panneaux solaires", "quelle puissance panneau solaire pour une maison", "aides de l'État panneau photovoltaïque", "panneau solaire prix (300)"],
+    "marge": "TRÈS FORTE (leads 20-100€)",
+    "rankabilite": "DURE (EDF-55, monkitsolaire-65, Leroy Merlin-60, Effy... + YMYL financier)",
+    "note": "Objectif haute-marge à viser une fois l'autorité installée."
+  },
+  "angle_2_solaire_nomade": {
+    "keywords": ["quel kit panneau solaire à brancher sur prise 220v choisir (400)", "panneau solaire portable (3700)", "panneau solaire 1000w (3273)", "panneau solaire camping-car (220)", "kit 12v/flexible/food truck/bateau (programmatique specs)"],
+    "marge": "FORTE (affiliation Amazon/Sunology/Beem)",
+    "rankabilite": "ATTAQUABLE",
+    "note": "ENTRÉE RECOMMANDÉE. En explosion, moins institutionnel."
+  },
+  "synergie_cross_niche": "Solaire nomade mutualise avec camping-car (#11) et survivalisme (#5) => cluster 'autonomie énergétique nomade' = potentiellement UN SEUL site.",
+  "concurrents_serp": ["amazon.fr(68)", "monkitsolaire.fr(65)", "leroymerlin.fr(60)", "edf-solutions-solaires(55)", "solarchoc(39)", "solaris-store(27)", "upwatt(27)"],
+  "recommandation": "GO. Entrer par solaire portable/nomade/plug-and-play (rankable + forte marge), viser le lead-gen résidentiel ensuite.",
+  "decision": "GO (forte marge)",
+  "credits_utilises": {"creditKeyword_approx": 4}
+}

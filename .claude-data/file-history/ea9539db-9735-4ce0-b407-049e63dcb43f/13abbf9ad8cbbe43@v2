@@ -1,0 +1,27 @@
+import type { Metadata } from "next";
+import { site } from "@/lib/site";
+import { pageMetadata } from "@/lib/seo";
+
+export const metadata: Metadata = pageMetadata({
+  title: "Politique de confidentialité",
+  description: `Politique de confidentialité et gestion des données (RGPD) du site ${site.name}.`,
+  path: "/politique-confidentialite",
+});
+
+export default function Confidentialite() {
+  return (
+    <article>
+      <h1>Politique de confidentialité</h1>
+      <p>
+        Nous respectons votre vie privée conformément au RGPD. Cette page décrit les données collectées
+        et vos droits.
+      </p>
+      <h2>Données collectées</h2>
+      <p>Mesure d'audience anonymisée et, le cas échéant, cookies d'affiliation.</p>
+      <h2>Cookies</h2>
+      <p>Un bandeau de consentement doit être ajouté avant toute mise en production avec cookies non essentiels.</p>
+      <h2>Vos droits</h2>
+      <p>Accès, rectification, suppression : {site.legal.contact}.</p>
+    </article>
+  );
+}

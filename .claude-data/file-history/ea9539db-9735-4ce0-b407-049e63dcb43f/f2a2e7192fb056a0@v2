@@ -1,0 +1,44 @@
+{
+  "niche": "Pêche",
+  "tier": "S",
+  "date_analyse": "2026-07-23",
+  "source": "Haloscan (overview + 2x match)",
+  "verdict_strategique": "Marché de passion type 'mort par mille coupures'. Head transactionnel verrouillé (Decathlon score 124, Pecheur.com, Pacific Pêche, KGR 205). Longue traîne how-to/comparatif en friche : chaque requête est individuellement peu volumineuse mais l'intention d'achat est forte et la concurrence éditoriale faible. La fragmentation devient un ATOUT pour une stratégie de contenu LLM à grande échelle.",
+  "axe_rankabilite": "FORTE (how-to/technique/comparatif peu concurrentiels)",
+  "axe_marge": "FAIBLE-MOYENNE (leurres 5-20€ / 3-5% commission ; cannes/moulinets 50-200€ plus contestés)",
+  "intentions_cles": [
+    {"keyword": "comment pêcher la perche", "volume": 260, "intention": "how-to"},
+    {"keyword": "liquidation matériel de pêche", "volume": 600, "intention": "deal"},
+    {"keyword": "matériel pour la pêche top 7", "volume": 170, "intention": "comparatif"},
+    {"keyword": "permis pêche prix", "volume": 118, "intention": "info"},
+    {"keyword": "choix / meilleur couleur leurre brochet", "volume": "faible/NA", "intention": "comparatif achat"},
+    {"keyword": "kit leurre brochet decathlon", "volume": "NA", "intention": "commercial"},
+    {"keyword": "montage leurre brochet fluorocarbone", "volume": 70, "intention": "how-to"}
+  ],
+  "piege_seed": "'leurre' seul est pollué par sens hors-pêche (définition, synonyme, mots fléchés, objets Pokémon Go: leurre magnétique/glacial/pluvieux). Toujours qualifier: 'leurre souple/brochet/truite'.",
+  "strategie_programmatique": "Matrices massives : 'meilleur [canne|leurre|moulinet|waders|float tube] pour [carpe|silure|truite|perche|sandre|brochet|mer|mouche] [année]' + guides technique + 'comment pêcher [espèce]'. Idéal génération LLM.",
+  "concurrents_serp": ["decathlon.fr(124)", "pecheur.com(123)", "pacificpeche.com(108)", "nootica.fr", "leurredelapeche.fr", "amazon.fr", "naturabuy.fr"],
+  "deep_dive_carpe": {
+    "constat": "Meilleur sous-segment pêche (marge x communauté). Deux angles monétisables distincts.",
+    "angle_1_materiel": {
+      "diagnostic": "'canne carpe' ne ressort qu'en longue traîne marque/modèle (Fox, Nash, Shimano, Starbaits, Prowess, Greys) à volume négligeable (filtered_result_volume=0). Pas de ranking produit-par-produit possible.",
+      "opportunite": "Couche comparatif/guide peu concurrentielle : 'comparatif canne carpe 10 pieds', 'marque canne carpe', 'canne carpe débutant', 'meilleure canne carpe'. Affiliation panier 100-400€.",
+      "marge": "ÉLEVÉE"
+    },
+    "angle_2_annuaire_etangs": {
+      "diagnostic": "Intention locale forte et récurrente, concurrence quasi nulle (competition 0-0.03).",
+      "keywords": [
+        {"keyword": "étang de pêche à la carpe autour de moi", "volume": 260},
+        {"keyword": "étang de pêche à la carpe", "volume": 210},
+        {"keyword": "étang de pêche à la carpe privé", "volume": 140},
+        {"keyword": "étang de pêche à la carpe de nuit", "volume": 140},
+        {"keyword": "pêche à la carpe en rivière", "volume": 110}
+      ],
+      "opportunite": "Annuaire de spots/étangs (template directory) + lead-gen réservation + display. Angle défendable.",
+      "marge": "MOYENNE (lead-gen/display)"
+    }
+  },
+  "recommandation": "GO conditionnel. Jeu de volume + patience. Classer sous l'auto. Excellent fit pour contenu LLM de masse. Sous-segment prioritaire = CARPE (guides d'achat haute-marge + annuaire d'étangs local).",
+  "decision": "GO conditionnel",
+  "credits_utilises": {"creditKeyword_approx": 6}
+}
