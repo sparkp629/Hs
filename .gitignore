@@ -1,2 +1,12 @@
-.env.claude-data/
-node_modules
+node_modules/
+.next/
+.vercel/
+out/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+next-env.d.ts
+.tsbuildinfo
+.claude-data/

@@ -1,0 +1,10 @@
+{
+  "$comment": "Déploiement Vercel du PILOTE aquariophilie. Monorepo pnpm : une app Next par niche sous apps/*. Pour ajouter une autre niche, créez un projet Vercel séparé pointant sur apps/<niche> avec le même schéma (rootDirectory + framework nextjs). Ne commitez jamais de .env (ignoré par .gitignore).",
+  "version": 2,
+  "framework": "nextjs",
+  "rootDirectory": "apps/aquariophilie",
+  "installCommand": "pnpm install --frozen-lockfile",
+  "buildCommand": "pnpm build",
+  "outputDirectory": ".next",
+  "rewrites": []
+}
