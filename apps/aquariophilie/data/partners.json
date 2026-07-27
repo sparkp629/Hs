@@ -1,0 +1,13 @@
+{
+  "partners": [
+    {
+      "slug": "amazon",
+      "name": "Amazon",
+      "logo": "/logos/amazon.svg",
+      "relation": "affiliation",
+      "commission_note": "[[DONNÉE: taux]]",
+      "active": true,
+      "since": "2026-07"
+    }
+  ]
+}
