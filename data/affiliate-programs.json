@@ -1,17 +1,77 @@
 {
-  "_comment": "Registre des programmes d'affiliation. Rempli au fil de l'analyse par niche. La divulgation d'affiliation + mentions légales + RGPD sont obligatoires (FR/UE).",
+  "_comment": "Registre des programmes d'affiliation. Schéma validé par @hs/data (contrat §5). Champs 'verifiedAt' antérieurs à la fenêtre de fraîcheur (ex. 365j) bloquent la prod. Les taux non vérifiés en source officielle sont marqués provenance 'manquant'/'estimé' et ne doivent pas être affichés comme factuels. Marques fictives à remplacer par les vrais IDs/URLs lors de l'onboarding.",
   "programs": [
     {
-      "niche": "",
-      "network": "",
-      "advertiser": "",
-      "commission_rate": "",
-      "avg_order_value_eur": null,
-      "cookie_days": null,
-      "tracking_id": "",
-      "signup_url": "",
+      "niche": "ANIMALERIE",
+      "network": "Amazon Partenaires",
+      "advertiser": "Amazon.fr",
+      "commission_rate": { "value": null, "unit": "%", "provenance": "manquant", "source": "https://affiliation.amazon.fr", "verifiedAt": null },
+      "avg_order_value_eur": { "value": null, "unit": "€", "provenance": "manquant", "source": "ref:en-attente-onboarding", "verifiedAt": null },
+      "cookie_days": 24,
+      "tracking_id": "TODO-amazon-tag",
+      "signup_url": "https://partenaires.amazon.fr",
       "status": "prospection",
-      "notes": ""
+      "notes": "Aquariophilie : panier moyen à confirmer (filtres/chauffage 50-150€, bac 80-300€). Récurrence forte (consommables)."
+    },
+    {
+      "niche": "SOLAIRE",
+      "network": "Amazon Partenaires",
+      "advertiser": "Amazon.fr",
+      "commission_rate": { "value": null, "unit": "%", "provenance": "manquant", "source": "https://affiliation.amazon.fr", "verifiedAt": null },
+      "avg_order_value_eur": { "value": 600, "unit": "€", "provenance": "estimé", "source": "ref:classement-final.md", "verifiedAt": "2026-07-23" },
+      "cookie_days": 24,
+      "tracking_id": "TODO-amazon-tag",
+      "signup_url": "https://partenaires.amazon.fr",
+      "status": "prospection",
+      "notes": "Panier élevé (kit 200W + MPPT + LiFePO4 ~600€). Meilleure marge du portefeuille. Compléter avec spécialistes (Nature & Découvertes, Kit Solaire)."
+    },
+    {
+      "niche": "AUTO",
+      "network": "Amazon Partenaires",
+      "advertiser": "Amazon.fr",
+      "commission_rate": { "value": null, "unit": "%", "provenance": "manquant", "source": "https://affiliation.amazon.fr", "verifiedAt": null },
+      "avg_order_value_eur": { "value": 80, "unit": "€", "provenance": "estimé", "source": "ref:classement-final.md", "verifiedAt": "2026-07-23" },
+      "cookie_days": 24,
+      "tracking_id": "TODO-amazon-tag",
+      "signup_url": "https://partenaires.amazon.fr",
+      "status": "prospection",
+      "notes": "Longue traîne pièces (plaquettes, phares, filtres) à KGR ~0. Lead garages possibles (statut prospection)."
+    },
+    {
+      "niche": "EXTREME",
+      "network": "Réservation directe / Viator",
+      "advertiser": "Viator (Tripadvisor)",
+      "commission_rate": { "value": null, "unit": "%", "provenance": "manquant", "source": "https://www.viator.com/affiliate", "verifiedAt": null },
+      "avg_order_value_eur": { "value": 200, "unit": "€", "provenance": "estimé", "source": "ref:classement-final.md", "verifiedAt": "2026-07-23" },
+      "cookie_days": 30,
+      "tracking_id": "TODO-viator-tag",
+      "signup_url": "https://www.viator.com/affiliate",
+      "status": "prospection",
+      "notes": "Expériences 150-300€. Annuaire activité×géo monétisable. Confirmer ouverture programme FR."
+    },
+    {
+      "niche": "PECHE",
+      "network": "Amazon Partenaires",
+      "advertiser": "Amazon.fr",
+      "commission_rate": { "value": null, "unit": "%", "provenance": "manquant", "source": "https://affiliation.amazon.fr", "verifiedAt": null },
+      "avg_order_value_eur": { "value": 120, "unit": "€", "provenance": "estimé", "source": "ref:classement-final.md", "verifiedAt": "2026-07-23" },
+      "cookie_days": 24,
+      "tracking_id": "TODO-amazon-tag",
+      "signup_url": "https://partenaires.amazon.fr",
+      "status": "prospection",
+      "notes": "Canne 3 lbs, moulinet, bouillette. Annuaire étangs (sans commission directe, rôle SEO). Récurrence moyenne (consommables)."
+    },
+    {
+      "niche": "SURVIE",
+      "network": "Amazon Partenaires",
+      "advertiser": "Amazon.fr",
+      "commission_rate": { "value": null, "unit": "%", "provenance": "manquant", "source": "https://affiliation.amazon.fr", "verifiedAt": null },
+      "avg_order_value_eur": { "value": 150, "unit": "€", "provenance": "estimé", "source": "ref:classement-final.md", "verifiedAt": "2026-07-23" },
+      "cookie_days": 24,
+      "tracking_id": "TODO-amazon-tag",
+      "signup_url": "https://partenaires.amazon.fr",
+      "status": "prospection",
+      "notes": "Lyophilisé 25 ans, filtre à eau, sac 72h. Head presque rankable (KGR 0.87)."
     }
   ]
 }

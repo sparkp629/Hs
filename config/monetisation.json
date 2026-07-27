@@ -1,0 +1,5 @@
+{
+  "_comment": "Bascule monetisation. amazon_api=false => mode NO_API (PROMPTS.md §C6.3) : aucun prix affiché, CTA 'Voir le prix sur Amazon'. L'agent ne bascule pas seul en API ; bascule manuelle après éligibilité Creators API (30j ventes qualifiées).",
+  "amazon_api": false,
+  "freshness_window_days": 365
+}
