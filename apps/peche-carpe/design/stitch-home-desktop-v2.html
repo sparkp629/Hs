@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AquaGuide - Expertise en aquascaping d'eau douce</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#afefdd",
+                        "on-surface-variant": "#3f4945",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-container": "#ff9472",
+                        "on-secondary": "#ffffff",
+                        "surface-variant": "#e2e2e2",
+                        "on-background": "#1a1c1c",
+                        "tertiary-container": "#7b2709",
+                        "primary": "#00342b",
+                        "on-surface": "#1a1c1c",
+                        "secondary-fixed-dim": "#71d7cd",
+                        "on-secondary-fixed": "#00201d",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb59e",
+                        "outline": "#707975",
+                        "outline-variant": "#bfc9c4",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary-fixed-dim": "#94d3c1",
+                        "on-tertiary": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed": "#3a0b00",
+                        "error-container": "#ffdad6",
+                        "on-primary-container": "#7ebdac",
+                        "on-error-container": "#93000a",
+                        "tertiary": "#591500",
+                        "on-error": "#ffffff",
+                        "background": "#f9f9f9",
+                        "on-primary-fixed": "#00201a",
+                        "secondary": "#006a63",
+                        "secondary-container": "#8bf1e6",
+                        "surface": "#f9f9f9",
+                        "on-tertiary-fixed-variant": "#7f2a0d",
+                        "surface-bright": "#f9f9f9",
+                        "on-primary-fixed-variant": "#065043",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed": "#8ef4e9",
+                        "on-primary": "#ffffff",
+                        "surface-tint": "#29695b",
+                        "inverse-on-surface": "#f0f1f1",
+                        "primary-container": "#004d40",
+                        "on-secondary-container": "#006f67",
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed-variant": "#00504a",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container-high": "#e8e8e8",
+                        "inverse-primary": "#94d3c1",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "stack-md": "16px",
+                        "section-gap": "80px",
+                        "stack-lg": "32px",
+                        "gutter": "24px",
+                        "stack-sm": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Playfair Display"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-caps": ["Inter"],
+                        "caption": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "display-lg-mobile": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+                        "caption": ["14px", { "lineHeight": "20px", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4, h5, h6, .font-display-lg, .font-headline-lg, .font-headline-md { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col pt-[88px]">
+<!-- TopNavBar (Shared Component) -->
+<header class="bg-surface/70 fixed top-0 w-full z-50 backdrop-blur-xl border-b border-secondary/10 flat no shadows transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="flex items-center gap-3 group" href="/">
+<img alt="AquaGuide Logo" class="w-10 h-10 object-contain rounded-full border border-outline-variant/30 group-hover:border-primary transition-colors" src="https://lh3.googleusercontent.com/aida/AP1WRLtmFuWMQIBWEfVXwco9FHFfwF_lv_wTFhLsJSGEi3YLuz5qqJ0yOmkyf7Pfxlzm6joK9aIL_kh1rxlqsheJALtgS--IltbJAJdPheEG3qiK-oUaMWOeiRzeIyWPusAFYZbsyZQfLXRQTK4xY12FUAfdkd7b2GKDSLrDgJaz3L93RKLsIwd-NorUgp6EI8tU0kIpe57zQ5AM49fnzvekaiYkTdkeVfPuMyEkjgAXX_iagQwGMkoFr_28Eg"/>
+<span class="text-headline-md font-headline-md text-primary">AquaGuide</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-body-md text-body-md transition-colors" href="#">Débuter</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:bg-surface-variant/20 px-3 py-1 rounded" href="#">Poissons</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:bg-surface-variant/20 px-3 py-1 rounded" href="#">Eau &amp; entretien</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors font-body-md text-body-md hover:bg-surface-variant/20 px-3 py-1 rounded" href="#">Matériel</a>
+</nav>
+<button class="text-primary hover:bg-surface-variant/20 p-2 rounded-full transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined font-variation-settings-'FILL' 0">search</span>
+</button>
+</div>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 space-y-stack-lg order-2 lg:order-1 mt-stack-lg lg:mt-0">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary">
+                        Un aquarium vivant.<br/>Sans naviguer à vue.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg leading-relaxed">
+                        AquaGuide vous accompagne pas à pas dans la création et l'entretien d'un écosystème aquatique sain, esthétique et pérenne. L'expertise de l'aquascaping à portée de main.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-stack-md">
+<button class="bg-[#ff9472] text-white px-8 py-4 rounded font-body-md text-body-md font-semibold hover:bg-[#e68566] transition-colors">
+                            Démarrer
+                        </button>
+<button class="border border-primary text-primary px-8 py-4 rounded font-body-md text-body-md font-semibold hover:bg-primary/5 transition-colors">
+                            Matériel
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-7 order-1 lg:order-2">
+<div class="rounded-xl overflow-hidden shadow-[0_20px_40px_-15px_rgba(0,52,43,0.1)]">
+<img alt="High-end aquascaped freshwater aquarium" class="w-full h-auto object-cover aspect-[1.79]" src="https://lh3.googleusercontent.com/aida/AP1WRLt5Llh0E4agxhe4NQmCtQv3wlrnMjeEoQdmddFbWJmnsGxYtTVUpi-QF5Fcg93r_yhSe3YJqOCW7HKJDley2lOwdeh_oEz2UE6cWBYtailEWWMUmar96iHB7fKv_PRyN1yFNAEtNoecfzWn-Ct4x1A_enum6bTHiE_zxKJoR7SXClvBR8619Ials2DzRN49vb0gRCI0yklkHsKczBwlaZwx2HtHPcGmmota7rAFzq65p4C5MmcTpDJyCPA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Intent Section -->
+<section class="bg-surface-container-low py-section-gap">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-lg max-w-2xl mx-auto">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-md">Votre parcours aquatique</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Maîtrisez chaque étape pour un aquarium épanoui.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<a class="group block bg-surface rounded-xl p-stack-lg border border-primary/10 hover:border-primary/30 hover:shadow-lg transition-all duration-300 relative overflow-hidden" href="#">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-fixed/20 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-primary mb-stack-md relative z-10" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm relative z-10">Choisir son bac</h3>
+<p class="font-body-md text-body-md text-on-surface-variant relative z-10">Volume, emplacement, et type de verre.</p>
+</a>
+<!-- Card 2 -->
+<a class="group block bg-surface rounded-xl p-stack-lg border border-primary/10 hover:border-primary/30 hover:shadow-lg transition-all duration-300 relative overflow-hidden" href="#">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-fixed/20 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-primary mb-stack-md relative z-10" style="font-variation-settings: 'FILL' 1;">eco</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm relative z-10">Peupler son monde</h3>
+<p class="font-body-md text-body-md text-on-surface-variant relative z-10">Sélection végétale et cohabitation animale.</p>
+</a>
+<!-- Card 3 -->
+<a class="group block bg-surface rounded-xl p-stack-lg border border-primary/10 hover:border-primary/30 hover:shadow-lg transition-all duration-300 relative overflow-hidden" href="#">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-fixed/20 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-primary mb-stack-md relative z-10" style="font-variation-settings: 'FILL' 1;">science</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm relative z-10">Maîtriser l'eau</h3>
+<p class="font-body-md text-body-md text-on-surface-variant relative z-10">Chimie de l'eau, cycle de l'azote et filtration.</p>
+</a>
+<!-- Card 4 -->
+<a class="group block bg-surface rounded-xl p-stack-lg border border-primary/10 hover:border-primary/30 hover:shadow-lg transition-all duration-300 relative overflow-hidden" href="#">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary-fixed/20 rounded-bl-full -mr-4 -mt-4 transition-transform group-hover:scale-110"></div>
+<span class="material-symbols-outlined text-4xl text-primary mb-stack-md relative z-10" style="font-variation-settings: 'FILL' 1;">settings_input_component</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm relative z-10">Équiper son bac</h3>
+<p class="font-body-md text-body-md text-on-surface-variant relative z-10">Éclairage, chauffage et substrat technique.</p>
+</a>
+</div>
+</div>
+</section>
+<!-- Editorial Articles (Bento Grid) -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="flex justify-between items-end mb-stack-lg border-b border-outline-variant/30 pb-stack-md">
+<h2 class="font-headline-lg text-headline-lg text-primary">Carnet de bord</h2>
+<a class="font-label-caps text-label-caps text-primary hover:text-secondary-fixed-dim flex items-center gap-1 transition-colors" href="#">
+                    TOUT LIRE <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-[300px]">
+<!-- Featured Article (Span 8) -->
+<article class="md:col-span-8 md:row-span-2 group relative rounded-xl overflow-hidden border border-primary/10">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A macro shot of vibrant red aquatic plant leaves underwater, showcasing delicate veins and oxygen bubbles pearl on the edges. High contrast against a dark teal background, dramatic lighting emphasizing texture. Serene and scientific aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK1OYf46Jm_rRiNRSEchcZ42fm9Wdxr4oa9vf72HUBIGvb4N560l8OXHZ85IifbUknBaVvQ6eVTZxYLr3n9Zakqydc_zKLrTZKU4lQTFfiR7dnZcBcwHVMpmnr8i155mNQh3VEIi9jo-0zHBmKQnnBZQ6Be4PGrHVgeU_GYWxmfe6iTmxBZVHGro6u8HgsX1QMYwXhUtecytudVM11Iw0FUugYLYjthozCUHcTX4P1ObgFFXqXFVSj3zj51WOmi10xs4c0CZlplBM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-lg w-full">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-3 py-1 rounded mb-stack-sm">PLANTES</span>
+<h3 class="font-headline-lg text-headline-lg text-white mb-stack-sm">L'art de l'Aponogeton : Majesté en arrière-plan</h3>
+<p class="font-body-md text-body-md text-surface-container-low max-w-2xl hidden md:block">Découvrez comment intégrer ces plantes bulbeuses spectaculaires pour créer un point focal naturel et dynamique dans votre aquarium.</p>
+</div>
+</article>
+<!-- Small Article 1 (Span 4) -->
+<article class="md:col-span-4 group relative rounded-xl overflow-hidden border border-primary/10">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A tranquil biotope aquarium simulating a South American blackwater river. Tannin-stained amber water, tangled driftwood branches, and scattered dried oak leaves on the sandy bottom. Soft, dappled lighting creates a moody, naturalistic atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTRTQMHPcK07oSGHVwKrld911RBmPbD439b3OMWEHo2-sxzXpJmNAZLlNdSK5ebEAqALghfafMLdJf_o9yU_T_HRk4Lg8DY5FBk24QK2fuMFeI7rfA24nmG6t83UMQPXv-i96sPNOTDG-h39IxloVvqZJnJ9DKmGiB3tPO_29xLTk5Du49wWLAB5ygDo_rh1Khc4aEhUb4KWm0qaSYZExZiubzKelANbuwOaBl8tgGtehaAwLuJwGqpneKeOrg1IzrtuSxxLxOiGg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-md w-full">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-2 py-0.5 rounded mb-stack-sm text-[10px]">BIOTOPES</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight">Le charme discret des bacs eau noire</h3>
+</div>
+</article>
+<!-- Small Article 2 (Span 4) -->
+<article class="md:col-span-4 group relative rounded-xl overflow-hidden border border-primary/10 bg-surface-container-low">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 mix-blend-multiply" data-alt="Close up of a modern, sleek canister filter intake pipe made of clear glass (lily pipe) creating a gentle vortex at the water surface of a pristine planted tank. Clean, minimalist aesthetic, focus on water clarity and engineering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx9Cj-9mGHw2hFvoc7i8O5jn65ewiBuVyXL3U1lVXS7KdW3O85CkShaiwEb9Q2oE6aZ63Gmar9tFKjp2VjpJfSMW0DX-t96qsY6OYEWHypp7fXicD1d6JQ1E-XvP_jMt7uV3_A16oJTl2YsfbyzrK0SU7xFWLGkqNmhNC5jb5UAvQHG8W_sPUz38MM-uBXztQ8RQLoPBW8b04w-Jq2Y2es6JlNI7cV4NofIkEooXOhpeFXfcCHhVAehFCG47ivpCr60Fl10cip_-k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-md w-full">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-2 py-0.5 rounded mb-stack-sm text-[10px]">TECHNIQUE</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight">Filtration : Verrerie ou plastique ?</h3>
+</div>
+</article>
+<!-- Small Article 3 (Span 4) -->
+<article class="md:col-span-4 group relative rounded-xl overflow-hidden border border-primary/10">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A school of tiny Rasbora brigittae swimming near lush green moss attached to a rough rock. The fish are bright red with a black stripe, contrasting sharply with the vivid green flora. Crisp macro photography, shallow depth of field." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBi7BKBHZAipTdCkH_1kSrEIdrfNJxfLV5Nv4Xqkvy92rsi-vmvaVrl8TIGqe06T4DVO6heFJPOHxqg-GDxJopREwxMGmIvRLYPBYNpLYwRqFLciVzrjmNeJ3JZ6uFjhzGwBU6PSVy_K2XkOgqwW92cPHLDdaOq91rLr2XUd9Hy3TJuBNDbB0lKogf7D1b2AqyPcQdW2qvUmkmCrDi16co61EK1HDOIRxusQCq-PnnZqhz_BRxPGKkluwM-5MOMn9uf3g_-HXGZuMA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-stack-md w-full">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-2 py-0.5 rounded mb-stack-sm text-[10px]">POISSONS</span>
+<h3 class="font-headline-md text-headline-md text-white leading-tight">Nano-poissons pour grands décors</h3>
+</div>
+</article>
+<!-- Small Article 4 (Span 8) -->
+<article class="md:col-span-8 group relative rounded-xl overflow-hidden border border-primary/10">
+<div class="absolute inset-0 bg-surface-container-low flex flex-col md:flex-row">
+<div class="w-full md:w-1/2 relative overflow-hidden h-48 md:h-full">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A beautifully organized aquascaping tool set, featuring long stainless steel tweezers and curved scissors resting on a piece of dark slate beside a small potted aquatic plant. Top-down view, clean and professional presentation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIwzm0G6d0m0FNABP7sM3luD3aoc3YhY9r-a9rlnh35-nUsi7o7mnbHheuV1za1IgC4xXuYfnRkyEnQDd2mI9tIlRXrbvcs9FOr1AsJvy7mgilxCzln17mQaMS21DwTE1uDoewFY9xKzxAU2a1QGm5Z-ZRFq3w-gAwr1KeilTdYFT4BpHgcDOpXHt1H6LzuSsjhKXVr-g7Z13l2XzNzH49OLRkJkqw8IiQAdhaOQ9jiivOZTgz3RE0pqwWGRvab6X9sjmareadEac"/>
+</div>
+<div class="w-full md:w-1/2 p-stack-lg flex flex-col justify-center bg-surface">
+<span class="inline-block bg-primary-fixed text-on-primary-fixed font-label-caps text-label-caps px-3 py-1 rounded mb-stack-sm self-start">ÉQUIPEMENT</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-stack-sm">Les outils indispensables du scaper</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pinces, ciseaux courbes et spatules : anatomie d'un kit de taille parfait pour entretenir votre paysage aquatique avec précision.</p>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Affiliate Banner -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="bg-primary rounded-xl p-stack-lg md:p-margin-desktop flex flex-col md:flex-row items-center gap-margin-desktop relative overflow-hidden shadow-xl">
+<!-- Decorative element -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-secondary-fixed/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>
+<div class="w-full md:w-1/3 relative z-10 shrink-0">
+<div class="bg-white rounded-lg p-stack-md flex items-center justify-center aspect-square shadow-inner border border-primary-fixed/20 relative">
+<span class="absolute top-2 left-2 bg-on-tertiary-container text-white font-label-caps text-[10px] px-2 py-1 rounded uppercase tracking-wider">Expert Choice</span>
+<img class="w-4/5 h-auto object-contain drop-shadow-md" data-alt="A sleek, modern rimless glass aquarium on an elegant dark wood stand, illuminated by a minimalist silver LED light fixture overhead. Clean lines, empty tank showcasing the high-clarity glass. Shot on a seamless white background, product photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfVe44xffNVKWeLS_1_4F8G45pHMoMT3D6LxI1IkJVUH-3N3tV0rd7iNPnwDfIug5fvytnUm-E_0tcCE5Hsj9UC0QLIH1gShZ52m108djENPzO7P1kkpgPVoOFrgmIjpU_59P4DJxCmewZTypVv3QyEaV_zxdeEm8zjnazrp72_zxjVN6khkQ4uprJphB7s6xNrw8i4xLR2NGPGJPmY2e7Qi_fdiqoox_1S9ZtY5Svz8NkWbvhktgGH8VZL1Tue_Pbx8wjSfrcdAc"/>
+</div>
+</div>
+<div class="w-full md:w-2/3 relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-white mb-stack-sm">AquaOne Precision 60</h2>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim mb-stack-lg max-w-xl">
+                        Le bac idéal pour débuter l'aquascaping. Verre extra-clair, joints invisibles et proportions parfaites pour créer une impression de profondeur saisissante.
+                    </p>
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+<button class="bg-[#ff9472] text-white px-8 py-3 rounded font-body-md text-body-md font-semibold hover:bg-[#e68566] transition-colors flex items-center gap-2">
+                            Voir le prix <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+<p class="font-caption text-caption text-surface-variant/70 italic max-w-xs">
+                            En achetant via ce lien, AquaGuide reçoit une petite commission qui aide à maintenir le site gratuit.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="bg-surface-container-low py-section-gap border-t border-primary/5">
+<div class="max-w-2xl mx-auto px-margin-mobile text-center">
+<span class="material-symbols-outlined text-5xl text-primary mb-stack-md" style="font-variation-settings: 'FILL' 0;">mail</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Rejoignez le courant</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-stack-lg">Recevez nos conseils mensuels d'aquascaping et nos sélections d'espèces, directement dans votre boîte de réception.</p>
+<form class="flex flex-col sm:flex-row gap-2 w-full max-w-md mx-auto">
+<input class="flex-grow bg-surface border border-outline-variant rounded px-4 py-3 font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary" placeholder="Votre adresse email" required="" type="email"/>
+<button class="bg-primary text-white px-6 py-3 rounded font-body-md text-body-md font-semibold hover:bg-primary-fixed-variant transition-colors whitespace-nowrap" type="submit">
+                        S'abonner
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-low w-full py-section-gap grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop max-w-container-max mx-auto flat no shadows opacity-80 hover:opacity-100 transition-opacity text-on-surface font-body-md text-body-md">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-stack-md">
+<span class="font-headline-md text-headline-md text-primary">AquaGuide</span>
+<p class="text-on-surface-variant text-sm">© 2024 AquaGuide. Expertise en aquascaping d'eau douce.</p>
+</div>
+<div class="col-span-1 flex flex-col gap-stack-sm">
+<h4 class="font-bold text-primary mb-2">Navigation</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">À Propos</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Partenariats</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="col-span-1 flex flex-col gap-stack-sm">
+<h4 class="font-bold text-primary mb-2">Légal</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Mentions Légales</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">Politique de Confidentialité</a>
+</div>
+<div class="col-span-1 flex flex-col gap-stack-sm">
+<h4 class="font-bold text-primary mb-2">Réseaux</h4>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
