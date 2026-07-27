@@ -1,0 +1,117 @@
+/* globals.css — socle DA partagé (MODULE 1). Les variables de couleur/police
+   sont injectées par DaProvider via daTokens(); ici on ne définit que la
+   structure, le reset et les styles des composants C1/C2/C5.
+   Règle C1 : la transparence informe, jamais d'accent. */
+
+:root {
+  --c-bg: #071a22;
+  --c-surface: #0d2731;
+  --c-ink: #e4f0f2;
+  --c-muted: #7fa0a8;
+  --c-accent: #e0b33c;
+  --c-line: #143a47;
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-text: "Newsreader", system-ui, sans-serif;
+  --font-utility: "Space Mono", ui-monospace, monospace;
+  --r: 0px;
+  --measure: 66ch;
+  --max: 1200px;
+  --s4: 1rem;
+  --s6: 1.5rem;
+  --s8: 2rem;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--font-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--c-accent); }
+
+main { display: block; }
+
+/* C1 — TransparencyBanner : NON-STICKY, premier élément du body.
+   Aucun accent ; fond discret, texte lisible. Bouton 44×44. */
+.transparency-banner {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+  padding: 8px var(--s6); /* ~32px mobile, 36px desktop via media query */
+  background: var(--c-surface);
+  color: var(--c-muted);
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--c-line);
+}
+.transparency-banner p { margin: 0; flex: 1; }
+.transparency-close {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 1px solid var(--c-line);
+  color: var(--c-muted);
+  font-size: 1.4rem;
+  cursor: pointer;
+  border-radius: var(--r);
+}
+@media (min-width: 768px) {
+  .transparency-banner { padding: 9px var(--s8); font-size: 0.9rem; }
+}
+
+/* C2 — SiteNav */
+.site-nav {
+  border-bottom: 1px solid var(--c-line);
+  background: var(--c-surface);
+}
+.nav-shell {
+  max-width: var(--max);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: var(--s6);
+  padding: var(--s4) var(--s6);
+}
+.brand { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; color: var(--c-ink); text-decoration: none; }
+.brand em { color: var(--c-accent); font-style: normal; }
+.main-nav { display: flex; gap: var(--s6); margin-left: auto; }
+.main-nav a { color: var(--c-ink); text-decoration: none; font-size: 0.95rem; }
+.main-nav a:hover { color: var(--c-accent); }
+.nav-actions { display: flex; gap: var(--s4); }
+.search-toggle, .menu-toggle {
+  background: transparent; border: 1px solid var(--c-line); color: var(--c-ink);
+  padding: 0.5rem 0.75rem; cursor: pointer; border-radius: var(--r);
+}
+.search-panel { max-width: var(--max); margin: 0 auto; padding: var(--s4) var(--s6); }
+.search-panel label { display: block; color: var(--c-muted); font-size: 0.9rem; margin-bottom: var(--s2); }
+.search-panel input { width: 100%; padding: 0.6rem; background: var(--c-bg); color: var(--c-ink); border: 1px solid var(--c-line); border-radius: var(--r); }
+.search-panel button { margin-top: var(--s2); padding: 0.6rem 1rem; background: var(--c-accent); color: var(--c-bg); border: 0; border-radius: var(--r); cursor: pointer; }
+@media (max-width: 767px) {
+  .main-nav { display: none; }
+  .main-nav.is-open { display: flex; flex-direction: column; position: absolute; left: 0; right: 0; background: var(--c-surface); padding: var(--s4) var(--s6); border-bottom: 1px solid var(--c-line); }
+  .search-label { display: none; }
+}
+
+/* C5 — PartnersBar */
+.partners-bar { max-width: var(--max); margin: 0 auto; padding: var(--s8) var(--s6); border-top: 1px solid var(--c-line); }
+.partners-bar h2 { font-family: var(--font-display); font-size: 1.1rem; color: var(--c-ink); }
+.partners-bar ul { list-style: none; padding: 0; display: grid; gap: var(--s4); }
+.partners-bar li { display: flex; flex-wrap: wrap; gap: var(--s4); align-items: baseline; color: var(--c-muted); }
+.partner-name { color: var(--c-ink); font-weight: 600; }
+.partners-disclaimer { color: var(--c-muted); font-size: 0.85rem; }
+
+/* Footer générique */
+.site-footer { border-top: 1px solid var(--c-line); background: var(--c-surface); }
+.footer-shell { max-width: var(--max); margin: 0 auto; display: grid; gap: var(--s8); padding: var(--s8) var(--s6); grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.footer-shell a { color: var(--c-muted); text-decoration: none; display: block; padding: 2px 0; }
+.footer-shell a:hover { color: var(--c-accent); }
+.footer-brand { font-family: var(--font-display); font-size: 1.2rem; color: var(--c-ink); text-decoration: none; }
+.footer-bottom { max-width: var(--max); margin: 0 auto; padding: var(--s4) var(--s6); border-top: 1px solid var(--c-line); display: flex; justify-content: space-between; gap: var(--s4); color: var(--c-muted); font-size: 0.8rem; flex-wrap: wrap; }
