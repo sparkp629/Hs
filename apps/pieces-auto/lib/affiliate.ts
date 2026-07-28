@@ -1,18 +1,30 @@
 import { site } from "@/lib/site";
+import productsData from "@/data/affiliate-products.json";
 
 const searches: Record<string, string> = {
-  "materiel-aquarium-debutant": "kit aquarium débutant 80 litres filtre chauffage",
-  "meilleur-filtre-aquarium": "filtre aquarium eau douce",
-  "nitrites-nitrates-ph-aquarium": "test gouttes aquarium nitrites nitrates ph",
-  "eau-aquarium-trouble": "test eau aquarium gouttes",
-  "cycle-azote-aquarium": "test nitrites aquarium gouttes",
-  "combattant-betta-prix-entretien": "aquarium betta filtre chauffage",
-  "crevettes-eau-douce-aquarium": "filtre exhausteur crevettes aquarium",
+  "ampoule-phare-homologation": "ampoule phare homologuée ece voiture",
+  "plaquettes-freins-compatibilite": "plaquettes frein avant compatibilité immatriculation",
+  "pare-chocs-entretien": "pare chocs avant voiture peint",
 };
 
-export function merchantLink(slug: string) {
-  const query = searches[slug] ?? "matériel aquarium eau douce";
+type ProductEntry = { type?: string; url?: string };
+
+export function merchantLink(slug: string, app = "pieces-auto"): string {
+  const registry = (productsData as any).products?.[app]?.[slug] as ProductEntry | undefined;
+  const tagOk = site.affiliate.amazon_tag && !site.affiliate.amazon_tag.startsWith("TODO");
+
+  if (registry && registry.type !== "service-non-amazon" && registry.url) {
+    return tagOk ? withTag(registry.url, site.affiliate.amazon_tag) : registry.url;
+  }
+  if (registry && registry.type === "service-non-amazon") return "";
+
+  const query = searches[slug] ?? "pièces auto entretien";
   const params = new URLSearchParams({ k: query });
-  if (site.affiliate.amazon_tag && !site.affiliate.amazon_tag.startsWith("TODO")) params.set("tag", site.affiliate.amazon_tag);
+  if (tagOk) params.set("tag", site.affiliate.amazon_tag);
   return `https://www.amazon.fr/s?${params.toString()}`;
+}
+
+function withTag(url: string, tag: string): string {
+  const sep = url.includes("?") ? "&" : "?";
+  return `${url}${sep}tag=${encodeURIComponent(tag)}`;
 }

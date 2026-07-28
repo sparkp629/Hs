@@ -3,7 +3,15 @@ import Link from "next/link";
 type Props = { href?: string; eyebrow?: string; title: string; text: string; label?: string };
 
 export function AffiliateCta({ href = "/kit-solaire-200w", eyebrow = "Le choix de la rédaction", title, text, label = "Voir les options recommandées" }: Props) {
-  const external = href.startsWith("http");
+  const external = !!href && href.startsWith("http");
+  if (!href) {
+    return (
+      <aside className="affiliate-cta">
+        <div className="cta-orb" aria-hidden="true"><span>✓</span></div>
+        <div className="cta-copy"><small>{eyebrow}</small><strong>{title}</strong><p>{text}</p></div>
+      </aside>
+    );
+  }
   return (
     <aside className="affiliate-cta">
       <div className="cta-orb" aria-hidden="true"><span>✓</span></div>

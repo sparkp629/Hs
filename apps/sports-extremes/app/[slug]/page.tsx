@@ -37,9 +37,21 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       <AffiliateDisclosure />
       <ArticleEnhancements slug={article.slug} title={article.title} description={article.description} />
       <div dangerouslySetInnerHTML={{ __html: article.html }} />
-      <AffiliateCta eyebrow="Lien rémunéré · Amazon" title="Besoin de passer à l’action ?" text="Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide." href={merchantLink(article.slug)} label="Voir le prix et la disponibilité" />
+      {(() => {
+        const serviceSlugs = ["saut-parachute-reservation", "parapente-biplace-decouverte", "canyoning-encadrement"];
+        const isService = serviceSlugs.includes(article.slug);
+        return (
+          <AffiliateCta
+            eyebrow={isService ? "Prestation encadrée" : "Lien rémunéré · Amazon"}
+            title={isService ? "Prêt à réserver votre activité ?" : "Besoin de passer à l’action ?"}
+            text={isService ? "Comparez les prestataires certifiés (brevet d’État, avis vérifiés) avant de réserver votre session." : "Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide."}
+            href={merchantLink(article.slug)}
+            label="Voir le prix et la disponibilité"
+          />
+        );
+      })()}
     </article>
-    <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/cycle-azote-aquarium"><small>À lire aussi</small><strong>Comprendre le cycle de l’azote</strong><span>Voir le guide →</span></Link></aside>
+    <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/parapente-biplace-decouverte"><small>À lire aussi</small><strong>Découvrir le parapente en biplace</strong><span>Voir le guide →</span></Link></aside>
     </div>
   );
 }
