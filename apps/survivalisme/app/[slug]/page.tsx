@@ -39,7 +39,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       <div dangerouslySetInnerHTML={{ __html: article.html }} />
       <AffiliateCta eyebrow="Lien rémunéré · Amazon" title="Besoin de passer à l’action ?" text="Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide." href={merchantLink(article.slug)} label="Voir le prix et la disponibilité" />
     </article>
-    <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/cycle-azote-aquarium"><small>À lire aussi</small><strong>Comprendre le cycle de l’azote</strong><span>Voir le guide →</span></Link></aside>
+    <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/filtre-eau-survie"><small>À lire aussi</small><strong>Choisir son filtre à eau</strong><span>Voir le guide →</span></Link></aside>
     </div>
   );
 }
