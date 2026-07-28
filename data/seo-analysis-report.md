@@ -118,3 +118,61 @@ faible et SERP dense.
 3. Composition SERP réelle (types de pages positionnées) — le `allintitle`
    seul ne dit pas si ce sont des fabricants, OPA ou blogs.
 4. Taux de commission Amazon réel par catégorie (si officialisé > 7/10/15%).
+
+---
+
+## 6. ANNEXE — Passe 2 (2026-07-28, données fusionnées)
+
+Rejoué les seeds `NA` de la passe 1 + ajout longue traîne (~6 seeds/niche).
+Total : 63 seeds sur 6 niches. Détail complet : `data/seo-analysis-p2.json`.
+
+Agrégats fusionnés (passe 1 + 2) :
+
+| Niche | Seeds | Vol total | Vol moy | Allintitle moy | CPC moy | Comp moy | # opp (KGR<100 & vol≥100) |
+|---|---|---|---|---|---|---|---|
+| peche-carpe | 11 | 2 347 | 293 | 7 130 | 0,47 € | 0,75 | 4 |
+| pieces-auto | 11 | 33 468 | 3 719 | 305 804 | 0,79 € | 0,81 | 4 |
+| solaire-nomade | 9 | 712 | 89 | 4 636 | 0,71 € | 1,0 | 1 |
+| sport-indoor | 11 | 32 496 | 3 611 | 22 203 | 0,62 € | 1,0 | 7 |
+| sports-extremes | 11 | 72 962 | 7 296 | 95 145 | 1,02 € | 0,44 | 6 |
+| survivalisme | 10 | 17 243 | 4 311 | 13 650 | 0,27 € | 1,0 | 3 |
+
+Faits marquants passe 2 :
+- **sport-indoor** se confirme comme la niche la plus dense en opportunités :
+  le **vélo d'appartement pliable** (vol 450, KGR 0,64) et l'**vélo elliptique**
+  (vol 24 200, KGR 1,24) sont d'excellents golden ratio, avec un AOV élevé
+  (gros équipements) → meilleur potentiel commissionnel net.
+- **survivalisme** : le vocabulaire précis ("sac 72h", "lyophilisé 25 ans",
+  "filtre gravitaire", "kit premier secours") reste **NA chez Haloscan** →
+  niche mal indexée par l'outil = SERP potentiellement plus ouverte, mais
+  volume mesurable faible. La couverture de survie (couverture 13 500 vol, KGR
+  0,49) confirme un socle. CPC toujours très bas (0,27 €) = monétisation ads
+  faible, dépendante des commissions produits.
+- **solaire-nomade** : volumes toujours faibles (89/seed) et plusieurs NA
+  persistants → niche de passion à fort AOV mais trafic limité ; à confirmer
+  via recherche complémentaire (Google Search Console à lancer).
+- **sports-extremes** : confirmé volume massif + KGR bas, MAIS prestations
+  (0 commission Amazon). Les opportunités listées (saut, parapente, canyoning,
+  escalade) ne rapportent qu'en partenariat prestataire direct.
+
+## 7. VERDICT ACTUALISÉ (3-6 niches prioritaires)
+
+Ordre d'attaque recommandé (SEO pur + potentiel commissionnel) :
+1. **sport-indoor** — densité d'opportunités (7 seeds KGR<100), AOV élevé,
+   volumes décents. Meilleur ratio effort/commission.
+2. **peche-carpe** — golden ratio sur 4 seeds, intention achat forte, concurrence
+   SERP faible. Trafic modeste mais très convertible.
+3. **survivalisme** — KGR bas, AOV produit correct, mais outil mal indexé
+   (volume mesurable faible) et CPC quasi nul. À sécuriser via contenu longue
+   traîne + GSC.
+4. **pieces-auto** — volume énorme mais SERP saturée par fabricants/OPA ;
+   attaquer uniquement les opportunités ciblées (ampoule H7, pare-chocs peints,
+   feux anti-brouillard), pas la tête de pont.
+5. **solaire-nomade** — fort AOV, mais volume faible + données incomplètes ;
+   garder en veille, lancer GSC.
+6. **sports-extremes** — exclue du périmètre Amazon (prestations) ; ne traiter
+   que si partenariats prestataires négociés à part.
+
+⚠ Tout verdict reste conditionné aux données manquantes §5 (AOV/conversion
+réels, composition SERP, seeds NA résiduels). Le modèle financier §3 reste
+indicatif (hypothèses AOV 60-180 €, conv 1,5 %).
