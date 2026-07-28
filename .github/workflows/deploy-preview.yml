@@ -1,0 +1,60 @@
+name: Deploy pilot preview (aquariophilie)
+
+# Déploie la preview Vercel du site pilote apps/aquariophilie à chaque push sur main
+# et manuellement via workflow_dispatch.
+# Prérequis (côté repo GitHub > Settings > Secrets) :
+#   - VERCEL_TOKEN : token d'accès Vercel (laissé tel quel, lu ici en CI)
+# Le projet Vercel doit déjà être créé (rootDirectory apps/aquariophilie, framework nextjs).
+# Si le projet Vercel n'existe pas encore, ajouter --prebuilt + création via `vercel project`.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/aquariophilie/**"
+      - "packages/**"
+      - "pnpm-lock.yaml"
+      - "vercel.json"
+      - ".github/workflows/deploy-preview.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: preview-aquariophilie
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.32.1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build pilot
+        working-directory: apps/aquariophilie
+        run: pnpm build
+
+      - name: Deploy preview (Vercel)
+        working-directory: apps/aquariophilie
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+        run: |
+          npm i -g vercel@latest
+          # --prebuilt : on déploie le build local déjà effectué (next build)
+          vercel deploy --prebuilt --token="$VERCEL_TOKEN" --yes
