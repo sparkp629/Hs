@@ -1,0 +1,470 @@
+{
+  "peche-carpe": [
+    {
+      "seed": "canne carpe",
+      "serp_date": "2026-07-06",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "pecheur.com"
+        },
+        {
+          "pos": 2,
+          "domain": "pacificpeche.com"
+        },
+        {
+          "pos": 3,
+          "domain": "decathlon.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "cotesetlacs.fr"
+        },
+        {
+          "pos": 5,
+          "domain": "terreseteaux.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "chronocarpe.com"
+        },
+        {
+          "pos": 7,
+          "domain": "hainaut-peche.com"
+        },
+        {
+          "pos": 8,
+          "domain": "idealo.fr"
+        }
+      ]
+    },
+    {
+      "seed": "moulinet carpe",
+      "serp_date": "2026-06-26",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "pecheur.com"
+        },
+        {
+          "pos": 2,
+          "domain": "chronocarpe.com"
+        },
+        {
+          "pos": 3,
+          "domain": "fr.daiwacarp.com"
+        },
+        {
+          "pos": 4,
+          "domain": "pacificpeche.com"
+        },
+        {
+          "pos": 5,
+          "domain": "carpeconcept.com"
+        },
+        {
+          "pos": 6,
+          "domain": "decathlon.fr"
+        },
+        {
+          "pos": 7,
+          "domain": "terreseteaux.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "pechepromo.fr"
+        }
+      ]
+    }
+  ],
+  "pieces-auto": [
+    {
+      "seed": "ampoule H7 LED",
+      "serp_date": "2026-07-11",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "ledperf.com"
+        },
+        {
+          "pos": 2,
+          "domain": "next-tech-france.com"
+        },
+        {
+          "pos": 3,
+          "domain": "norauto.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "france-xenon.com"
+        },
+        {
+          "pos": 5,
+          "domain": "amazon.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "cnjy-led.fr"
+        },
+        {
+          "pos": 7,
+          "domain": "mister-auto.com"
+        },
+        {
+          "pos": 8,
+          "domain": "carter-cash.com"
+        }
+      ]
+    },
+    {
+      "seed": "plaquettes frein",
+      "serp_date": "2026-07-06",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "carter-cash.com"
+        },
+        {
+          "pos": 2,
+          "domain": "feuvert.fr"
+        },
+        {
+          "pos": 3,
+          "domain": "norauto.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "autodistribution.fr"
+        },
+        {
+          "pos": 5,
+          "domain": "roady.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "oscaro.com"
+        },
+        {
+          "pos": 7,
+          "domain": "fr.cowboy.com"
+        },
+        {
+          "pos": 8,
+          "domain": "ultraperformance.fr"
+        }
+      ]
+    }
+  ],
+  "solaire-nomade": [
+    {
+      "seed": "panneau solaire pliable",
+      "serp_date": "2026-06-27",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "myshop-solaire.com"
+        },
+        {
+          "pos": 2,
+          "domain": "batterie-solaire.com"
+        },
+        {
+          "pos": 3,
+          "domain": "mon-fourgon.shop"
+        },
+        {
+          "pos": 4,
+          "domain": "decathlon.fr"
+        },
+        {
+          "pos": 5,
+          "domain": "solaris-store.com"
+        },
+        {
+          "pos": 6,
+          "domain": "ase-energy.com"
+        },
+        {
+          "pos": 7,
+          "domain": "fr.ecoflow.com"
+        },
+        {
+          "pos": 8,
+          "domain": "eza.fr"
+        }
+      ]
+    },
+    {
+      "seed": "batterie LiFePO4 12V",
+      "serp_date": "2026-06-13",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "redodopower.fr"
+        },
+        {
+          "pos": 2,
+          "domain": "batteryempire.fr"
+        },
+        {
+          "pos": 3,
+          "domain": "svb-marine.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "fr.litime.com"
+        },
+        {
+          "pos": 5,
+          "domain": "amazon.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "ipowerqueen.de"
+        },
+        {
+          "pos": 7,
+          "domain": "power-manutention.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "masolise.com"
+        }
+      ]
+    }
+  ],
+  "sport-indoor": [
+    {
+      "seed": "rameur pliable",
+      "serp_date": "2026-07-24",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "decathlon.fr"
+        },
+        {
+          "pos": 2,
+          "domain": "carefitness.com"
+        },
+        {
+          "pos": 3,
+          "domain": "amazon.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "skandika.com"
+        },
+        {
+          "pos": 5,
+          "domain": "idealo.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "coach-rameur.com"
+        },
+        {
+          "pos": 7,
+          "domain": "fitnessboutique.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "machinemusculation.com"
+        }
+      ]
+    },
+    {
+      "seed": "velo elliptique",
+      "serp_date": "2026-07-22",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "carefitness.com"
+        },
+        {
+          "pos": 2,
+          "domain": "decathlon.fr"
+        },
+        {
+          "pos": 3,
+          "domain": "salter.es"
+        },
+        {
+          "pos": 4,
+          "domain": "fitnessboutique.fr"
+        },
+        {
+          "pos": 5,
+          "domain": "nordictrack.com"
+        },
+        {
+          "pos": 6,
+          "domain": "sport-passion.fr"
+        },
+        {
+          "pos": 7,
+          "domain": "intersport.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "fitpark.fr"
+        }
+      ]
+    }
+  ],
+  "sports-extremes": [
+    {
+      "seed": "canyoning",
+      "serp_date": "2026-07-28",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "fr.wikipedia.org"
+        },
+        {
+          "pos": 2,
+          "domain": "maisonducanyoning.fr"
+        },
+        {
+          "pos": 3,
+          "domain": "adrenactive.com"
+        },
+        {
+          "pos": 4,
+          "domain": "annecycanyoning.com"
+        },
+        {
+          "pos": 5,
+          "domain": "tignes.net"
+        },
+        {
+          "pos": 6,
+          "domain": "ospeed.fr"
+        },
+        {
+          "pos": 7,
+          "domain": "ariegepyrenees.com"
+        },
+        {
+          "pos": 8,
+          "domain": "vertical-aventure.com"
+        }
+      ]
+    },
+    {
+      "seed": "saut en parachute",
+      "serp_date": "2026-07-25",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "funbooker.com"
+        },
+        {
+          "pos": 2,
+          "domain": "4000m.com"
+        },
+        {
+          "pos": 3,
+          "domain": "vendee-evasion.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "verticaltair.fr"
+        },
+        {
+          "pos": 5,
+          "domain": "sport-decouverte.com"
+        },
+        {
+          "pos": 6,
+          "domain": "accel-air.com"
+        },
+        {
+          "pos": 7,
+          "domain": "boutique.aair-parachutisme.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "abeilleparachutisme.fr"
+        }
+      ]
+    }
+  ],
+  "survivalisme": [
+    {
+      "seed": "kit survie",
+      "serp_date": "2026-06-18",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "info.gouv.fr"
+        },
+        {
+          "pos": 2,
+          "domain": "securite-civile.interieur.gouv.fr"
+        },
+        {
+          "pos": 3,
+          "domain": "lyophilise.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "oxsitis.com"
+        },
+        {
+          "pos": 5,
+          "domain": "amazon.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "materiel-aventure.fr"
+        },
+        {
+          "pos": 7,
+          "domain": "lyo-emergency.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "soldat.fr"
+        }
+      ]
+    },
+    {
+      "seed": "ration de survie",
+      "serp_date": "2026-06-16",
+      "top_domains": [
+        {
+          "pos": 1,
+          "domain": "lyophilise.fr"
+        },
+        {
+          "pos": 2,
+          "domain": "amazon.fr"
+        },
+        {
+          "pos": 3,
+          "domain": "lyo-emergency.fr"
+        },
+        {
+          "pos": 4,
+          "domain": "livingactive.fr"
+        },
+        {
+          "pos": 5,
+          "domain": "medisafe.fr"
+        },
+        {
+          "pos": 6,
+          "domain": "inuka.com"
+        },
+        {
+          "pos": 7,
+          "domain": "soldat.fr"
+        },
+        {
+          "pos": 8,
+          "domain": "mouton-resilient.com"
+        }
+      ]
+    }
+  ]
+}
