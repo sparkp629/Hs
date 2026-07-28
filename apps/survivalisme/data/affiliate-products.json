@@ -3,10 +3,10 @@
   "products": {
     "survivalisme": {
       "filtre-eau-survie": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/filtre-%C3%A0-eau-survie/s?k=filtre+%C3%A0+eau+survie",
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/Purewell/dp/B0FNMH8VNC",
         "intention": "Filtre eau survie 0.01 micron (Purewell, Bachgold)",
-        "markdown": "[Filtre eau survie 0.01 micron](https://www.amazon.fr/filtre-%C3%A0-eau-survie/s?k=filtre+%C3%A0+eau+survie)"
+        "markdown": "[Filtre eau survie 0.01 micron](https://www.amazon.fr/-/en/Purewell/dp/B0FNMH8VNC)"
       },
       "lyophilise-25-ans": {
         "type": "recherche",
@@ -15,16 +15,16 @@
         "markdown": "[Ration lyophilisée 25 ans](https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans)"
       },
       "sac-urgence-72h": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/s?k=sac+urgence+72h",
+        "type": "produit",
+        "url": "https://www.amazon.fr/durgence-personnes-catastrophes-naturelles-situations/dp/B0FBXMYSW6",
         "intention": "Sac d'urgence 72h complet",
-        "markdown": "[Sac d'urgence 72h complet](https://www.amazon.fr/s?k=sac+urgence+72h)"
+        "markdown": "[Sac d'urgence 72h complet](https://www.amazon.fr/durgence-personnes-catastrophes-naturelles-situations/dp/B0FBXMYSW6)"
       },
       "eau-courante-filtrer-randonnee": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/filtre-%C3%A0-eau-randonn%C3%A9e/s?k=filtre+%C3%A0+eau+randonn%C3%A9e",
+        "type": "produit",
+        "url": "https://www.amazon.fr/Sawyer-Mini-water-filter-system/dp/B00UJHLMJW",
         "intention": "Filtre à eau nomade / paille filtrante randonnée (Sawyer, LifeStraw)",
-        "markdown": "[Filtre à eau nomade / paille filtrante randonnée](https://www.amazon.fr/filtre-%C3%A0-eau-randonn%C3%A9e/s?k=filtre+%C3%A0+eau+randonn%C3%A9e)"
+        "markdown": "[Filtre à eau nomade / paille filtrante randonnée](https://www.amazon.fr/Sawyer-Mini-water-filter-system/dp/B00UJHLMJW)"
       },
       "liste-courses-preparation-crise": {
         "type": "recherche",

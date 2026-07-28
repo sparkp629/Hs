@@ -2,27 +2,132 @@
   "_comment": "URLs de PRODUITS/SERVICES identifiés pour chaque article. Champs: type = 'produit' (fiche /dp/ Amazon réelle), 'recherche' (URL de recherche Amazon valide, à taguer via l'interface Partenaires), 'service-non-amazon' (pas de produit Amazon -> pas de CTA). Champ 'markdown' = lien au format [intitulé](url) pointant vers la fiche produit quand elle existe, sinon vers la recherche. Ne jamais inventer d'ASIN. Taguer via Amazon Partenaires (coller l'URL -> génère le lien avec votre tag), puis remplacer 'url' par le lien tagué.",
   "products": {
     "aquariophilie": {
-      "meilleur-filtre-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/filtre-externe-aquarium/s?k=filtre+externe+aquarium", "intention": "Filtre externe (SunSun HW-404B 2000L/h, EXLECO 1000L/h cités)", "markdown": "[Filtre externe aquarium](https://www.amazon.fr/filtre-externe-aquarium/s?k=filtre+externe+aquarium)" },
-      "meilleur-chauffage-aquarium": { "type": "produit", "url": "https://www.amazon.fr/GlowUp-100W-Submersible-Chauffe-Aquarium-Aquarium/dp/B0CXS5PLJ2", "intention": "Chauffage verre 100W submersible (ex GlowUp / DoRight)", "markdown": "[Chauffage aquarium 100W submersible](https://www.amazon.fr/GlowUp-100W-Submersible-Chauffe-Aquarium-Aquarium/dp/B0CXS5PLJ2)" },
-      "materiel-aquarium-debutant": { "type": "produit", "url": "https://www.amazon.fr/Tetra-StaterLine-284050-Aquarium-Starter/dp/B07JNV1BS7", "intention": "Aquarium complet 80L starter (meuble Tetra) ou cuve nue", "markdown": "[Aquarium complet 80L starter Tetra](https://www.amazon.fr/Tetra-StaterLine-284050-Aquarium-Starter/dp/B07JNV1BS7)" },
-      "eclairage-led-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/RAMPE-LED-AQUARIUM/s?k=RAMPE+LED+AQUARIUM", "intention": "Rampe LED spectre complet 24/7", "markdown": "[Rampe LED aquarium spectre complet](https://www.amazon.fr/RAMPE-LED-AQUARIUM/s?k=RAMPE+LED+AQUARIUM)" },
-      "quelle-taille-aquarium-choisir": { "type": "recherche", "url": "https://www.amazon.fr/cuve-aquarium-100l/s?k=cuve+aquarium+100l", "intention": "Cuve nue 80-100L", "markdown": "[Cuve aquarium nue 80-100L](https://www.amazon.fr/cuve-aquarium-100l/s?k=cuve+aquarium+100l)" },
-      "nitrites-nitrates-ph-aquarium": { "type": "produit", "url": "https://www.amazon.fr/ICA-Labs-NT170-Multi-Test/dp/B00L5I8N64", "intention": "Kit tests gouttes NT Labs (NH3/nitrite/nitrate/pH/KH/GH)", "markdown": "[Kit tests gouttes NT Labs](https://www.amazon.fr/ICA-Labs-NT170-Multi-Test/dp/B00L5I8N64)" },
-      "demarrer-premier-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/kit-aquarium-debutant/s?k=kit+aquarium+debutant", "intention": "Kit aquarium complet débutant (cuve + filtre + chauffage)", "markdown": "[Kit aquarium complet débutant](https://www.amazon.fr/kit-aquarium-debutant/s?k=kit+aquarium+debutant)" },
-      "cycle-azote-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/bacteries-aquarium/s?k=bacteries+aquarium", "intention": "Bactéries nitrifiantes / démarrage bac (API Quick Start, JBL Denitrol)", "markdown": "[Bactéries aquarium démarrage bac](https://www.amazon.fr/bacteries-aquarium/s?k=bacteries+aquarium)" },
-      "changement-eau-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/siphon-aquarium/s?k=siphon+aquarium", "intention": "Siphon / changeur d'eau aquarium", "markdown": "[Siphon changeur d'eau aquarium](https://www.amazon.fr/siphon-aquarium/s?k=siphon+aquarium)" },
-      "eau-aquarium-trouble": { "type": "recherche", "url": "https://www.amazon.fr/floculant-aquarium/s?k=floculant+aquarium", "intention": "Floculant / clarifiant eau trouble (JBL, Tetra)", "markdown": "[Floculant clarifiant eau trouble aquarium](https://www.amazon.fr/floculant-aquarium/s?k=floculant+aquarium)" },
-      "eau-verte-algues-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/anti-algues-aquarium/s?k=anti-algues+aquarium", "intention": "Traitement anti-algues / UV-C stérilisateur", "markdown": "[Traitement anti-algues aquarium](https://www.amazon.fr/anti-algues-aquarium/s?k=anti-algues+aquarium)" },
-      "cohabitation-poissons-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/aquarium-community/s?k=aquarium+poissons+community", "intention": "Poissons communautaires paisibles (tétras, rasboras, corydoras)", "markdown": "[Poissons communautaires paisibles](https://www.amazon.fr/aquarium-community/s?k=aquarium+poissons+community)" },
-      "combien-coute-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/aquarium-100L/s?k=aquarium+100L", "intention": "Aquarium 100L complet (fourchette budget matériel)", "markdown": "[Aquarium 100L complet](https://www.amazon.fr/aquarium-100L/s?k=aquarium+100L)" },
-      "crevettes-eau-douce-aquarium": { "type": "recherche", "url": "https://www.amazon.fr/crevettes-aquarium/s?k=crevettes+aquarium", "intention": "Crevettes eau douce (Red Cherry, Amano) + cachettes", "markdown": "[Crevettes eau douce aquarium](https://www.amazon.fr/crevettes-aquarium/s?k=crevettes+aquarium)" },
-      "escargots-aquarium-utiles-nuisibles": { "type": "recherche", "url": "https://www.amazon.fr/escargots-aquarium/s?k=escargots+aquarium", "intention": "Escargots utiles (Planorbe, Néritina) ou piège limaces", "markdown": "[Escargots utiles aquarium](https://www.amazon.fr/escargots-aquarium/s?k=escargots+aquarium)" },
-      "poisson-rouge-verites": { "type": "recherche", "url": "https://www.amazon.fr/poisson-rouge-aquarium/s?k=poisson+rouge+aquarium", "intention": "Bocal/petit aquarium poisson rouge (mini 30L recommandé)", "markdown": "[Aquarium poisson rouge](https://www.amazon.fr/poisson-rouge-aquarium/s?k=poisson+rouge+aquarium)" },
-      "poissons-eau-froide-sans-chauffage": { "type": "recherche", "url": "https://www.amazon.fr/poissons-eau-froide/s?k=poissons+eau+froide", "intention": "Poissons eau froide sans chauffage (vonnéo, tanche, white cloud)", "markdown": "[Poissons eau froide sans chauffage](https://www.amazon.fr/poissons-eau-froide/s?k=poissons+eau+froide)" },
-      "poissons-eau-chaude-tropicaux": { "type": "recherche", "url": "https://www.amazon.fr/poissons-tropicaux-aquarium/s?k=poissons+tropicaux+aquarium", "intention": "Poissons tropicaux (guppys, néons, scalaires)", "markdown": "[Poissons tropicaux aquarium](https://www.amazon.fr/poissons-tropicaux-aquarium/s?k=poissons+tropicaux+aquarium)" },
-      "poissons-eau-douce-debutant": { "type": "recherche", "url": "https://www.amazon.fr/aquarium-poissons-debutant/s?k=aquarium+poissons+debutant", "intention": "Poissons débutant robustes (guppy, platy, corydoras)", "markdown": "[Poissons débutant robustes](https://www.amazon.fr/aquarium-poissons-debutant/s?k=aquarium+poissons+debutant)" },
-      "combattant-betta-prix-entretien": { "type": "recherche", "url": "https://www.amazon.fr/betta-aquarium/s?k=betta+aquarium", "intention": "Aquarium betta 10-20L + nourriture betta", "markdown": "[Aquarium betta 10-20L](https://www.amazon.fr/betta-aquarium/s?k=betta+aquarium)" },
-      "meilleur-aquarium-debutant": { "type": "recherche", "url": "https://www.amazon.fr/aquarium-debutant-100l/s?k=aquarium+debutant+100l", "intention": "Aquarium débutant 80-100L tout équipé", "markdown": "[Aquarium débutant 80-100L tout équipé](https://www.amazon.fr/aquarium-debutant-100l/s?k=aquarium+debutant+100l)" }
+      "meilleur-filtre-aquarium": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/SunSun-External-Aquarium-Filtration-Materials/dp/B005WT9FH8",
+        "intention": "Filtre externe (SunSun HW-404B 2000L/h, EXLECO 1000L/h cités)",
+        "markdown": "[Filtre externe aquarium](https://www.amazon.fr/-/en/SunSun-External-Aquarium-Filtration-Materials/dp/B005WT9FH8)"
+      },
+      "meilleur-chauffage-aquarium": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/GlowUp-100W-Submersible-Chauffe-Aquarium-Aquarium/dp/B0CXS5PLJ2",
+        "intention": "Chauffage verre 100W submersible (ex GlowUp / DoRight)",
+        "markdown": "[Chauffage aquarium 100W submersible](https://www.amazon.fr/GlowUp-100W-Submersible-Chauffe-Aquarium-Aquarium/dp/B0CXS5PLJ2)"
+      },
+      "materiel-aquarium-debutant": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/Tetra-StaterLine-284050-Aquarium-Starter/dp/B07JNV1BS7",
+        "intention": "Aquarium complet 80L starter (meuble Tetra) ou cuve nue",
+        "markdown": "[Aquarium complet 80L starter Tetra](https://www.amazon.fr/Tetra-StaterLine-284050-Aquarium-Starter/dp/B07JNV1BS7)"
+      },
+      "eclairage-led-aquarium": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/RAMPE-LED-AQUARIUM/s?k=RAMPE+LED+AQUARIUM",
+        "intention": "Rampe LED spectre complet 24/7",
+        "markdown": "[Rampe LED aquarium spectre complet](https://www.amazon.fr/RAMPE-LED-AQUARIUM/s?k=RAMPE+LED+AQUARIUM)"
+      },
+      "quelle-taille-aquarium-choisir": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/cuve-aquarium-100l/s?k=cuve+aquarium+100l",
+        "intention": "Cuve nue 80-100L",
+        "markdown": "[Cuve aquarium nue 80-100L](https://www.amazon.fr/cuve-aquarium-100l/s?k=cuve+aquarium+100l)"
+      },
+      "nitrites-nitrates-ph-aquarium": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/ICA-Labs-NT170-Multi-Test/dp/B00L5I8N64",
+        "intention": "Kit tests gouttes NT Labs (NH3/nitrite/nitrate/pH/KH/GH)",
+        "markdown": "[Kit tests gouttes NT Labs](https://www.amazon.fr/ICA-Labs-NT170-Multi-Test/dp/B00L5I8N64)"
+      },
+      "demarrer-premier-aquarium": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/kit-aquarium-debutant/s?k=kit+aquarium+debutant",
+        "intention": "Kit aquarium complet débutant (cuve + filtre + chauffage)",
+        "markdown": "[Kit aquarium complet débutant](https://www.amazon.fr/kit-aquarium-debutant/s?k=kit+aquarium+debutant)"
+      },
+      "cycle-azote-aquarium": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/Fritz-Turbo-Start-Fresh-Water/dp/B084H39HTG",
+        "intention": "Bactéries nitrifiantes / démarrage bac (API Quick Start, JBL Denitrol)",
+        "markdown": "[Bactéries aquarium démarrage bac](https://www.amazon.fr/-/en/Fritz-Turbo-Start-Fresh-Water/dp/B084H39HTG)"
+      },
+      "changement-eau-aquarium": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/SEAOURA-SR-527-Aquarium-Siphon-Pump/dp/B0FNM8BCY7",
+        "intention": "Siphon / changeur d'eau aquarium",
+        "markdown": "[Siphon changeur d'eau aquarium](https://www.amazon.fr/-/en/SEAOURA-SR-527-Aquarium-Siphon-Pump/dp/B0FNM8BCY7)"
+      },
+      "eau-aquarium-trouble": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/JBL-Detoxol-Water-Treatment-Aquariums/dp/B07TKN1CH2",
+        "intention": "Floculant / clarifiant eau trouble (JBL, Tetra)",
+        "markdown": "[Floculant clarifiant eau trouble aquarium](https://www.amazon.fr/-/en/JBL-Detoxol-Water-Treatment-Aquariums/dp/B07TKN1CH2)"
+      },
+      "eau-verte-algues-aquarium": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/anti-algues-aquarium/s?k=anti-algues+aquarium",
+        "intention": "Traitement anti-algues / UV-C stérilisateur",
+        "markdown": "[Traitement anti-algues aquarium](https://www.amazon.fr/anti-algues-aquarium/s?k=anti-algues+aquarium)"
+      },
+      "cohabitation-poissons-aquarium": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/aquarium-community/s?k=aquarium+poissons+community",
+        "intention": "Poissons communautaires paisibles (tétras, rasboras, corydoras)",
+        "markdown": "[Poissons communautaires paisibles](https://www.amazon.fr/aquarium-community/s?k=aquarium+poissons+community)"
+      },
+      "combien-coute-aquarium": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/aquarium-100L/s?k=aquarium+100L",
+        "intention": "Aquarium 100L complet (fourchette budget matériel)",
+        "markdown": "[Aquarium 100L complet](https://www.amazon.fr/aquarium-100L/s?k=aquarium+100L)"
+      },
+      "crevettes-eau-douce-aquarium": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/crevettes-aquarium/s?k=crevettes+aquarium",
+        "intention": "Crevettes eau douce (Red Cherry, Amano) + cachettes",
+        "markdown": "[Crevettes eau douce aquarium](https://www.amazon.fr/crevettes-aquarium/s?k=crevettes+aquarium)"
+      },
+      "escargots-aquarium-utiles-nuisibles": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/Lot-escargots-pour-aquarium-1-2/dp/B00ZVFD5RO",
+        "intention": "Escargots utiles (Planorbe, Néritina) ou piège limaces",
+        "markdown": "[Escargots utiles aquarium](https://www.amazon.fr/Lot-escargots-pour-aquarium-1-2/dp/B00ZVFD5RO)"
+      },
+      "poisson-rouge-verites": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/poisson-rouge-aquarium/s?k=poisson+rouge+aquarium",
+        "intention": "Bocal/petit aquarium poisson rouge (mini 30L recommandé)",
+        "markdown": "[Aquarium poisson rouge](https://www.amazon.fr/poisson-rouge-aquarium/s?k=poisson+rouge+aquarium)"
+      },
+      "poissons-eau-froide-sans-chauffage": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/poissons-froide-laquarium-bassin-jardin/dp/3893561439",
+        "intention": "Poissons eau froide sans chauffage (vonnéo, tanche, white cloud)",
+        "markdown": "[Poissons eau froide sans chauffage](https://www.amazon.fr/poissons-froide-laquarium-bassin-jardin/dp/3893561439)"
+      },
+      "poissons-eau-chaude-tropicaux": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/Poissons-daquarium-Conna%C3%AEtre-reconna%C3%AEtre-tropicaux/dp/2914571828",
+        "intention": "Poissons tropicaux (guppys, néons, scalaires)",
+        "markdown": "[Poissons tropicaux aquarium](https://www.amazon.fr/Poissons-daquarium-Conna%C3%AEtre-reconna%C3%AEtre-tropicaux/dp/2914571828)"
+      },
+      "poissons-eau-douce-debutant": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/aquarium-poissons-debutant/s?k=aquarium+poissons+debutant",
+        "intention": "Poissons débutant robustes (guppy, platy, corydoras)",
+        "markdown": "[Poissons débutant robustes](https://www.amazon.fr/aquarium-poissons-debutant/s?k=aquarium+poissons+debutant)"
+      },
+      "combattant-betta-prix-entretien": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/Tabletop-Aquarium-12x8x10cm-Ventilation-Colleagues/dp/B0F28LCVX4",
+        "intention": "Aquarium betta 10-20L + nourriture betta",
+        "markdown": "[Aquarium betta 10-20L](https://www.amazon.fr/-/en/Tabletop-Aquarium-12x8x10cm-Ventilation-Colleagues/dp/B0F28LCVX4)"
+      },
+      "meilleur-aquarium-debutant": {
+        "type": "produit",
+        "url": "https://www.amazon.fr/Aquarium-pour-d%C3%A9butant-Klaus-Paysan/dp/2844161030",
+        "intention": "Aquarium débutant 80-100L tout équipé",
+        "markdown": "[Aquarium débutant 80-100L tout équipé](https://www.amazon.fr/Aquarium-pour-d%C3%A9butant-Klaus-Paysan/dp/2844161030)"
+      }
     }
   }
 }

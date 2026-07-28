@@ -21,10 +21,10 @@
         "markdown": "[Pare-chocs avant](https://www.amazon.fr/s?k=pare+chocs+avant+voiture)"
       },
       "changer-plaquettes-soi-meme-outils": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/plaquettes-freins/s?k=plaquettes+freins",
+        "type": "produit",
+        "url": "https://www.amazon.fr/Plaquettes-Compatible-GSX-R750-GSX1300R-GSXR1100W/dp/B0H4YM31D5",
         "intention": "Plaquettes frein + outils changement (cale, clé)",
-        "markdown": "[Plaquettes frein + outils changement](https://www.amazon.fr/plaquettes-freins/s?k=plaquettes+freins)"
+        "markdown": "[Plaquettes frein + outils changement](https://www.amazon.fr/Plaquettes-Compatible-GSX-R750-GSX1300R-GSXR1100W/dp/B0H4YM31D5)"
       },
       "diagnostiquer-feux-defectueux": {
         "type": "recherche",
