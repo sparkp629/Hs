@@ -1,0 +1,406 @@
+{
+  "niches": {
+    "peche-carpe": {
+      "seeds": [
+        {
+          "seed": "canne carpe",
+          "volume_seo": 94,
+          "allintitle": 19500,
+          "kgr": 207.45,
+          "kvi": 4.77,
+          "cpc": 0.32,
+          "competition_ads": 1,
+          "volume_ads": 1600
+        },
+        {
+          "seed": "moulinet carpe",
+          "volume_seo": 171,
+          "allintitle": 8840,
+          "kgr": 51.7,
+          "kvi": 32.17,
+          "cpc": 0.42,
+          "competition_ads": 1,
+          "volume_ads": 2400
+        },
+        {
+          "seed": "bouillette carpe",
+          "volume_seo": 212,
+          "allintitle": 2620,
+          "kgr": 12.36,
+          "kvi": 23.69,
+          "cpc": 0.33,
+          "competition_ads": 1,
+          "volume_ads": 3600
+        },
+        {
+          "seed": "étang carpe",
+          "volume_seo": 880,
+          "allintitle": 2840,
+          "kgr": 3.23,
+          "kvi": 14.77,
+          "cpc": 1.5,
+          "competition_ads": 0.01,
+          "volume_ads": 880
+        },
+        {
+          "seed": "bas de ligne carpe",
+          "volume_seo": 700,
+          "allintitle": 1850,
+          "kgr": 2.64,
+          "kvi": 24.18,
+          "cpc": 0.27,
+          "competition_ads": 0.99,
+          "volume_ads": 1000
+        }
+      ],
+      "agg": {
+        "seeds_count": 5,
+        "volume_total_seo": 2057,
+        "volume_moyen_seo": 411.4,
+        "allintitle_moyen": 7130.0,
+        "cpc_moyen": 0.57,
+        "competition_ads_moyenne": 0.8,
+        "opportunites_faible_kgr": [
+          "moulinet carpe",
+          "bouillette carpe",
+          "étang carpe",
+          "bas de ligne carpe"
+        ]
+      }
+    },
+    "pieces-auto": {
+      "seeds": [
+        {
+          "seed": "plaquettes frein",
+          "volume_seo": 136,
+          "allintitle": 1070000,
+          "kgr": 7867.65,
+          "kvi": 10,
+          "cpc": 1.34,
+          "competition_ads": 0.98,
+          "volume_ads": 1900
+        },
+        {
+          "seed": "ampoule H7 LED",
+          "volume_seo": 10100,
+          "allintitle": 6130,
+          "kgr": 0.61,
+          "kvi": 36.79,
+          "cpc": 0.53,
+          "competition_ads": 1,
+          "volume_ads": 9900
+        },
+        {
+          "seed": "pare chocs avant",
+          "volume_seo": 7071,
+          "allintitle": 189000,
+          "kgr": 26.73,
+          "kvi": 26.26,
+          "cpc": 0.6,
+          "competition_ads": 0.97,
+          "volume_ads": 9900
+        },
+        {
+          "seed": "feu arrière",
+          "volume_seo": 5400,
+          "allintitle": 562000,
+          "kgr": 104.07,
+          "kvi": 33,
+          "cpc": 0.49,
+          "competition_ads": 0.99,
+          "volume_ads": 8100
+        },
+        {
+          "seed": "filtre habitacle",
+          "volume_seo": 10100,
+          "allintitle": 292000,
+          "kgr": 28.91,
+          "kvi": 27.2,
+          "cpc": 0.65,
+          "competition_ads": 0.57,
+          "volume_ads": 12100
+        }
+      ],
+      "agg": {
+        "seeds_count": 5,
+        "volume_total_seo": 32807,
+        "volume_moyen_seo": 6561.4,
+        "allintitle_moyen": 423826.0,
+        "cpc_moyen": 0.72,
+        "competition_ads_moyenne": 0.9,
+        "opportunites_faible_kgr": [
+          "ampoule H7 LED",
+          "pare chocs avant",
+          "filtre habitacle"
+        ]
+      }
+    },
+    "solaire-nomade": {
+      "seeds": [
+        {
+          "seed": "panneau solaire pliable",
+          "volume_seo": 100,
+          "allintitle": 4460,
+          "kgr": 44.6,
+          "kvi": 38.18,
+          "cpc": 0.65,
+          "competition_ads": 1,
+          "volume_ads": 1000
+        },
+        {
+          "seed": "kit solaire 200w",
+          "volume_seo": 70,
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": 18.81,
+          "cpc": 1.1,
+          "competition_ads": 1,
+          "volume_ads": 70
+        },
+        {
+          "seed": "régulateur MPPT",
+          "volume_seo": 80,
+          "allintitle": 7700,
+          "kgr": 96.25,
+          "kvi": 28.56,
+          "cpc": 0.39,
+          "competition_ads": 1,
+          "volume_ads": 880
+        },
+        {
+          "seed": "batterie LiFePO4 12V",
+          "volume_seo": 260,
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": 7.78,
+          "cpc": 1.15,
+          "competition_ads": 1,
+          "volume_ads": 260
+        },
+        {
+          "seed": "panneau solaire van",
+          "volume_seo": 59,
+          "allintitle": 595,
+          "kgr": 10.08,
+          "kvi": 26.79,
+          "cpc": 0.71,
+          "competition_ads": 1,
+          "volume_ads": 1000
+        }
+      ],
+      "agg": {
+        "seeds_count": 5,
+        "volume_total_seo": 569,
+        "volume_moyen_seo": 113.8,
+        "allintitle_moyen": 4251.7,
+        "cpc_moyen": 0.8,
+        "competition_ads_moyenne": 1.0,
+        "opportunites_faible_kgr": [
+          "panneau solaire pliable"
+        ]
+      }
+    },
+    "sport-indoor": {
+      "seeds": [
+        {
+          "seed": "tapis de fitness",
+          "volume_seo": 720,
+          "allintitle": 59700,
+          "kgr": 82.92,
+          "kvi": 34.14,
+          "cpc": 0.36,
+          "competition_ads": 1,
+          "volume_ads": 720
+        },
+        {
+          "seed": "rameur pliable",
+          "volume_seo": 736,
+          "allintitle": 5160,
+          "kgr": 7.01,
+          "kvi": 20.13,
+          "cpc": 0.86,
+          "competition_ads": 1,
+          "volume_ads": 8100
+        },
+        {
+          "seed": "haltères ajustables",
+          "volume_seo": 5,
+          "allintitle": 466,
+          "kgr": 93.2,
+          "kvi": 25.08,
+          "cpc": 0.94,
+          "competition_ads": 1,
+          "volume_ads": 110
+        },
+        {
+          "seed": "vélo d'appartement",
+          "volume_seo": "NA",
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": 42.65,
+          "cpc": null,
+          "competition_ads": null,
+          "volume_ads": null
+        },
+        {
+          "seed": "montre connectée sport",
+          "volume_seo": 4263,
+          "allintitle": 42600,
+          "kgr": 9.99,
+          "kvi": 43.63,
+          "cpc": 0.52,
+          "competition_ads": 1,
+          "volume_ads": 8100
+        }
+      ],
+      "agg": {
+        "seeds_count": 5,
+        "volume_total_seo": 5724,
+        "volume_moyen_seo": 1431.0,
+        "allintitle_moyen": 26981.5,
+        "cpc_moyen": 0.67,
+        "competition_ads_moyenne": 1.0,
+        "opportunites_faible_kgr": [
+          "tapis de fitness",
+          "rameur pliable",
+          "montre connectée sport"
+        ]
+      }
+    },
+    "sports-extremes": {
+      "seeds": [
+        {
+          "seed": "saut en parachute",
+          "volume_seo": 20200,
+          "allintitle": 19800,
+          "kgr": 0.98,
+          "kvi": 26.16,
+          "cpc": 1.6,
+          "competition_ads": 1,
+          "volume_ads": 40500
+        },
+        {
+          "seed": "parapente biplace",
+          "volume_seo": 390,
+          "allintitle": 3980,
+          "kgr": 10.21,
+          "kvi": 16.33,
+          "cpc": 0.32,
+          "competition_ads": 0.63,
+          "volume_ads": 390
+        },
+        {
+          "seed": "canyoning",
+          "volume_seo": 50400,
+          "allintitle": 531000,
+          "kgr": 10.54,
+          "kvi": 19.59,
+          "cpc": 0.89,
+          "competition_ads": 0.1,
+          "volume_ads": 60500
+        },
+        {
+          "seed": "stage parachute",
+          "volume_seo": 390,
+          "allintitle": 580,
+          "kgr": 1.49,
+          "kvi": 19.44,
+          "cpc": 0.37,
+          "competition_ads": 0.23,
+          "volume_ads": 390
+        },
+        {
+          "seed": "saut tandem",
+          "volume_seo": 260,
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": 15.56,
+          "cpc": 1.41,
+          "competition_ads": 0.23,
+          "volume_ads": 260
+        }
+      ],
+      "agg": {
+        "seeds_count": 5,
+        "volume_total_seo": 71640,
+        "volume_moyen_seo": 14328.0,
+        "allintitle_moyen": 138840.0,
+        "cpc_moyen": 0.92,
+        "competition_ads_moyenne": 0.44,
+        "opportunites_faible_kgr": [
+          "saut en parachute",
+          "parapente biplace",
+          "canyoning",
+          "stage parachute"
+        ]
+      }
+    },
+    "survivalisme": {
+      "seeds": [
+        {
+          "seed": "filtre à eau survie",
+          "volume_seo": 210,
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": 24.23,
+          "cpc": 0.24,
+          "competition_ads": 1,
+          "volume_ads": 210
+        },
+        {
+          "seed": "ration de survie",
+          "volume_seo": 1333,
+          "allintitle": 1330,
+          "kgr": 1,
+          "kvi": 31.65,
+          "cpc": 0.26,
+          "competition_ads": 1,
+          "volume_ads": 1600
+        },
+        {
+          "seed": "sac d'urgence 72h",
+          "volume_seo": "NA",
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": "NA",
+          "cpc": null,
+          "competition_ads": null,
+          "volume_ads": null
+        },
+        {
+          "seed": "lyophilisé 25 ans",
+          "volume_seo": "NA",
+          "allintitle": "NA",
+          "kgr": "NA",
+          "kvi": "NA",
+          "cpc": null,
+          "competition_ads": null,
+          "volume_ads": null
+        },
+        {
+          "seed": "kit survie",
+          "volume_seo": 2200,
+          "allintitle": 33000,
+          "kgr": 15,
+          "kvi": 21.88,
+          "cpc": 0.26,
+          "competition_ads": 1,
+          "volume_ads": 3600
+        }
+      ],
+      "agg": {
+        "seeds_count": 5,
+        "volume_total_seo": 3743,
+        "volume_moyen_seo": 1247.7,
+        "allintitle_moyen": 17165.0,
+        "cpc_moyen": 0.25,
+        "competition_ads_moyenne": 1.0,
+        "opportunites_faible_kgr": [
+          "ration de survie",
+          "kit survie"
+        ]
+      }
+    }
+  },
+  "generated_at": "2026-07-28T12:46:46Z"
+}
