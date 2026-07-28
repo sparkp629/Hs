@@ -1,0 +1,51 @@
+name: Deploy preview (solaire-nomade)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/solaire-nomade/**"
+      - "packages/**"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/deploy-preview-solaire-nomade.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: preview-solaire-nomade
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.32.1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build app
+        working-directory: apps/solaire-nomade
+        run: pnpm build
+
+      - name: Deploy preview (Vercel)
+        working-directory: apps/solaire-nomade
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID_SOLAIRE }}
+        run: |
+          npm i -g vercel@latest
+          vercel deploy --prebuilt --token="$VERCEL_TOKEN" --yes

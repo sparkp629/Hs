@@ -1,0 +1,56 @@
+name: Deploy preview (peche-carpe)
+
+# Déploie la preview Vercel de apps/peche-carpe à chaque push sur main
+# si le dossier de la niche change. Prérequis (repo > Settings > Secrets) :
+#   VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID_PECHE
+# Le projet Vercel doit pointer sur apps/peche-carpe (rootDirectory + framework nextjs).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "apps/peche-carpe/**"
+      - "packages/**"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/deploy-preview-peche-carpe.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: preview-peche-carpe
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10.32.1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+          cache-dependency-path: pnpm-lock.yaml
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build app
+        working-directory: apps/peche-carpe
+        run: pnpm build
+
+      - name: Deploy preview (Vercel)
+        working-directory: apps/peche-carpe
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID_PECHE }}
+        run: |
+          npm i -g vercel@latest
+          vercel deploy --prebuilt --token="$VERCEL_TOKEN" --yes
