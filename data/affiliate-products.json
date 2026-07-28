@@ -1,0 +1,39 @@
+{
+  "_comment": "URLs directes de PRODUITS Amazon à promouvoir (CTA stratégiques). À remplir par l'utilisateur au fil de ses 30 jours de preuve Amazon. Chaque entrée: app (dossier site) > slug article > url directe Amazon (avec tag déjà inclus OU à compléter). Les CTA des sites pointent déjà vers une recherche Amazon générique via lib/affiliate.ts ; ce fichier sert à REMPLACER la recherche par le lien produit exact une fois l'URL fournie. Ne jamais inventer d'URL.",
+  "products": {
+    "aquariophilie": {
+      "meilleur-filtre-aquarium": "",
+      "meilleur-chauffage-aquarium": "",
+      "materiel-aquarium-debutant": "",
+      "eclairage-led-aquarium": "",
+      "quelle-taille-aquarium-choisir": "",
+      "nitrites-nitrates-ph-aquarium": ""
+    },
+    "peche-carpe": {
+      "canne-carpe-distance": "",
+      "etang-carpe-debutant": "",
+      "bouillette-saison": "",
+      "annuaire-etangs-nokill": ""
+    },
+    "solaire-nomade": {
+      "kit-solaire-200w": "",
+      "mppt-vs-pwm": "",
+      "batterie-lifepo4": ""
+    },
+    "pieces-auto": {
+      "ampoule-phare-homologation": "",
+      "plaquettes-freins-compatibilite": "",
+      "pare-chocs-entretien": ""
+    },
+    "sports-extremes": {
+      "saut-parachute-reservation": "",
+      "parapente-biplace-decouverte": "",
+      "canyoning-encadrement": ""
+    },
+    "survivalisme": {
+      "filtre-eau-survie": "",
+      "lyophilise-25-ans": "",
+      "sac-urgence-72h": ""
+    }
+  }
+}
