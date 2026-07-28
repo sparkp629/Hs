@@ -14,13 +14,37 @@ dépendre du chat. Source de vérité = ce dépôt + mémoire Hermès (profil `d
   - `apps/survivalisme` (famille 6, archétype A+C) — build OK.
 - `config/monetisation.json` : `amazon_api:false` (mode NO_API) + fraîcheur 365 j.
 
-## 2. Apps NON buildables (scaffolding uniquement, pas une régression)
+## 2. Apps buildables (6/6 — tout le portefeuille build en vert, 2026-07-27)
 
-- `apps/peche-carpe` : seul `lib/` présent (affiliate/content/seo/site), PAS de dossier `app/`.
-- `apps/solaire-nomade` : seul `lib/` présent, PAS de dossier `app/`.
+- `apps/aquariophilie` (PILOTE — famille 3, archétype C) — build OK, 21 pages contenu.
+- `apps/pieces-auto` (famille 1, archétype A) — build OK.
+- `apps/sports-extremes` (famille 8, archétype B) — build OK.
+- `apps/survivalisme` (famille 6, archétype A+C) — build OK.
+- `apps/peche-carpe` (famille 3, archétype B+C) — **amorcé le 2026-07-27** : scaffold `app/` existait
+  (copie aquariophilie non adaptée) ; corrigé : name package, config.json, layout/footer, home
+  hero+liens, `[slug]` aside-help, `lib/affiliate.ts` (slugs+requêtes Amazon), `a-propos`,
+  `ArticleEnhancements` (slugs réels), `AffiliateCta` défaut. 4 pages contenu (dont
+  `bouillette-saison.md`). Build OK (16 pages).
+- `apps/solaire-nomade` (famille 5, archétype A) — **amorcé le 2026-07-27** : mêmes corrections
+  que peche. 3 pages contenu (`kit-solaire-200w`, `mppt-vs-pwm`, `batterie-lifepo4`). Build OK (15 pages).
+- `config/monetisation.json` : `amazon_api:false` (mode NO_API) + fraîcheur 365 j.
 
-→ `pnpm -r build` et `next lint` échouent SUR CES DEUX dossiers (Next exige app/ ou pages/).
-  Ce n'est pas un bug : ce sont les prochaines niches à amorcer. À ne pas traiter comme rouge.
+## 2b. Amorçage des scaffolds (leçon 2026-07-27)
+
+Les scaffolds peche/solaire étaient des **copies aquariophilie non adaptées** (name package
+`aquariophilie`, textes/liens morts vers slugs aquario, `lib/affiliate.ts` avec slugs aquario,
+`ArticleEnhancements` codé en dur sur slugs aquario). Checklist d'amorçage :
+1. `package.json` → name = nom du dossier app.
+2. `config.json` → niche/tagline/description réels.
+3. `app/layout.tsx` → footer + `NAV` + searchPlaceholder (slugs réels, DaProvider family/accent verrouillés TABLE P).
+4. `app/page.tsx` → hero + quick-paths + CTA (slugs réels, plus texte « aquarium » → niche).
+5. `app/[slug]/page.tsx` → `aside-help` (slug réel, pas `/cycle-azote-aquarium`).
+6. `lib/affiliate.ts` → `searches` = slugs réels + requêtes Amazon pertinentes. ⚠️ Pas de
+   corruption antislash parasite ici (celle de §3 concernait pieces-auto), mais bien copie non adaptée.
+7. `components/ArticleEnhancements.tsx` → `guideData` indexé sur slugs réels (sinon fallback générique).
+8. `components/AffiliateCta.tsx` → `href` défaut = slug pilier réel.
+9. `app/a-propos/page.tsx` → texte de niche (souvent resté aquariophilie).
+Vérifier en fin : `grep` liens morts aquario + `pnpm build`.
 
 ## 3. Correction appliquée ce jour (bug réel)
 
@@ -42,12 +66,23 @@ dépendre du chat. Source de vérité = ce dépôt + mémoire Hermès (profil `d
   PartnersBar, ProductGrid, Reviews, Cta, DaProvider…) + globals.css.
 - Règles éditoriales/deploy : `PROMPTS.md` et `SPEC-NICHES.md` font foi (ne pas les résumer ici).
 
-## 5. Prochain jalon logique (roadmap PROMPTS.md §9.1)
+## 5. État d'avancement (mis à jour 2026-07-27)
 
-1. Compléter le contenu du PILOTE `aquariophilie` (10–20 pages) selon SPEC-NICHES §2.1.
-2. Déployer en preview, exécuter les portes §7 (conformité / données / technique).
-3. Première page d'une niche jamais publiée ⇒ **validation humaine explicite** requise (§7).
-4. Puis amorcer peche-carpe et solaire-nomade (créer `app/` en réutilisant packages/ui).
+- **PILOTE `aquariophilie` : COMPLET (21 pages)** sur les 10–20 visés. Les 10 premières
+  pages + 11 pages ajoutées (taille, coût, tropicaux, poisson rouge, cohabitation, escargots,
+  eau verte, changement d'eau, chauffage, éclairage LED, aquarium tout équipé).
+- **Portes §7 : VERTES** (vérifié build + preview locale http://localhost:3210, puis kill) :
+  - Conformité : TransparencyBanner C1 en 1er élément ; AffiliateDisclosure avant tout CTA
+    marchand dans chaque article ; liens externes `rel="sponsored nofollow noopener"` ;
+    mentions légales + confidentialité + transparence accessibles.
+  - Données : aucun prix affiché (NO_API) ; avertissement sécurité chauffage 230V présent
+    (exception SPEC §2.1) ; pas de valeur inventée.
+  - Technique : `pnpm build` exit 0, 33 pages statiques (21 /[slug] SSG), canonical +
+    OpenGraph + Article JSON-LD présents, pas de Review/rating injustifié.
+- **Rapport §9** : voir section 8.
+- Prochaine étape : déploiement preview Vercel (URL à communiquer) puis prod si vert.
+  Aquariophilie = pilote déjà en place ⇒ pages suivantes s'auto-déploient si tout est vert.
+- **Puis** amorcer peche-carpe et solaire-nomade (créer `app/` en réutilisant packages/ui).
 
 ## 6. Commandes de reprise (à lancer au démarrage d'une session)
 
@@ -58,6 +93,32 @@ dépendre du chat. Source de vérité = ce dépôt + mémoire Hermès (profil `d
     for a in aquariophilie pieces-auto sports-extremes survivalisme; do
       (cd apps/$a && pnpm build) || echo "$a KO"
     done
+
+## 8. Rapport §9 — Pilote aquariophilie (2026-07-27)
+
+1. **URL** : prod = config domaine (`https://aquaguide.example` dans config.json, TODO à
+   renseigner) ; preview locale validée http://localhost:3210 (build + 200 sur home + slugs).
+   Déploiement Vercel preview à lancer (voir `apps/aquariophilie/deploy.sh` + `vercel.json`).
+2. **Type de page implémenté** : articles guides/comparatifs (archétype C — catalogue gear +
+   consommables) générés en SSG depuis `content/*.md` via `lib/content.ts` + `app/[slug]/page.tsx`.
+3. **Composants réutilisés** (packages/ui C1–C9 + locaux) : DaProvider, TransparencyBanner
+   (C1), SiteNav/SiteHeader, AffiliateCta, AffiliateDisclosure, ArticleCard, ArticleEnhancements,
+   Newsletter, LeadCapture, PartnersBar. Aucun composant créé (socle verrouillé réutilisé).
+4. **Contrat de données** : 0 valeur mesurée/constructeur affichée (mode NO_API par défaut) ;
+   0 valeur inventée ; fourchettes éditoriales généralement admises sans prétention de provenance
+   `mesuré`. Avertissement sécurité chauffage 230V + homologation CE (exception §2.1) posé avant
+   le prix dans `meilleur-chauffage-aquarium`. Options exclues : aucune (pas de dataset chiffré).
+5. **Tests / performance** : `pnpm build` exit 0 ; 33 pages statiques (21 /[slug] SSG) ; First
+   Load JS partagé 87,3 kB (budget mobile OK) ; canonical + OpenGraph + Article JSON-LD valides.
+6. **Exceptions de niche** : sécurité électrique chauffage/filtre immergé 230V + statut
+   homologation CE affichés avant prix (§2.1). Pas de reptile/CITES ici (scope eau douce seul).
+7. **Laisse de côté volontairement** : pas de prix réels (NO_API imposé) ; pas de comparatif
+   produit avec specs chiffrées (pas de données vérifiées) ; schema Product/Review non ajouté
+   (contenu ne le justifie pas encore).
+8. **Prochaine page** : déploiement preview/prod du pilote. Puis amorçage peche-carpe puis
+   solaire-nomade (création `app/` + réintégration des 3 `.md` de contenu déjà présents dans
+   chaque dossier `content/`). ⚠️ Avant de toucher `lib/affiliate.ts` des 2 scaffolds, vérifier
+   la corruption par antislash parasite (REPRISE §3).
 
 ## 7. À ne jamais inventer (règle §5 / mémoire)
 

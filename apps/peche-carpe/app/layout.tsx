@@ -37,13 +37,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/" className="brand footer-brand">
                   Carp<em>eGuide</em>
                 </Link>
-                <p>Des conseils calmes et fiables pour un aquarium vivant, équilibré et durable.</p>
+                <p>Des conseils calmes et fiables pour réussir votre pêche à la carpe, du premier étang à la prise.</p>
               </div>
               <div>
                 <strong>Explorer</strong>
-                <Link href="/demarrer-premier-aquarium">Bien débuter</Link>
-                <Link href="/poissons-eau-douce-debutant">Choisir ses poissons</Link>
-                <Link href="/meilleur-filtre-aquarium">Guides matériel</Link>
+                <Link href="/etang-carpe-debutant">Bien débuter</Link>
+                <Link href="/canne-carpe-distance">Choisir son matériel</Link>
+                <Link href="/annuaire-etangs-nokill">Trouver un étang</Link>
               </div>
               <div>
                 <strong>À propos</strong>

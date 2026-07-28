@@ -21,6 +21,8 @@ La canne porte la puissance de lancer et l'amorti lors du combat. Le bon choix d
 | 50–90 m | 3,5 lbs | 20–25 lb | 3–4 oz |
 | > 90 m | 4 lbs+ | 25–30 lb | 4–5 oz |
 
+> Valeurs indicatives (estimé) : fourchettes généralement admises selon la distance visée, à confirmer par modèle et configuration avant achat.
+
 ## 3. Compatibilité moulinet
 
 Un moulinet trop léger fatigue la canne ; trop lourd, il déséquilibre. Visez un ratio proche de la puissance de la canne (voir [[DONNÉE: recommandation moulinet par canne]]).

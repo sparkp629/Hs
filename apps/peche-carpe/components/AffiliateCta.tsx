@@ -2,7 +2,7 @@ import Link from "next/link";
 
 type Props = { href?: string; eyebrow?: string; title: string; text: string; label?: string };
 
-export function AffiliateCta({ href = "/meilleur-filtre-aquarium", eyebrow = "Le choix de la rédaction", title, text, label = "Voir les options recommandées" }: Props) {
+export function AffiliateCta({ href = "/canne-carpe-distance", eyebrow = "Le choix de la rédaction", title, text, label = "Voir les options recommandées" }: Props) {
   const external = href.startsWith("http");
   return (
     <aside className="affiliate-cta">
