@@ -2,11 +2,36 @@
   "_comment": "URLs de PRODUITS/SERVICES identifiés pour chaque article (intention directe ou indirecte de l'internaute). Sources: recherches web réelles Amazon.fr (juillet 2026). À transformer en lien affilié via l'interface Amazon Partenaires (coller l'URL -> Amazon génère le lien avec ton tag), puis remplacer le champ 'url' par le lien tagué. Ne jamais inventer d'ASIN. Champs: type = 'produit' (dp/ASIN trouvé), 'recherche' (URL de recherche Amazon valide), 'service-non-amazon' (pas de produit Amazon pertinent -> pas de CTA Amazon).",
   "products": {
     "sport-indoor": {
-      "tapis-fitness-pliable": { "type": "recherche", "url": "https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable", "intention": "Tapis de fitness pliable (Tunturi, Decathlon, Bwarm cités) pour sol et solives" },
-      "rameur-compact-appartement": { "type": "recherche", "url": "https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable", "intention": "Rameur compact pliable (Concept2, Sportstech, Dripex) petit espace" },
-      "halteres-ajustables": { "type": "recherche", "url": "https://www.amazon.fr/haltères-ajustables/s?k=haltères+ajustables", "intention": "Haltères ajustables (PowerBlock, Bowflex, Ativafit) 2-24 kg" },
-      "velo-pliable-interieur": { "type": "recherche", "url": "https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable", "intention": "Vélo d'appartement pliable (Xterra, Ultrasport) cardio indoor" },
-      "montre-connectee-sport": { "type": "recherche", "url": "https://www.amazon.fr/montre-connectée-sport/s?k=montre+connectée+sport", "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)" }
+      "tapis-fitness-pliable": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable",
+        "intention": "Tapis de fitness pliable (Tunturi, Decathlon, Bwarm cités) pour sol et solives",
+        "markdown": "[Tapis de fitness pliable](https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable)"
+      },
+      "rameur-compact-appartement": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable",
+        "intention": "Rameur compact pliable (Concept2, Sportstech, Dripex) petit espace",
+        "markdown": "[Rameur compact pliable](https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable)"
+      },
+      "halteres-ajustables": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/haltères-ajustables/s?k=haltères+ajustables",
+        "intention": "Haltères ajustables (PowerBlock, Bowflex, Ativafit) 2-24 kg",
+        "markdown": "[Haltères ajustables](https://www.amazon.fr/haltères-ajustables/s?k=haltères+ajustables)"
+      },
+      "velo-pliable-interieur": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable",
+        "intention": "Vélo d'appartement pliable (Xterra, Ultrasport) cardio indoor",
+        "markdown": "[Vélo d'appartement pliable](https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable)"
+      },
+      "montre-connectee-sport": {
+        "type": "recherche",
+        "url": "https://www.amazon.fr/montre-connectée-sport/s?k=montre+connectée+sport",
+        "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)",
+        "markdown": "[Montre connectée cardio GPS](https://www.amazon.fr/montre-connectée-sport/s?k=montre+connectée+sport)"
+      }
     }
   }
 }
