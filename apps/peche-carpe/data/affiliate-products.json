@@ -37,7 +37,19 @@
         "url": "https://www.amazon.fr/bas-de-ligne-carpe/s?k=bas+de+ligne+carpe",
         "intention": "Bas de ligne / montages carpe (line aligner, chod)",
         "markdown": "[Bas de ligne / montages carpe](https://www.amazon.fr/bas-de-ligne-carpe/s?k=bas+de+ligne+carpe)"
-      }
+      },
+      "canne-carpe-au-coup": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-au-coup/s?k=canne+carpe+au+coup", "intention": "Canne carpe au coup (feeder/anglaise)", "markdown": "[Canne carpe au coup](https://www.amazon.fr/canne-carpe-au-coup/s?k=canne+carpe+au+coup)" },
+      "ensemble-canne-carpe-moulinet": { "type": "recherche", "url": "https://www.amazon.fr/ensemble-canne-moulinet-carpe/s?k=ensemble+canne+moulinet+carpe", "intention": "Ensemble canne + moulinet carpe", "markdown": "[Ensemble canne + moulinet carpe](https://www.amazon.fr/ensemble-canne-moulinet-carpe/s?k=ensemble+canne+moulinet+carpe)" },
+      "canne-carpe-haut-de-gamme": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-haute-gamme/s?k=canne+carpe+haute+gamme", "intention": "Canne carpe haut de gamme", "markdown": "[Canne carpe haut de gamme](https://www.amazon.fr/canne-carpe-haute-gamme/s?k=canne+carpe+haute+gamme)" },
+      "canne-carpe-daiwa": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-daiwa/s?k=canne+carpe+daiwa", "intention": "Canne carpe Daiwa (Black Widow)", "markdown": "[Canne carpe Daiwa](https://www.amazon.fr/canne-carpe-daiwa/s?k=canne+carpe+daiwa)" },
+      "canne-carpe-fox": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-fox/s?k=canne+carpe+fox", "intention": "Canne carpe Fox (EOS)", "markdown": "[Canne carpe Fox](https://www.amazon.fr/canne-carpe-fox/s?k=canne+carpe+fox)" },
+      "canne-carpe-10-pieds-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-10-pieds-decathlon/s?k=canne+carpe+10+pieds+decathlon", "intention": "Canne carpe 10 pieds Decathlon (Caperlan)", "markdown": "[Canne carpe 10 pieds Decathlon](https://www.amazon.fr/canne-carpe-10-pieds-decathlon/s?k=canne+carpe+10+pieds+decathlon)" },
+      "etang-prive-carpe-nuit": { "type": "recherche", "url": "https://www.amazon.fr/bivvy-carpe/s?k=bivvy+carpe", "intention": "Matériel session nuit étang privé (bivvy, éclairage)", "markdown": "[Matériel session nuit carpe](https://www.amazon.fr/bivvy-carpe/s?k=bivvy+carpe)" },
+      "etang-carpe-nord": { "type": "service-non-amazon", "url": "", "intention": "Annuaire étangs carpe Nord (sans produit Amazon)", "markdown": "[Annuaire étangs Nord]()" },
+      "etang-prive-carpe-region-centre": { "type": "service-non-amazon", "url": "", "intention": "Annuaire étangs carpe Centre (sans produit Amazon)", "markdown": "[Annuaire étangs Centre]()" },
+      "confection-bas-de-ligne-carpe": { "type": "recherche", "url": "https://www.amazon.fr/montage-carpe/s?k=montage+carpe", "intention": "Montage / bas de ligne carpe (line aligner, chod)", "markdown": "[Montage carpe](https://www.amazon.fr/montage-carpe/s?k=montage+carpe)" },
+      "bouillette-carpe-parfum-saison": { "type": "recherche", "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe", "intention": "Bouillettes carpe parfum saison", "markdown": "[Bouillettes carpe](https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe)" },
+      "moulinet-carpe-8000": { "type": "recherche", "url": "https://www.amazon.fr/moulinet-carpe-8000/s?k=moulinet+carpe+8000", "intention": "Moulinet carpe 8000", "markdown": "[Moulinet carpe 8000](https://www.amazon.fr/moulinet-carpe-8000/s?k=moulinet+carpe+8000)" }
     }
   }
 }

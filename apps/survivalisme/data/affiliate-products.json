@@ -31,7 +31,19 @@
         "url": "https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie",
         "intention": "Rations de survie / lyophilisé / conserves pour préparation crise",
         "markdown": "[Rations de survie / lyophilisé / conserves pour préparation crise](https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie)"
-      }
+      },
+      "kit-urgence-familial": { "type": "recherche", "url": "https://www.amazon.fr/s?k=kit+d%27urgence+familial", "intention": "Kit d'urgence familial", "markdown": "[Kit d'urgence familial](https://www.amazon.fr/s?k=kit+d%27urgence+familial)" },
+      "reserve-eau-survie": { "type": "recherche", "url": "https://www.amazon.fr/s?k=r%C3%A9serve+eau+survie", "intention": "Réserve d'eau survie", "markdown": "[Réserve d'eau survie](https://www.amazon.fr/s?k=r%C3%A9serve+eau+survie)" },
+      "kit-voiture-hiver": { "type": "recherche", "url": "https://www.amazon.fr/s?k=kit+voiture+hiver", "intention": "Kit voiture hiver", "markdown": "[Kit voiture hiver](https://www.amazon.fr/s?k=kit+voiture+hiver)" },
+      "batterie-portable-secours": { "type": "recherche", "url": "https://www.amazon.fr/s?k=batterie+portable+secours", "intention": "Batterie portable de secours", "markdown": "[Batterie portable de secours](https://www.amazon.fr/s?k=batterie+portable+secours)" },
+      "trousse-secours-verification": { "type": "recherche", "url": "https://www.amazon.fr/s?k=trousse+de+secours", "intention": "Trousse de secours", "markdown": "[Trousse de secours](https://www.amazon.fr/s?k=trousse+de+secours)" },
+      "ration-survie-25-ans": { "type": "recherche", "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans", "intention": "Ration de survie 25 ans", "markdown": "[Ration de survie 25 ans](https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans)" },
+      "kit-survie-complet": { "type": "recherche", "url": "https://www.amazon.fr/s?k=kit+de+survie+complet", "intention": "Kit de survie complet", "markdown": "[Kit de survie complet](https://www.amazon.fr/s?k=kit+de+survie+complet)" },
+      "ration-survie-longue-conservation": { "type": "recherche", "url": "https://www.amazon.fr/s?k=ration+survie+longue+conservation", "intention": "Ration survie longue conservation", "markdown": "[Ration survie longue conservation](https://www.amazon.fr/s?k=ration+survie+longue+conservation)" },
+      "eclairage-secours": { "type": "recherche", "url": "https://www.amazon.fr/s?k=%C3%A9clairage+de+secours", "intention": "Éclairage de secours", "markdown": "[Éclairage de secours](https://www.amazon.fr/s?k=%C3%A9clairage+de+secours)" },
+      "sac-dos-survie": { "type": "recherche", "url": "https://www.amazon.fr/s?k=sac+%C3%A0+dos+survie", "intention": "Sac à dos de survie", "markdown": "[Sac à dos de survie](https://www.amazon.fr/s?k=sac+%C3%A0+dos+survie)" },
+      "filtre-eau-gravitaire": { "type": "recherche", "url": "https://www.amazon.fr/s?k=filtre+eau+gravitaire", "intention": "Filtre à eau par gravité", "markdown": "[Filtre à eau par gravité](https://www.amazon.fr/s?k=filtre+eau+gravitaire)" },
+      "couverture-survie": { "type": "recherche", "url": "https://www.amazon.fr/s?k=couverture+de+survie", "intention": "Couverture de survie", "markdown": "[Couverture de survie](https://www.amazon.fr/s?k=couverture+de+survie)" }
     }
   }
 }

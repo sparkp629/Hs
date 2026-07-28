@@ -6,6 +6,19 @@ const searches: Record<string, string> = {
   "canne-carpe-distance": "canne carpe 3 lbs distance lancer moulinet",
   "annuaire-etangs-nokill": "étang carpe no kill",
   "bouillette-saison": "bouillette carpe parfum saison",
+  // --- longue traîne (passe 6) ---
+  "canne-carpe-au-coup": "canne carpe au coup feeder",
+  "ensemble-canne-carpe-moulinet": "ensemble canne carpe moulinet",
+  "canne-carpe-haut-de-gamme": "canne carpe haut de gamme",
+  "canne-carpe-daiwa": "canne carpe daiwa",
+  "canne-carpe-fox": "canne carpe fox",
+  "canne-carpe-10-pieds-decathlon": "canne carpe 10 pieds decathlon",
+  "etang-prive-carpe-nuit": "étang privé carpe de nuit",
+  "etang-carpe-nord": "étang carpe nord",
+  "etang-prive-carpe-region-centre": "étang privé carpe région centre",
+  "confection-bas-de-ligne-carpe": "confection bas de ligne carpe",
+  "bouillette-carpe-parfum-saison": "bouillette carpe parfum saison",
+  "moulinet-carpe-8000": "moulinet carpe 8000",
 };
 
 type ProductEntry = { type?: string; url?: string };

@@ -5,6 +5,19 @@ const searches: Record<string, string> = {
   "filtre-eau-survie": "filtre eau survie portable",
   "lyophilise-25-ans": "ration lyophilisée 25 ans conservation",
   "sac-urgence-72h": "sac urgence 72h complet",
+  // --- longue traîne (passe 6) ---
+  "kit-urgence-familial": "kit d'urgence familial",
+  "reserve-eau-survie": "réserve d'eau survie",
+  "kit-voiture-hiver": "kit voiture hiver",
+  "batterie-portable-secours": "batterie portable secours",
+  "trousse-secours-verification": "trousse de secours",
+  "ration-survie-25-ans": "ration de survie 25 ans",
+  "kit-survie-complet": "kit de survie complet",
+  "ration-survie-longue-conservation": "ration survie longue conservation",
+  "eclairage-secours": "éclairage de secours",
+  "sac-dos-survie": "sac à dos survie",
+  "filtre-eau-gravitaire": "filtre eau gravitaire",
+  "couverture-survie": "couverture de survie",
 };
 
 type ProductEntry = { type?: string; url?: string };
