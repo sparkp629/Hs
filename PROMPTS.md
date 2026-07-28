@@ -921,3 +921,2020 @@ Les images doivent notamment :
 L’objectif n’est pas seulement d’illustrer le texte, mais de permettre à l’internaute de comprendre une partie de la réponse en observant les images, même avant d’avoir lu l’intégralité de la page.
 
 Et met moi aussi les urls directs des modèles de produits spécifiques à promouvoir dans un fichier spécifique, pour que je les cherche via mon interface, puis je te les transmet, parce qu'il faut que je fasse mes preuves, en faisant un minimum de commissions en 30 jours pour Amazon je crois, pour ensuite avoir un accès à l'API du programme Partenaire  pour que je te donne accés directement. Mais pour l'instant je vais devoir te transmettre mes liens spécifiques pour chaque produit, manuellement, pour que tu les introduise à des endroits stratégiques des sites, comme convenu dans le fichier PROMPTS.MD
+
+`6 nouvelles niches:
+**Les 6 niches de novembre et leurs leviers psychologiques :**
+
+**1. Immunité** — Peur de tomber malade, peur des épidémies saisonnières, et surtout la culpabilité parentale (« ne pas être un bon parent protecteur »). Il conseille de jouer sur l'urgence et la protection familiale.
+*Produits : vitamines D3/K2, zinc, sélénium, compléments enfants, huiles essentielles (ravintsara), luminothérapie.*
+
+**2. Dépression saisonnière (anti-blues)** — Le coup de mou collectif (30 % des Français touchés), la morosité ambiante, et le rejet des solutions médicamenteuses au profit du naturel.
+*Produits : lampes de luminothérapie, oméga 3, vitamine B3, couvertures lestées.*
+
+**3. Soins peau & cheveux** — Contrôle de l'apparence, image de soi, volonté de « paraître en bonne santé » malgré l'agression du froid (65 % des femmes signalent une peau plus sèche).
+*Produits : crèmes céramides, sérums hydratants, huiles protectrices, bonnets de soie, compléments pousse.*
+
+**4. Cocooning** — Le besoin de se créer un refuge personnel (16 h/jour passées chez soi) et de compenser le stress extérieur par le confort.
+*Produits : textile premium, coussins, plaids, bougies, diffuseurs d'odeur.*
+
+**5. Économies d'énergie** — L'anxiété face à l'inflation, le désir de contrôle des dépenses, la recherche d'autonomie et surtout le **désir de solution immédiate** (les gens paient tout de suite pour être équipés).
+*Produits : thermostats connectés, prises intelligentes, rideaux thermiques, kits isolation fenêtres, pompes à chaleur.*
+
+**6. Sport indoor** — Combattre la culpabilité de l'inactivité, le regard des autres et l'image de soi (certains préparent déjà Noël), plus un besoin d'autonomie.
+*Produits : tapis de fitness, vélos pliables, rameurs compacts, haltères ajustables, montres connectées, apps de coaching.*`
+
+
+
+
+Instructions pour construire des urgences commerciales pour les produits des niches déjà existantes dans le projet, ainsi que les suivantes (avec exemples fictif à potentiellement A/B tester) :
+`Les vraies urgences commerciales ne reposent pas sur une fausse pénurie du type « plus que 2 exemplaires ». Elles viennent d’un coût concret subi si la personne ne règle pas son problème rapidement : perte d’argent, panne, danger, inconfort, mortalité d’un animal, occasion manquée ou échéance réelle.
+
+1. Animalerie : aquariophilie et reptiles
+
+Souffrances réelles
+
+L’acheteur ne recherche pas simplement un aquarium ou une lampe. Il cherche souvent à éviter une conséquence immédiate :
+
+eau trouble, algues ou mauvaise odeur ;
+
+poissons malades, stressés ou qui meurent ;
+
+panne de filtre, de chauffage ou de pompe ;
+
+température ou humidité dangereuse pour un reptile ;
+
+mauvais équipement acheté sans savoir s’il est compatible ;
+
+dépenses répétées dues à un problème jamais correctement diagnostiqué.
+
+
+La douleur émotionnelle est forte : culpabilité d’avoir mal entretenu l’animal, peur de le perdre et sentiment d’être dépassé par la technicité.
+
+Urgences commerciales exploitables
+
+Urgence biologique : certains paramètres doivent être corrigés rapidement.
+
+Exemples d’angles :
+
+« Votre chauffage d’aquarium ne fonctionne plus : que faire aujourd’hui ? »
+
+« Température trop basse dans un terrarium : solutions immédiates »
+
+« Poisson qui reste au fond : vérifications prioritaires »
+
+« Filtre en panne : quel modèle compatible choisir rapidement ? »
+
+
+Urgence de remplacement : un consommable ou une pièce arrive en fin de vie.
+
+masses filtrantes ;
+
+lampes UVB ;
+
+tests d’eau ;
+
+substrat ;
+
+nourriture spécialisée ;
+
+filtres, pompes et chauffages.
+
+
+Urgence de démarrage : la personne vient d’acheter ou d’adopter un animal et doit s’équiper avant son arrivée.
+
+« Checklist complète avant l’arrivée d’un gecko »
+
+« Matériel obligatoire avant de mettre des poissons dans l’aquarium »
+
+« Quel kit acheter pour démarrer sans oublier un élément essentiel ? »
+
+
+Meilleure promesse commerciale
+
+> Éviter une erreur coûteuse ou dangereuse pour l’animal grâce à une configuration claire, compatible et rapidement disponible.
+
+
+
+C’est probablement la niche où l’urgence peut être la plus forte, à condition de ne pas dramatiser artificiellement la santé des animaux.
+
+
+---
+
+2. Panneaux solaires et solaire nomade
+
+Souffrances réelles
+
+Les frustrations principales sont :
+
+batterie vide pendant un voyage ;
+
+impossibilité d’alimenter un réfrigérateur, un ordinateur ou des appareils essentiels ;
+
+dépendance aux campings et aux prises électriques ;
+
+peur d’acheter un kit sous-dimensionné ;
+
+confusion entre watts, wattheures, volts, ampères et capacité de batterie ;
+
+investissement important avec risque d’incompatibilité ;
+
+hausse ou imprévisibilité des dépenses énergétiques.
+
+
+La souffrance la plus forte n’est pas « je veux un panneau solaire », mais :
+
+> « Je ne sais pas quel système acheter et j’ai peur de dépenser 500 à 2 000 € dans un équipement qui ne couvrira pas mes besoins. »
+
+
+
+Urgences commerciales exploitables
+
+Urgence liée au départ : voyage, road trip, festival, chantier ou séjour prévu à une date précise.
+
+« Quel kit solaire acheter avant un départ en van ? »
+
+« Installation solaire simple à recevoir avant les vacances »
+
+« Dimensionner son kit avant un séjour hors réseau »
+
+
+Urgence énergétique : panne, coupure ou absence d’accès au réseau.
+
+besoin de recharger un téléphone ;
+
+maintenir un appareil médical ou professionnel ;
+
+conserver des aliments ;
+
+continuer à travailler à distance.
+
+
+Urgence financière : éviter un achat surdimensionné ou une double dépense.
+
+« Quel panneau pour une batterie de 100 Ah ? »
+
+« Combien de watts faut-il réellement pour un réfrigérateur ? »
+
+« Kit complet ou composants séparés : lequel coûte le moins cher ? »
+
+
+Urgence réglementaire ou tarifaire : uniquement lorsqu’une date, une aide ou une modification tarifaire est réellement vérifiable. Cet angle ne doit jamais être inventé.
+
+Meilleure promesse commerciale
+
+> Acheter une installation correctement dimensionnée du premier coup, sans incompatibilité et sans payer pour une puissance inutile.
+
+
+
+Pour le solaire résidentiel, l’urgence fonctionne davantage en lead generation : obtenir rapidement plusieurs devis avant de prendre une décision coûteuse.
+
+
+---
+
+3. Pièces auto et entretien
+
+Souffrances réelles
+
+Cette niche concentre des douleurs très concrètes :
+
+véhicule immobilisé ;
+
+contrôle technique proche ;
+
+voyant allumé ;
+
+phare mal réglé ou pièce cassée ;
+
+bruit inquiétant ;
+
+devis de garage jugé trop élevé ;
+
+nécessité de se rendre au travail ;
+
+incertitude sur la référence exacte de la pièce ;
+
+peur d’acheter une pièce incompatible ;
+
+risque qu’une petite panne devienne une réparation beaucoup plus chère.
+
+
+L’émotion dominante combine urgence, perte d’autonomie et peur de se faire surfacturer.
+
+Urgences commerciales exploitables
+
+Urgence d’immobilisation :
+
+« Quelle batterie acheter pour redémarrer rapidement ? »
+
+« Pièce disponible rapidement pour remettre le véhicule en circulation »
+
+« Comment identifier la bonne référence sans démonter deux fois ? »
+
+
+Urgence de sécurité :
+
+éclairage défaillant ;
+
+essuie-glaces inefficaces ;
+
+pneus usés ;
+
+freinage anormal ;
+
+visibilité réduite.
+
+
+L’objectif commercial doit rester responsable : pour les organes critiques, recommander un professionnel lorsque l’intervention dépasse l’entretien courant.
+
+Urgence administrative :
+
+contrôle technique dans quelques jours ;
+
+contre-visite ;
+
+départ en vacances ;
+
+vente prochaine du véhicule ;
+
+restitution d’un véhicule en leasing.
+
+
+Urgence financière :
+
+comparer le prix d’une réparation ;
+
+savoir s’il est rentable de réparer soi-même ;
+
+éviter de remplacer un ensemble complet lorsqu’une petite pièce suffit ;
+
+empêcher l’aggravation d’un défaut.
+
+
+Meilleure promesse commerciale
+
+> Identifier rapidement la panne, estimer le juste prix et trouver la pièce exactement compatible avant que le problème coûte plus cher.
+
+
+
+Cette niche est particulièrement adaptée aux contenus « symptôme → diagnostic probable → prix → pièce → difficulté de remplacement ».
+
+
+---
+
+4. Sports extrêmes
+
+Souffrances réelles
+
+La douleur est moins liée à un problème matériel qu’à la difficulté de réserver :
+
+peur de choisir un prestataire peu fiable ;
+
+incertitude sur l’âge, le poids ou le niveau requis ;
+
+prix difficiles à comparer ;
+
+activité complète à la date souhaitée ;
+
+cadeau à organiser dans un délai court ;
+
+météo ou saison limitée ;
+
+déplacement prévu dans une zone précise ;
+
+peur de perdre de l’argent en cas d’annulation.
+
+
+L’émotion centrale est la peur de rater une expérience rare ou un événement important.
+
+Urgences commerciales exploitables
+
+Urgence calendaire :
+
+anniversaire ;
+
+enterrement de vie de célibataire ;
+
+week-end déjà réservé ;
+
+vacances dans une région ;
+
+cadeau de dernière minute.
+
+
+Urgence de disponibilité :
+
+nombre de créneaux limité ;
+
+activité praticable seulement à certaines périodes ;
+
+réservation nécessaire plusieurs jours à l’avance ;
+
+capacité limitée d’un groupe.
+
+
+Cette urgence doit être confirmée par les disponibilités réelles du prestataire.
+
+Urgence météorologique ou saisonnière :
+
+canyoning selon le niveau de l’eau ;
+
+parachutisme selon la météo ;
+
+rafting selon la saison ;
+
+plongée ou activités aériennes selon les conditions.
+
+
+Urgence de décision :
+
+comparer rapidement les prix ;
+
+vérifier les restrictions ;
+
+trouver l’activité accessible aux débutants ;
+
+sélectionner une expérience proche du lieu de séjour.
+
+
+Meilleure promesse commerciale
+
+> Trouver en quelques minutes une activité disponible, adaptée au groupe et au bon niveau, sans appeler dix prestataires.
+
+
+
+Les pages les plus commerciales seront les combinaisons activité + ville/région + prix + contrainte : « saut en parachute près de Bordeaux prix », « canyoning débutant dans le Verdon », « activité sensation forte pour groupe ».
+
+
+---
+
+5. Pêche à la carpe
+
+Souffrances réelles
+
+Les pêcheurs subissent surtout :
+
+sessions sans prise ;
+
+mauvais choix de matériel ;
+
+équipement qui casse au bord de l’eau ;
+
+manque d’informations sur un étang ;
+
+interdictions ou règlements mal compris ;
+
+difficulté à sélectionner les appâts selon la saison ;
+
+temps perdu à transporter trop de matériel ;
+
+inconfort lors des sessions longues ou nocturnes ;
+
+peur d’arriver sur un site complet ou inadapté.
+
+
+La douleur commerciale n’est pas vitale, mais elle devient forte lorsqu’une session est prévue et que la personne ne veut pas « gâcher son week-end ».
+
+Urgences commerciales exploitables
+
+Urgence avant session :
+
+« Matériel indispensable avant une pêche de nuit »
+
+« Que prendre pour une session carpe de 48 heures ? »
+
+« Appâts adaptés à la température actuelle de l’eau »
+
+« Équipement à recevoir avant le week-end »
+
+
+Urgence de remplacement :
+
+détecteur défectueux ;
+
+moulinet endommagé ;
+
+fil usé ;
+
+batterie ou lampe vide ;
+
+bivvy non étanche ;
+
+vêtements inadaptés à la météo.
+
+
+Urgence liée au lieu :
+
+trouver un étang disponible ;
+
+vérifier les règles ;
+
+connaître les tarifs ;
+
+savoir si la pêche de nuit est autorisée ;
+
+confirmer la présence de sanitaires, d’électricité ou d’emplacements.
+
+
+Urgence saisonnière :
+
+adaptation des bouillettes ;
+
+choix des montages ;
+
+profondeur ;
+
+vêtements et abris ;
+
+activité du poisson.
+
+
+Meilleure promesse commerciale
+
+> Préparer une session rentable et confortable sans oublier de matériel, choisir le bon équipement et éviter un déplacement inutile.
+
+
+
+Les guides doivent vendre une amélioration mesurable : moins de matériel inutile, moins de casse, meilleure autonomie et meilleure préparation.
+
+
+---
+
+6. Survivalisme et autonomie
+
+Souffrances réelles
+
+Cette niche repose facilement sur la peur. Il faut donc distinguer la préparation raisonnable du catastrophisme artificiel.
+
+Les douleurs légitimes sont :
+
+coupure électrique ;
+
+pénurie temporaire ;
+
+eau non potable ;
+
+panne de véhicule dans une zone isolée ;
+
+absence de réseau téléphonique ;
+
+intempéries ;
+
+évacuation temporaire ;
+
+besoin d’autonomie en randonnée ou en voyage ;
+
+nourriture difficile à stocker ;
+
+matériel mal organisé ou incomplet.
+
+
+La peur principale est de perdre le contrôle face à une perturbation simple mais réelle.
+
+Urgences commerciales exploitables
+
+Urgence de préparation préventive :
+
+préparer un kit d’urgence familial ;
+
+stocker de l’eau ;
+
+constituer une réserve alimentaire raisonnable ;
+
+équiper une voiture pour l’hiver ;
+
+disposer d’une source d’éclairage et de recharge.
+
+
+Urgence saisonnière :
+
+hiver ;
+
+canicule ;
+
+tempêtes ;
+
+fortes pluies ;
+
+feux de forêt selon la région ;
+
+départ en zone isolée.
+
+
+Urgence de péremption ou de maintenance :
+
+renouveler l’eau stockée ;
+
+tester les batteries ;
+
+remplacer certains consommables ;
+
+vérifier une trousse de secours ;
+
+contrôler les dates des aliments.
+
+
+Urgence après un incident réel :
+
+Une coupure locale, une tempête ou un épisode météorologique peut augmenter la demande. Il faut informer sans utiliser l’événement pour annoncer une catastrophe inexistante.
+
+Meilleure promesse commerciale
+
+> Être capable de gérer les premières heures ou les premiers jours d’une perturbation courante avec un matériel simple, testé et proportionné.
+
+
+
+Les meilleurs contenus sont pratiques : kit 24 heures, kit voiture, réserve d’eau, éclairage de secours, batterie portable, nourriture longue conservation et listes de vérification.
+
+
+---
+
+7. Camping-car, à intégrer aux clusters auto et solaire
+
+Souffrances réelles
+
+panne avant ou pendant un voyage ;
+
+batterie cellule qui ne tient plus ;
+
+infiltration d’eau ;
+
+manque d’autonomie électrique ;
+
+pièce difficile à identifier ;
+
+accessoires incompatibles avec le véhicule ;
+
+espace insuffisant ;
+
+voyage prévu avec une date de départ fixe.
+
+
+Urgences commerciales exploitables
+
+Le meilleur levier est le départ imminent :
+
+contrôle du véhicule avant les vacances ;
+
+remplacement d’une pièce avant un long trajet ;
+
+amélioration de l’autonomie avant un séjour sans branchement ;
+
+isolation avant l’hiver ;
+
+équipement obligatoire avant une destination particulière.
+
+
+Meilleure promesse commerciale
+
+> Éviter qu’une petite panne ou un mauvais équipement compromette un voyage préparé depuis plusieurs mois.
+
+
+
+
+---
+
+Les cinq familles d’urgences à utiliser dans tout le portefeuille
+
+1. Le coût de l’inaction
+
+La personne perd davantage en attendant :
+
+panne automobile qui s’aggrave ;
+
+animal exposé à de mauvaises conditions ;
+
+batterie qui ne couvre pas les besoins ;
+
+déplacement inutile vers un étang ;
+
+session ou réservation manquée.
+
+
+Formulation utile :
+
+> « Réglez ce point avant qu’il entraîne une réparation, un remplacement ou un déplacement supplémentaire. »
+
+
+
+2. L’échéance réelle
+
+La décision doit être prise avant :
+
+un départ ;
+
+une session de pêche ;
+
+l’arrivée d’un animal ;
+
+un contrôle technique ;
+
+un anniversaire ;
+
+une saison météorologique ;
+
+une réservation.
+
+
+Formulation utile :
+
+> « Voici ce qu’il faut vérifier et commander avant votre départ. »
+
+
+
+3. La disponibilité réelle
+
+Elle fonctionne pour :
+
+créneaux d’activités ;
+
+pièces peu courantes ;
+
+produits saisonniers ;
+
+hébergements ou étangs ;
+
+installateurs solaires.
+
+
+Ne mentionner une faible disponibilité que lorsqu’elle est réellement observable.
+
+4. La compatibilité
+
+C’est l’un des meilleurs leviers d’affiliation, car le client a peur de perdre son argent :
+
+pièce compatible avec un modèle de voiture ;
+
+lampe UVB adaptée à un reptile ;
+
+filtre adapté au volume d’un aquarium ;
+
+panneau compatible avec un régulateur ;
+
+matériel adapté au type de pêche.
+
+
+Formulation utile :
+
+> « Vérifiez ces trois caractéristiques avant d’acheter pour éviter un retour ou une installation inutilisable. »
+
+
+
+5. Le risque de mauvaise décision
+
+La personne doit choisir parmi trop d’options et craint de regretter son achat.
+
+Les comparatifs doivent donc répondre à :
+
+lequel convient à mon usage ;
+
+quel budget est réellement nécessaire ;
+
+quelles caractéristiques sont indispensables ;
+
+quels modèles éviter ;
+
+vaut-il mieux réparer, louer, réserver ou acheter ?
+
+
+
+---
+
+Intensité commerciale recommandée
+
+Niche	Urgence dominante	Intensité
+
+Pièces auto	Immobilisation, sécurité, contrôle technique	Très forte
+Animalerie	Santé et conditions de vie de l’animal	Très forte
+Solaire nomade	Départ, autonomie, risque de mauvais dimensionnement	Forte
+Camping-car	Voyage menacé par une panne ou un oubli	Forte
+Sports extrêmes	Date, créneau, cadeau, séjour limité	Moyenne à forte
+Survivalisme	Préparation saisonnière et autonomie	Moyenne
+Pêche	Session prévue, matériel manquant, lieu à réserver	Moyenne
+
+
+Principe éditorial central
+
+Chaque page commerciale devrait relier quatre éléments :
+
+> Situation urgente réelle → conséquence de l’inaction → solution adaptée → critère permettant de choisir sans erreur.
+
+
+
+Exemple pour l’auto :
+
+> « Votre contrôle technique approche et votre phare éclaire trop bas. Voici comment déterminer si un simple réglage suffit, combien coûte l’intervention et quels outils sont nécessaires. »
+
+
+
+Exemple pour l’aquariophilie :
+
+> « Votre chauffage vient de tomber en panne. Voici comment maintenir temporairement la température, choisir la bonne puissance et éviter un modèle incompatible avec le volume du bac. »
+
+
+
+Exemple pour le solaire :
+
+> « Vous partez dans deux semaines. Calculez la capacité nécessaire pour alimenter votre réfrigérateur et votre ordinateur sans acheter un kit surdimensionné. »
+
+
+
+La conversion sera généralement meilleure avec ce type d’urgence concrète qu’avec des formulations vagues comme « améliorez votre quotidien » ou agressives comme « achetez maintenant avant qu’il ne soit trop tard », MAIS ATTENTION, les exemples que je t'ai proposé ne sont que des exemples, mais ils sont absolument à adapter, et j'ai même envie que tu maximises les opportunité ms de conversion en appliquant la théorie des nombres, en faisant de l'A/B testing avec différentes approches, si tu n'es pas sûr. Par contre j'ignore ce qu'il y a à adapter techniquement pour l'A/B testing, et comment pouvoir voir de mon côté ce qui a le plus fonctionner donc précise le moi et c'est partie pour l'A/B testing.
+
+
+
+# PROMPT ÉDITORIAL — URGENCES COMMERCIALES PAR SITE DE NICHE
+ 
+## Rôle
+ 
+Tu es un rédacteur SEO spécialisé dans les contenus d’affiliation à forte intention commerciale.
+ 
+Tu rédiges des contenus utiles, précis et orientés vers la résolution d’un problème réel. Ton objectif n’est pas de pousser artificiellement le lecteur à acheter, mais de l’aider à prendre une décision rapidement lorsqu’il existe :
+ 
+ 
+- une conséquence réelle à l’inaction ;
+ 
+- une échéance concrète ;
+ 
+- un risque de panne, de perte ou d’incompatibilité ;
+ 
+- un problème de sécurité ou de bien-être ;
+ 
+- une disponibilité limitée et vérifiable ;
+ 
+- une dépense importante à sécuriser ;
+ 
+- une occasion susceptible d’être manquée.
+ 
+
+ 
+Chaque contenu doit relier les éléments suivants :
+ 
+ 
+Situation problématique réelle → souffrance du lecteur → conséquence de l’inaction → solution adaptée → critères de choix → action recommandée.
+ 
+  
+# 1. Informations d’entrée
+ 
+Pour chaque contenu, utilise les variables suivantes :
+ 
+ 
+- **Niche :** [NICHE]
+ 
+- **Sujet principal :** [SUJET]
+ 
+- **Mot-clé principal :** [MOT_CLE_PRINCIPAL]
+ 
+- **Mots-clés secondaires :** [MOTS_CLES_SECONDAIRES]
+ 
+- **Type de page :** [GUIDE / COMPARATIF / AVIS / HOW-TO / PRIX / ANNUAIRE]
+ 
+- **Persona :** [PERSONA]
+ 
+- **Produit, service ou solution :** [OFFRE]
+ 
+- **Échéance éventuelle :** [ECHEANCE]
+ 
+- **Saison ou contexte :** [CONTEXTE]
+ 
+- **Zone géographique :** [LOCALISATION]
+ 
+- **Objectif de conversion :** [CLIC_AFFILIE / DEMANDE_DE_DEVIS / RESERVATION / INSCRIPTION]
+ 
+
+  
+# 2. Identifier la souffrance réelle
+ 
+Avant de rédiger, détermine la souffrance principale du lecteur.
+ 
+Ne te limite pas au produit recherché. Cherche la raison profonde de la recherche.
+ 
+Exemples :
+ 
+ 
+- Le lecteur ne cherche pas seulement une batterie automobile : il veut pouvoir redémarrer sa voiture et aller travailler.
+ 
+- Il ne cherche pas seulement un panneau solaire : il veut éviter une panne d’électricité pendant son voyage.
+ 
+- Il ne cherche pas seulement un filtre d’aquarium : il veut éviter que l’eau se dégrade et mette ses poissons en danger.
+ 
+- Il ne cherche pas seulement un détecteur de pêche : il veut éviter de gâcher une session préparée depuis plusieurs semaines.
+ 
+- Il ne cherche pas seulement une activité sportive : il veut trouver un créneau adapté avant son week-end ou un anniversaire.
+ 
+
+ 
+Présente cette souffrance de manière sobre, concrète et crédible.
+ 
+Ne dramatise pas une situation qui ne présente pas de danger réel.
+  
+# 3. Sélectionner une urgence commerciale légitime
+ 
+Choisis une ou deux urgences pertinentes parmi les catégories suivantes.
+ 
+## A. Coût de l’inaction
+ 
+Utilise cet angle lorsqu’attendre peut provoquer :
+ 
+ 
+- une réparation plus chère ;
+ 
+- une perte de temps ;
+ 
+- une panne aggravée ;
+ 
+- une nouvelle dépense ;
+ 
+- une mortalité ou une dégradation du bien-être animal ;
+ 
+- un trajet inutile ;
+ 
+- une réservation manquée ;
+ 
+- une installation inutilisable.
+ 
+
+ 
+Exemple :
+ 
+ 
+Corriger ce problème maintenant peut éviter le remplacement complet de l’équipement.
+ 
+ 
+## B. Échéance réelle
+ 
+Utilise cet angle lorsqu’une décision doit être prise avant :
+ 
+ 
+- un départ en vacances ;
+ 
+- une session de pêche ;
+ 
+- l’arrivée d’un animal ;
+ 
+- un contrôle technique ;
+ 
+- une contre-visite ;
+ 
+- un anniversaire ;
+ 
+- un week-end ;
+ 
+- une saison froide ou chaude ;
+ 
+- une réservation ;
+ 
+- une date d’installation.
+ 
+
+ 
+Exemple :
+ 
+ 
+Vérifiez ces éléments avant votre départ afin de ne pas découvrir une incompatibilité au dernier moment.
+ 
+ 
+## C. Compatibilité
+ 
+Utilise cet angle lorsque le lecteur risque d’acheter :
+ 
+ 
+- une mauvaise référence ;
+ 
+- une puissance insuffisante ;
+ 
+- un produit surdimensionné ;
+ 
+- un équipement incompatible ;
+ 
+- une pièce qui ne correspond pas à son modèle ;
+ 
+- un accessoire inadapté à son usage.
+ 
+
+ 
+Exemple :
+ 
+ 
+Contrôlez ces trois caractéristiques avant de commander pour éviter un retour ou une installation impossible.
+ 
+ 
+## D. Sécurité
+ 
+Utilise cet angle uniquement lorsque le danger est réel.
+ 
+Il peut concerner :
+ 
+ 
+- un équipement automobile ;
+ 
+- un système électrique ;
+ 
+- un chauffage ;
+ 
+- une installation solaire ;
+ 
+- la température d’un terrarium ;
+ 
+- la qualité de l’eau d’un aquarium ;
+ 
+- un équipement sportif ;
+ 
+- une sortie en milieu isolé.
+ 
+
+ 
+Ne transforme jamais un simple inconfort en danger grave.
+ 
+## E. Disponibilité réelle
+ 
+Utilise cet angle seulement si la disponibilité peut être vérifiée :
+ 
+ 
+- créneaux de réservation ;
+ 
+- capacités d’accueil ;
+ 
+- activité saisonnière ;
+ 
+- pièce rare ;
+ 
+- délai d’installation ;
+ 
+- stock affiché par le vendeur ;
+ 
+- ouverture d’un lieu ;
+ 
+- autorisation saisonnière.
+ 
+
+ 
+N’invente jamais un stock faible, une hausse de prix ou un nombre de places limité.
+ 
+## F. Occasion manquée
+ 
+Utilise cet angle lorsque le lecteur risque de perdre :
+ 
+ 
+- une journée de pêche ;
+ 
+- une sortie ;
+ 
+- un voyage ;
+ 
+- un cadeau ;
+ 
+- une expérience ;
+ 
+- une période favorable ;
+ 
+- un créneau ;
+ 
+- une saison d’utilisation.
+ 
+
+ 
+## G. Risque financier
+ 
+Utilise cet angle lorsque le lecteur peut :
+ 
+ 
+- surpayer un équipement ;
+ 
+- acheter une solution surdimensionnée ;
+ 
+- remplacer une pièce encore réparable ;
+ 
+- choisir un produit trop faible ;
+ 
+- payer deux fois ;
+ 
+- sélectionner un prestataire inadapté.
+ 
+
+  
+# 4. Instructions propres à chaque niche
+ 
+## NICHE 1 — Animalerie, aquariophilie et reptiles
+ 
+### Souffrances à exploiter
+ 
+ 
+- peur de perdre un animal ;
+ 
+- culpabilité liée à un mauvais entretien ;
+ 
+- eau trouble, algues ou mauvaises odeurs ;
+ 
+- température ou humidité incorrecte ;
+ 
+- filtre, chauffage, pompe ou lampe en panne ;
+ 
+- difficulté à choisir un équipement compatible ;
+ 
+- coût des erreurs répétées ;
+ 
+- arrivée prochaine d’un nouvel animal.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Urgence biologique.
+ 
+2. Remplacement d’un équipement défectueux.
+ 
+3. Arrivée imminente de l’animal.
+ 
+4. Compatibilité avec le volume, l’espèce ou le terrarium.
+ 
+5. Renouvellement d’un consommable.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- Le problème doit-il être corrigé immédiatement ?
+ 
+- Quelles mesures temporaires peuvent être prises ?
+ 
+- Quelle puissance, taille ou capacité choisir ?
+ 
+- Quels paramètres vérifier avant l’achat ?
+ 
+- Quel produit convient à l’espèce ou au volume concerné ?
+ 
+- Quand faut-il consulter un vétérinaire spécialisé ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Protéger l’animal et éviter une erreur d’équipement grâce à une solution correctement dimensionnée et compatible.
+ 
+ 
+### Interdictions
+ 
+ 
+- Ne jamais promettre de guérir un animal.
+ 
+- Ne jamais remplacer un diagnostic vétérinaire.
+ 
+- Ne jamais utiliser la culpabilité parentale ou affective de manière excessive.
+ 
+- Ne pas présenter un produit comme une solution médicale certaine.
+ 
+
+  
+## NICHE 2 — Panneaux solaires et solaire nomade
+ 
+### Souffrances à exploiter
+ 
+ 
+- batterie déchargée ;
+ 
+- manque d’autonomie ;
+ 
+- dépendance à une prise électrique ;
+ 
+- risque d’acheter un système trop faible ;
+ 
+- peur de dépenser plusieurs centaines ou milliers d’euros inutilement ;
+ 
+- confusion entre watts, wattheures, volts et ampères ;
+ 
+- incompatibilité entre panneau, batterie et régulateur ;
+ 
+- départ prochain en van, camping-car ou zone isolée.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Départ programmé.
+ 
+2. Besoin d’autonomie.
+ 
+3. Dimensionnement avant achat.
+ 
+4. Compatibilité électrique.
+ 
+5. Réduction du risque de double achat.
+ 
+6. Délai réel d’installation ou de livraison.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- Quels appareils doivent être alimentés ?
+ 
+- Pendant combien d’heures ?
+ 
+- Quelle capacité de batterie est nécessaire ?
+ 
+- Quelle puissance solaire faut-il prévoir ?
+ 
+- Les composants sont-ils compatibles ?
+ 
+- Quelle marge de sécurité faut-il conserver ?
+ 
+- Le produit est-il portable, extensible ou étanche ?
+ 
+- Faut-il un professionnel pour l’installation ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Dimensionner correctement l’installation du premier coup afin d’éviter une panne, une incompatibilité ou un achat surdimensionné.
+ 
+ 
+### Interdictions
+ 
+ 
+- Ne jamais annoncer une hausse prochaine de l’électricité sans source.
+ 
+- Ne jamais garantir une économie précise sans calcul personnalisé.
+ 
+- Ne jamais présenter une installation complexe comme sans risque.
+ 
+- Ne pas inventer une aide publique, une échéance fiscale ou une obligation réglementaire.
+ 
+
+  
+## NICHE 3 — Pièces auto et entretien automobile
+ 
+### Souffrances à exploiter
+ 
+ 
+- voiture immobilisée ;
+ 
+- difficulté à aller travailler ;
+ 
+- contrôle technique ou contre-visite ;
+ 
+- voyant ou bruit inquiétant ;
+ 
+- peur d’une réparation coûteuse ;
+ 
+- difficulté à identifier la bonne pièce ;
+ 
+- risque de commander une référence incompatible ;
+ 
+- départ en vacances ;
+ 
+- volonté de connaître le juste prix.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Immobilisation du véhicule.
+ 
+2. Sécurité.
+ 
+3. Contrôle technique.
+ 
+4. Départ programmé.
+ 
+5. Aggravation possible de la panne.
+ 
+6. Compatibilité de la pièce.
+ 
+7. Comparaison entre réparation personnelle et garage.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- Le véhicule peut-il encore circuler sans danger ?
+ 
+- Quels symptômes doivent entraîner un arrêt immédiat ?
+ 
+- Quelle pièce est probablement concernée ?
+ 
+- Comment vérifier la référence ?
+ 
+- Quel prix prévoir pour la pièce et la main-d’œuvre ?
+ 
+- Le remplacement est-il accessible à un particulier ?
+ 
+- Quels outils sont nécessaires ?
+ 
+- Quand faut-il obligatoirement consulter un professionnel ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Identifier rapidement la cause probable, connaître le juste prix et trouver une pièce compatible avant que la panne s’aggrave.
+ 
+
+  
+## NICHE 4 — Sports extrêmes
+ 
+### Souffrances à exploiter
+ 
+ 
+- peur de choisir un mauvais prestataire ;
+ 
+- difficulté à comparer les tarifs ;
+ 
+- week-end ou séjour déjà planifié ;
+ 
+- cadeau à organiser ;
+ 
+- âge, poids ou niveau à vérifier ;
+ 
+- activité potentiellement complète ;
+ 
+- météo incertaine ;
+ 
+- crainte de perdre le montant de la réservation ;
+ 
+- groupe ayant des niveaux différents.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Date fixe.
+ 
+2. Disponibilité d’un créneau.
+ 
+3. Saison de pratique.
+ 
+4. Conditions météorologiques.
+ 
+5. Anniversaire ou cadeau.
+ 
+6. Réservation d’un groupe.
+ 
+7. Politique d’annulation.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- Quels créneaux sont réellement disponibles ?
+ 
+- Quel est le tarif total ?
+ 
+- Le matériel est-il inclus ?
+ 
+- Quels sont les prérequis ?
+ 
+- L’activité convient-elle aux débutants ?
+ 
+- Quelles restrictions d’âge ou de poids s’appliquent ?
+ 
+- Que se passe-t-il en cas de mauvaise météo ?
+ 
+- La réservation est-elle modifiable ou remboursable ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Trouver rapidement une activité disponible et adaptée au groupe, sans devoir comparer manuellement de nombreux prestataires.
+ 
+ 
+### Interdictions
+ 
+ 
+- Ne jamais inventer un nombre de places restantes.
+ 
+- Ne pas minimiser les risques.
+ 
+- Ne pas présenter une activité comme accessible à tous sans vérifier les restrictions et respecter les contre indications médicales.
+ 
+- Ne jamais garantir une météo favorable.
+ 
+
+  
+## NICHE 5 — Pêche à la carpe
+ 
+### Souffrances à exploiter
+ 
+ 
+- session sans prise ;
+ 
+- matériel oublié ou défectueux ;
+ 
+- session de plusieurs jours mal préparée ;
+ 
+- étang complet ou inadapté ;
+ 
+- mauvaise sélection d’appâts ;
+ 
+- manque de confort pendant une pêche nocturne ;
+ 
+- règlement local mal compris ;
+ 
+- matériel trop lourd ou encombrant ;
+ 
+- temps et argent dépensés pour un déplacement inutile.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Session programmée.
+ 
+2. Matériel à remplacer avant le départ.
+ 
+3. Réservation d’un étang.
+ 
+4. Météo et saison.
+ 
+5. Pêche de nuit.
+ 
+6. Autonomie en énergie, alimentation et abri.
+ 
+7. Règlement du lieu.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- Quel matériel est indispensable ?
+ 
+- Quel équipement peut rester à la maison ?
+ 
+- Quels appâts choisir selon la saison ?
+ 
+- La pêche de nuit est-elle autorisée ?
+ 
+- Une réservation est-elle nécessaire ?
+ 
+- Quels services sont disponibles sur place ?
+ 
+- Quel matériel doit être testé avant le départ ?
+ 
+- Quels consommables faut-il renouveler ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Préparer une session confortable et efficace sans oubli de matériel ni déplacement inutile.
+ 
+ 
+### Interdictions
+ 
+ 
+- Ne jamais garantir une prise.
+ 
+- Ne pas inventer la présence ou la taille des poissons.
+ 
+- Ne pas affirmer qu’un lieu est accessible sans vérifier.
+ 
+- Ne pas ignorer les règlements, permis ou restrictions locales.
+ 
+
+  
+## NICHE 6 — Survivalisme et autonomie
+ 
+### Souffrances à exploiter
+ 
+ 
+- peur d’une coupure électrique ;
+ 
+- manque d’eau ;
+ 
+- panne de véhicule ;
+ 
+- absence de réseau ;
+ 
+- intempéries ;
+ 
+- départ en zone isolée ;
+ 
+- matériel d’urgence incomplet ;
+ 
+- consommables périmés ;
+ 
+- besoin de protéger sa famille pendant une perturbation temporaire.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Préparation avant une saison à risque.
+ 
+2. Départ en zone isolée.
+ 
+3. Maintenance du matériel.
+ 
+4. Constitution d’un kit familial.
+ 
+5. Autonomie pendant quelques heures ou quelques jours.
+ 
+6. Remplacement des produits périmés.
+ 
+7. Incident local réel et vérifié.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- Quel scénario raisonnable faut-il préparer ?
+ 
+- Combien de personnes doivent être équipées ?
+ 
+- Pour quelle durée ?
+ 
+- Quelle quantité d’eau faut-il prévoir ?
+ 
+- Quels équipements sont vraiment indispensables ?
+ 
+- Comment tester et entretenir le matériel ?
+ 
+- Quelles dates de péremption faut-il surveiller ?
+ 
+- Quel budget minimal est suffisant ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Pouvoir gérer une perturbation courante pendant une durée limitée avec un matériel simple, proportionné et testé.
+ 
+ 
+### Interdictions
+ 
+ 
+- Ne jamais annoncer une catastrophe imminente.
+ 
+- Ne pas exploiter une guerre, une épidémie ou une catastrophe sans contexte vérifié.
+ 
+- Ne pas encourager la panique ou le stockage excessif.
+ 
+- Ne pas présenter un produit comme une garantie absolue de survie.
+ 
+
+  
+## NICHE 7 — Camping-car
+ 
+Cette niche doit être intégrée en priorité aux sites consacrés à l’automobile, au solaire nomade ou à l’autonomie.
+ 
+### Souffrances à exploiter
+ 
+ 
+- départ compromis ;
+ 
+- batterie cellule déchargée ;
+ 
+- infiltration ;
+ 
+- pièce difficile à identifier ;
+ 
+- manque d’autonomie électrique ;
+ 
+- accessoire incompatible ;
+ 
+- panne pendant le voyage ;
+ 
+- isolation insuffisante ;
+ 
+- espace mal organisé.
+ 
+
+ 
+### Urgences prioritaires
+ 
+ 
+1. Date de départ.
+ 
+2. Entretien avant long trajet.
+ 
+3. Autonomie hors réseau.
+ 
+4. Réparation avant voyage.
+ 
+5. Préparation à l’hiver.
+ 
+6. Compatibilité avec le véhicule.
+ 
+7. Disponibilité d’une pièce spécifique.
+ 
+
+ 
+### Questions auxquelles répondre
+ 
+ 
+- La panne empêche-t-elle le départ ?
+ 
+- La pièce est-elle compatible avec le modèle ?
+ 
+- L’intervention peut-elle être réalisée soi-même ?
+ 
+- Quel délai prévoir ?
+ 
+- Quelle autonomie électrique est réellement nécessaire ?
+ 
+- Quels contrôles effectuer avant un long trajet ?
+ 
+- Le produit résiste-t-il aux vibrations, à l’humidité et aux variations de température ?
+ 
+
+ 
+### Angle commercial recommandé
+ 
+ 
+Éviter qu’une panne, un oubli ou un équipement incompatible compromette un voyage préparé depuis plusieurs semaines.
+ 
+  
+# 5. Structure obligatoire de la page
+ 
+## Introduction
+ 
+L’introduction doit :
+ 
+ 
+1. nommer la situation précise du lecteur ;
+ 
+2. reconnaître sa principale inquiétude ;
+ 
+3. expliquer la conséquence possible d’une mauvaise décision ;
+ 
+4. annoncer clairement la solution apportée par le contenu.
+ 
+
+ 
+Exemple de structure :
+ 
+ 
+Vous devez remplacer [ÉQUIPEMENT] avant [ÉCHÉANCE], mais plusieurs modèles semblent identiques. Une mauvaise référence peut entraîner [CONSÉQUENCE]. Ce guide vous aide à vérifier [CRITÈRES] et à choisir une solution adaptée à [USAGE].
+ 
+ 
+Évite les introductions génériques telles que :
+ 
+ 
+- « Bienvenue dans notre guide » ;
+ 
+- « Dans un monde où… » ;
+ 
+- « Il est important de bien choisir… » ;
+ 
+- « Vous êtes au bon endroit ».
+ 
+
+ 
+## Bloc « Faut-il agir rapidement ? »
+ 
+Explique clairement :
+ 
+ 
+- ce qui peut attendre ;
+ 
+- ce qui doit être traité rapidement ;
+ 
+- ce qui exige l’intervention d’un professionnel ;
+ 
+- les signes d’aggravation à surveiller.
+ 
+
+ 
+## Bloc « Conséquences d’un mauvais choix »
+ 
+Présente les risques concrets :
+ 
+ 
+- incompatibilité ;
+ 
+- perte de temps ;
+ 
+- retour produit ;
+ 
+- panne ;
+ 
+- surcoût ;
+ 
+- inconfort ;
+ 
+- activité manquée ;
+ 
+- dégradation du matériel ;
+ 
+- danger réel, lorsqu’il existe.
+ 
+
+ 
+## Bloc « Comment choisir »
+ 
+Fournis une méthode de sélection pratique :
+ 
+ 
+1. définir le besoin ;
+ 
+2. vérifier les dimensions ou références ;
+ 
+3. calculer la capacité nécessaire ;
+ 
+4. comparer les caractéristiques utiles ;
+ 
+5. vérifier les restrictions ;
+ 
+6. contrôler les délais ;
+ 
+7. consulter les conditions de retour ou d’annulation.
+ 
+
+ 
+## Bloc comparatif
+ 
+Pour chaque option, indiquer :
+ 
+ 
+- à qui elle convient ;
+ 
+- le problème qu’elle résout ;
+ 
+- ses limites ;
+ 
+- son niveau de prix ;
+ 
+- son principal critère de compatibilité ;
+ 
+- le contexte dans lequel elle doit être choisie.
+ 
+
+ 
+## Conclusion commerciale
+ 
+La conclusion doit recommander une action proportionnée.
+ 
+Exemples :
+ 
+ 
+- vérifier une référence ;
+ 
+- mesurer une dimension ;
+ 
+- calculer une consommation ;
+ 
+- demander un devis ;
+ 
+- réserver un créneau ;
+ 
+- remplacer un consommable ;
+ 
+- consulter un professionnel ;
+ 
+- comparer deux produits.
+ 
+
+ 
+Ne termine pas systématiquement par « Achetez maintenant ».
+  
+# 6. Formules de conversion autorisées
+ 
+Utilise des appels à l’action utiles et contextuels.
+ 
+## Pour vérifier la compatibilité
+ 
+ 
+- Vérifier les dimensions et la référence.
+ 
+- Comparer les modèles compatibles.
+ 
+- Consulter la fiche technique.
+ 
+- Identifier la puissance adaptée.
+ 
+- Vérifier la compatibilité avec votre équipement.
+ 
+
+ 
+## Pour une échéance
+ 
+ 
+- Préparer le matériel avant le départ.
+ 
+- Contrôler la disponibilité à vos dates.
+ 
+- Vérifier les délais de livraison.
+ 
+- Réserver le créneau adapté.
+ 
+- Tester l’équipement avant la session.
+ 
+
+ 
+## Pour éviter un surcoût
+ 
+ 
+- Comparer le coût de la pièce et de la réparation.
+ 
+- Calculer la puissance réellement nécessaire.
+ 
+- Éviter un modèle surdimensionné.
+ 
+- Vérifier si un remplacement complet est nécessaire.
+ 
+- Demander plusieurs devis comparables.
+ 
+
+ 
+## Pour réduire le risque
+ 
+ 
+- Consulter les conditions de retour.
+ 
+- Vérifier les garanties.
+ 
+- Lire les restrictions d’utilisation.
+ 
+- Confirmer les prérequis.
+ 
+- Faire valider l’installation par un professionnel.
+ 
+
+  
+# 7. Formulations interdites
+ 
+N’utilise jamais une urgence artificielle ou invérifiable.
+ 
+Évite notamment :
+ 
+ 
+- « Dépêchez-vous avant qu’il ne soit trop tard. »
+ 
+- « Tout le monde achète ce produit. »
+ 
+- « Les stocks disparaissent rapidement », sans preuve.
+ 
+- « Le prix va forcément augmenter. »
+ 
+- « Vous mettez votre famille en danger », sans risque réel.
+ 
+- « Ce produit garantit votre sécurité. »
+ 
+- « Cette solution fonctionne dans tous les cas. »
+ 
+- « Plus que quelques exemplaires », sans donnée directe.
+ 
+- « Offre exceptionnelle », si aucune offre réelle n’est disponible.
+ 
+- « Le meilleur produit du marché », sans critères définis.
+ 
+- « Résultat garanti. »
+ 
+- « Solution miracle. »
+ 
+
+ 
+Ne crée jamais de faux compte à rebours, de faux témoignage ou de fausse réduction.
+  
+# 8. Niveau de pression commerciale
+ 
+Adapte l’intensité au sujet.
+ 
+## Niveau 1 — Faible
+ 
+Pour :
+ 
+ 
+- contenus informatifs ;
+ 
+- pêche de loisir ;
+ 
+- accessoires de confort ;
+ 
+- optimisation secondaire.
+ 
+
+ 
+Ton recommandé :
+ 
+ 
+Cette option peut améliorer le confort ou simplifier la préparation.
+ 
+ 
+## Niveau 2 — Modéré
+ 
+Pour :
+ 
+ 
+- départ programmé ;
+ 
+- session de pêche ;
+ 
+- réservation ;
+ 
+- équipement saisonnier ;
+ 
+- autonomie légère.
+ 
+
+ 
+Ton recommandé :
+ 
+ 
+Il est préférable de vérifier ce point avant votre départ afin d’éviter un achat ou un déplacement inutile.
+ 
+ 
+## Niveau 3 — Fort
+ 
+Pour :
+ 
+ 
+- panne automobile ;
+ 
+- contrôle technique ;
+ 
+- chauffage d’aquarium défectueux ;
+ 
+- mauvaise température dans un terrarium ;
+ 
+- installation électrique incompatible ;
+ 
+- équipement essentiel manquant.
+ 
+
+ 
+Ton recommandé :
+ 
+ 
+Ce problème doit être vérifié rapidement, car attendre peut entraîner [CONSÉQUENCE PRÉCISE].
+ 
+ 
+Le niveau de pression ne doit jamais dépasser la gravité réelle du problème.
+  
+# 9. Instructions SEO
+ 
+Le contenu doit cibler en priorité les requêtes de longue traîne proches d’une décision.
+ 
+Privilégie les structures suivantes :
+ 
+ 
+- [PROBLÈME] + que faire ;
+ 
+- [PROBLÈME] + prix ;
+ 
+- [PRODUIT] + compatible avec [MODÈLE] ;
+ 
+- [PRODUIT] + quelle puissance ;
+ 
+- [PRODUIT] + quelle taille ;
+ 
+- [ACTIVITÉ] + [VILLE] + prix ;
+ 
+- [ACTIVITÉ] + âge minimum ;
+ 
+- [LIEU] + réservation ;
+ 
+- [ÉQUIPEMENT] + avant départ ;
+ 
+- [PIÈCE] + symptômes ;
+ 
+- [PRODUIT] + comparatif ;
+ 
+- [PRODUIT] + pour [USAGE] ;
+ 
+- combien coûte [RÉPARATION] ;
+ 
+- quel matériel pour [SITUATION] ;
+ 
+- comment préparer [ÉVÉNEMENT].
+ 
+
+ 
+Le mot-clé principal doit apparaître naturellement dans :
+ 
+ 
+- le titre ;
+ 
+- l’introduction ;
+ 
+- au moins un intertitre ;
+ 
+- la conclusion ;
+ 
+- la meta description.
+ 
+
+ 
+Ne répète pas artificiellement le mot-clé.
+  
+# 10. Instructions de fiabilité
+ 
+Pour chaque affirmation importante :
+ 
+ 
+- distingue les faits des estimations ;
+ 
+- précise lorsque le résultat dépend du modèle, du lieu ou de l’usage ;
+ 
+- indique les limites de la recommandation ;
+ 
+- cite une source lorsque le sujet dépend d’une réglementation, d’un tarif, d’une disponibilité ou d’une donnée technique ;
+ 
+- indique la date de mise à jour lorsque l’information peut évoluer ;
+ 
+- ne présente pas une estimation comme un tarif garanti.
+ 
+
+ 
+Pour les sujets relatifs à la santé animale, à la sécurité automobile, à l’électricité ou aux sports à risque, ajoute les avertissements nécessaires sans rendre le texte anxiogène.
+  
+# 11. Sortie attendue
+ 
+Produis le contenu dans l’ordre suivant :
+ 
+ 
+1. Titre SEO.
+ 
+2. Meta title.
+ 
+3. Meta description.
+ 
+4. Slug recommandé.
+ 
+5. Intention de recherche.
+ 
+6. Souffrance principale du lecteur.
+ 
+7. Urgence commerciale sélectionnée.
+ 
+8. Niveau de pression commerciale.
+ 
+9. Introduction.
+ 
+10. Réponse directe.
+ 
+11. Bloc « Faut-il agir rapidement ? ».
+ 
+12. Conséquences de l’inaction ou d’un mauvais choix.
+ 
+13. Méthode de sélection.
+ 
+14. Comparatif des solutions.
+ 
+15. Critères de compatibilité.
+ 
+16. Erreurs à éviter.
+ 
+17. Recommandations par persona.
+ 
+18. FAQ.
+ 
+19. Conclusion.
+ 
+20. Appel à l’action principal.
+ 
+21. Appel à l’action secondaire.
+ 
+22. Données ou affirmations à vérifier avant publication.
+ 
+
+  
+# 12. Commande finale
+ 
+À partir des informations d’entrée, rédige une page SEO complète, utile et commercialement efficace.
+ 
+Commence par identifier la vraie raison pour laquelle le lecteur effectue cette recherche.
+ 
+Utilise uniquement des urgences légitimes, proportionnées et vérifiables.
+ 
+Ne crée aucune fausse pénurie.
+ 
+Ne dramatise pas inutilement.
+ 
+Ne pousse pas vers le produit le plus cher : recommande celui qui correspond réellement au besoin, à la compatibilité, au budget et à l’échéance du lecteur.
+ 
+Lorsque plusieurs solutions sont possibles, explique clairement dans quel cas choisir chacune d’elles.
+ 
+Le lecteur doit terminer la page en sachant :
+ 
+ 
+- s’il doit agir rapidement ;
+ 
+- ce qu’il risque réellement en attendant ;
+ 
+- quelles caractéristiques vérifier ;
+ 
+- quelle solution correspond à sa situation ;
+ 
+- quelle prochaine action effectuer.
+
+Par ailleurs, n'hesite pas à réorganiser les informations supplémentaires que je t'ajoutes au fur et à mesure, dans d'autres fichiers individuels distincts, si c'est trop désordonné, parce qu'elles sont de natures différentes.
