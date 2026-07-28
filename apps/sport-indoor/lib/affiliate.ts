@@ -7,6 +7,28 @@ const searches: Record<string, string> = {
   "halteres-ajustables": "haltères ajustables dumbbell",
   "velo-pliable-interieur": "vélo d'appartement pliable",
   "montre-connectee-sport": "montre connectée cardio gps",
+  // --- longue traîne (passe 6) ---
+  "rameur-pliable-decathlon": "rameur pliable decathlon",
+  "rameur-pliable-petit-espace": "rameur pliable petit espace",
+  "rameur-pliable-intersport": "rameur pliable intersport",
+  "rameur-pliable-sous-le-lit": "rameur pliable sous le lit",
+  "rameur-pliable-silencieux": "rameur pliable silencieux",
+  "rameur-pliable-go-sport": "rameur pliable go sport",
+  "rameur-pliable-pas-cher": "rameur pliable pas cher",
+  "rameur-fait-maigrir": "rameur pliable fitness",
+  "velo-elliptique-domyos": "vélo elliptique domyos",
+  "velo-elliptique-darty": "vélo elliptique darty",
+  "velo-elliptique-intersport": "vélo elliptique intersport",
+  "velo-elliptique-occasion": "vélo elliptique occasion",
+  "velo-elliptique-pliable": "vélo elliptique pliable",
+  "velo-elliptique-muscle": "vélo elliptique muscles",
+  "velo-elliptique-fait-maigrir": "vélo elliptique pliable",
+  "halteres-ajustables-20kg": "haltères ajustables 20kg",
+  "halteres-ajustables-decathlon": "haltères ajustables decathlon",
+  "halteres-ajustables-powerblock": "haltères ajustables powerblock",
+  "tapis-fitness-pliable-epaisseur": "tapis fitness pliable",
+  "tapis-fitness-decathlon": "tapis fitness decathlon",
+  "montre-connectee-decathlon": "montre connectée sport decathlon",
 };
 
 type ProductEntry = { type?: string; url?: string };

@@ -31,7 +31,28 @@
         "url": "https://www.amazon.fr/dp/B0DY1LR73D",
         "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)",
         "markdown": "[Montre connectée cardio GPS](https://www.amazon.fr/dp/B0DY1LR73D)"
-      }
+      },
+      "rameur-pliable-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+decathlon", "intention": "Rameur pliable Decathlon (Domyos)", "markdown": "[Rameur pliable Decathlon](https://www.amazon.fr/s?k=rameur+pliable+decathlon)" },
+      "rameur-pliable-petit-espace": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+petit+espace", "intention": "Rameur pliable petit espace", "markdown": "[Rameur pliable petit espace](https://www.amazon.fr/s?k=rameur+pliable+petit+espace)" },
+      "rameur-pliable-intersport": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+intersport", "intention": "Rameur pliable Intersport (Exr)", "markdown": "[Rameur pliable Intersport](https://www.amazon.fr/s?k=rameur+pliable+intersport)" },
+      "rameur-pliable-sous-le-lit": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit", "intention": "Rameur pliable range sous le lit", "markdown": "[Rameur pliable sous le lit](https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit)" },
+      "rameur-pliable-silencieux": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+silencieux", "intention": "Rameur pliable silencieux (résistance magnétique)", "markdown": "[Rameur pliable silencieux](https://www.amazon.fr/s?k=rameur+pliable+silencieux)" },
+      "rameur-pliable-go-sport": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+go+sport", "intention": "Rameur pliable Go Sport", "markdown": "[Rameur pliable Go Sport](https://www.amazon.fr/s?k=rameur+pliable+go+sport)" },
+      "rameur-pliable-pas-cher": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+pas+cher", "intention": "Rameur pliable pas cher", "markdown": "[Rameur pliable pas cher](https://www.amazon.fr/s?k=rameur+pliable+pas+cher)" },
+      "rameur-fait-maigrir": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable", "intention": "Rameur pliable (cardio maison)", "markdown": "[Rameur pliable](https://www.amazon.fr/s?k=rameur+pliable)" },
+      "velo-elliptique-domyos": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+domyos", "intention": "Vélo elliptique Domyos (Decathlon)", "markdown": "[Vélo elliptique Domyos](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+domyos)" },
+      "velo-elliptique-darty": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+darty", "intention": "Vélo elliptique Darty", "markdown": "[Vélo elliptique Darty](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+darty)" },
+      "velo-elliptique-intersport": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+intersport", "intention": "Vélo elliptique Intersport (Exr)", "markdown": "[Vélo elliptique Intersport](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+intersport)" },
+      "velo-elliptique-occasion": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+occasion", "intention": "Vélo elliptique d'occasion", "markdown": "[Vélo elliptique d'occasion](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+occasion)" },
+      "velo-elliptique-pliable": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable", "intention": "Vélo elliptique pliable", "markdown": "[Vélo elliptique pliable](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable)" },
+      "velo-elliptique-muscle": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique", "intention": "Vélo elliptique (muscles)", "markdown": "[Vélo elliptique](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique)" },
+      "velo-elliptique-fait-maigrir": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable", "intention": "Vélo elliptique pliable (cardio maison)", "markdown": "[Vélo elliptique pliable](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable)" },
+      "halteres-ajustables-20kg": { "type": "recherche", "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+20kg", "intention": "Haltères ajustables 2-20 kg", "markdown": "[Haltères ajustables 20kg](https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+20kg)" },
+      "halteres-ajustables-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+decathlon", "intention": "Haltères ajustables Decathlon (Domyos)", "markdown": "[Haltères ajustables Decathlon](https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+decathlon)" },
+      "halteres-ajustables-powerblock": { "type": "recherche", "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+powerblock", "intention": "Haltères ajustables PowerBlock", "markdown": "[Haltères ajustables PowerBlock](https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+powerblock)" },
+      "tapis-fitness-pliable-epaisseur": { "type": "recherche", "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable", "intention": "Tapis de fitness pliable (épaisseur)", "markdown": "[Tapis de fitness pliable](https://www.amazon.fr/s?k=tapis+fitness+pliable)" },
+      "tapis-fitness-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=tapis+fitness+decathlon", "intention": "Tapis de fitness Decathlon (Domyos)", "markdown": "[Tapis de fitness Decathlon](https://www.amazon.fr/s?k=tapis+fitness+decathlon)" },
+      "montre-connectee-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=montre+connect%C3%A9e+sport+decathlon", "intention": "Montre connectée sport Decathlon", "markdown": "[Montre connectée Decathlon](https://www.amazon.fr/s?k=montre+connect%C3%A9e+sport+decathlon)" }
     }
   }
 }
