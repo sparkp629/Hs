@@ -1,0 +1,175 @@
+{
+  "survivalisme": [
+    {
+      "seed": "sac d'urgence 72h",
+      "volume_seo": "NA",
+      "allintitle": "NA",
+      "kgr": "NA",
+      "serp_top5": []
+    },
+    {
+      "seed": "lyophilise 25 ans",
+      "volume_seo": "NA",
+      "allintitle": "NA",
+      "kgr": "NA",
+      "serp_top5": []
+    },
+    {
+      "seed": "filtre eau gravitaire",
+      "volume_seo": "NA",
+      "allintitle": "NA",
+      "kgr": "NA",
+      "serp_top5": []
+    },
+    {
+      "seed": "kit premier secours survie",
+      "volume_seo": null,
+      "allintitle": null,
+      "kgr": null,
+      "serp_top5": []
+    },
+    {
+      "seed": "ration de survie",
+      "volume_seo": 1333,
+      "allintitle": 1330,
+      "kgr": 1,
+      "serp_top5": []
+    },
+    {
+      "seed": "kit survie",
+      "volume_seo": 2200,
+      "allintitle": 33000,
+      "kgr": 15,
+      "serp_top5": []
+    },
+    {
+      "seed": "couverture de survie",
+      "volume_seo": 13500,
+      "allintitle": 6620,
+      "kgr": 0.49,
+      "serp_top5": []
+    }
+  ],
+  "solaire-nomade": [
+    {
+      "seed": "kit solaire 200w",
+      "volume_seo": 70,
+      "allintitle": "NA",
+      "kgr": "NA",
+      "serp_top5": []
+    },
+    {
+      "seed": "batterie LiFePO4 12V",
+      "volume_seo": 260,
+      "allintitle": "NA",
+      "kgr": "NA",
+      "serp_top5": []
+    },
+    {
+      "seed": "panneau solaire flexible",
+      "volume_seo": 73,
+      "allintitle": 5790,
+      "kgr": 79.32,
+      "serp_top5": []
+    },
+    {
+      "seed": "chargeur solaire pliable",
+      "volume_seo": 40,
+      "allintitle": "NA",
+      "kgr": "NA",
+      "serp_top5": []
+    }
+  ],
+  "sport-indoor": [
+    {
+      "seed": "velo d'appartement pliable",
+      "volume_seo": 450,
+      "allintitle": 287,
+      "kgr": 0.64,
+      "serp_top5": []
+    },
+    {
+      "seed": "velo elliptique",
+      "volume_seo": 24200,
+      "allintitle": 29900,
+      "kgr": 1.24,
+      "serp_top5": []
+    },
+    {
+      "seed": "banc de musculation",
+      "volume_seo": 1700,
+      "allintitle": 34900,
+      "kgr": 20.53,
+      "serp_top5": []
+    }
+  ],
+  "peche-carpe": [
+    {
+      "seed": "moulinet carpe",
+      "volume_seo": 171,
+      "allintitle": 8840,
+      "kgr": 51.7,
+      "serp_top5": []
+    },
+    {
+      "seed": "bouillette carpe",
+      "volume_seo": 212,
+      "allintitle": 2620,
+      "kgr": 12.36,
+      "serp_top5": []
+    },
+    {
+      "seed": "bas de ligne carpe",
+      "volume_seo": 700,
+      "allintitle": 1850,
+      "kgr": 2.64,
+      "serp_top5": []
+    }
+  ],
+  "pieces-auto": [
+    {
+      "seed": "ampoule H7 LED",
+      "volume_seo": 10100,
+      "allintitle": 6130,
+      "kgr": 0.61,
+      "serp_top5": []
+    },
+    {
+      "seed": "pare chocs avant",
+      "volume_seo": 7071,
+      "allintitle": 189000,
+      "kgr": 26.73,
+      "serp_top5": []
+    },
+    {
+      "seed": "feu Anti-brouillard",
+      "volume_seo": 240,
+      "allintitle": 11000,
+      "kgr": 45.83,
+      "serp_top5": []
+    }
+  ],
+  "sports-extremes": [
+    {
+      "seed": "canyoning",
+      "volume_seo": 50400,
+      "allintitle": 531000,
+      "kgr": 10.54,
+      "serp_top5": []
+    },
+    {
+      "seed": "saut en parachute",
+      "volume_seo": 20200,
+      "allintitle": 19800,
+      "kgr": 0.98,
+      "serp_top5": []
+    },
+    {
+      "seed": "escalade falaise",
+      "volume_seo": 480,
+      "allintitle": 6040,
+      "kgr": 12.58,
+      "serp_top5": []
+    }
+  ]
+}
