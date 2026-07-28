@@ -1,0 +1,17 @@
+{
+  "name": "FitHome",
+  "niche": "FitHome",
+  "domain": "https://fithome.example",
+  "locale": "fr-FR",
+  "tagline": "Sport indoor - guides",
+  "description": "Guides pratiques pour s'équiper et s'entraîner chez soi, en petit espace.",
+  "affiliate": {
+    "amazon_tag": "TODO-amazon-tag",
+    "disclosure": "En tant que Partenaire d’Amazon, FitHome est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."
+  },
+  "legal": {
+    "editeur": "TODO — Nom / société",
+    "contact": "TODO@fithome.example",
+    "hebergeur": "Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA"
+  }
+}
