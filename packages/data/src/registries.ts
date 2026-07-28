@@ -178,7 +178,8 @@ export type ProjectId =
   | "AUTO"
   | "EXTREME"
   | "PECHE"
-  | "SURVIE";
+  | "SURVIE"
+  | "FITNESS";
 
 export interface ProjectSpec {
   id: ProjectId;
@@ -245,6 +246,15 @@ export const PROJECTS: Record<ProjectId, ProjectSpec> = {
     recurrence: "Moyenne",
     searchPlaceholder: "Lyophilisé 25 ans, filtre à eau, sac 72 h…",
     filters: ["Durée d'autonomie", "Poids", "Budget"],
+  },
+  FITNESS: {
+    id: "FITNESS",
+    family: 8,
+    accentLocked: "#2FB6A8",
+    archetype: "A",
+    recurrence: "Moyenne",
+    searchPlaceholder: "Tapis fitness, rameur compact, haltères ajustables…",
+    filters: ["Espace dispo", "Objectif", "Budget"],
   },
 };
 

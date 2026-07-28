@@ -14,19 +14,20 @@ dépendre du chat. Source de vérité = ce dépôt + mémoire Hermès (profil `d
   - `apps/survivalisme` (famille 6, archétype A+C) — build OK.
 - `config/monetisation.json` : `amazon_api:false` (mode NO_API) + fraîcheur 365 j.
 
-## 2. Apps buildables (6/6 — tout le portefeuille build en vert, 2026-07-27)
+## 2. Apps buildables (7/7 — tout le portefeuille build en vert, 2026-07-28)
 
 - `apps/aquariophilie` (PILOTE — famille 3, archétype C) — build OK, 21 pages contenu.
 - `apps/pieces-auto` (famille 1, archétype A) — build OK.
 - `apps/sports-extremes` (famille 8, archétype B) — build OK.
 - `apps/survivalisme` (famille 6, archétype A+C) — build OK.
-- `apps/peche-carpe` (famille 3, archétype B+C) — **amorcé le 2026-07-27** : scaffold `app/` existait
-  (copie aquariophilie non adaptée) ; corrigé : name package, config.json, layout/footer, home
-  hero+liens, `[slug]` aside-help, `lib/affiliate.ts` (slugs+requêtes Amazon), `a-propos`,
-  `ArticleEnhancements` (slugs réels), `AffiliateCta` défaut. 4 pages contenu (dont
-  `bouillette-saison.md`). Build OK (16 pages).
-- `apps/solaire-nomade` (famille 5, archétype A) — **amorcé le 2026-07-27** : mêmes corrections
-  que peche. 3 pages contenu (`kit-solaire-200w`, `mppt-vs-pwm`, `batterie-lifepo4`). Build OK (15 pages).
+- `apps/peche-carpe` (famille 3, archétype B+C) — build OK (6 pages).
+- `apps/solaire-nomade` (famille 5, archétype A) — build OK (5 pages).
+- `apps/sport-indoor` (famille 8 / FITNESS, archétype A) — **créé le 2026-07-28** : copie
+  `pieces-auto` adaptée (DA famille 8 accent `#2FB6A8`, projet FITNESS ajouté dans
+  `packages/data/src/registries.ts`). 5 pages contenu (tapis-fitness-pliable,
+  rameur-compact-appartement, halteres-ajustables, velo-pliable-interieur,
+  montre-connectee-sport) + 5 images produits générées dans `public/media/`
+  (NEWS INSTRUCTIONS PROMPTS §images). Build OK, cohérence contenu↔registre 5/5.
 - `config/monetisation.json` : `amazon_api:false` (mode NO_API) + fraîcheur 365 j.
 
 ## 2b. Amorçage des scaffolds (leçon 2026-07-27)
