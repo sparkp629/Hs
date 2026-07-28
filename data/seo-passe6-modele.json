@@ -1,0 +1,240 @@
+{
+  "hypotheses": {
+    "conversion": {
+      "prudent": 0.015,
+      "central": 0.02,
+      "optimiste": 0.03
+    },
+    "ctr_part_de_voix": 0.12,
+    "net_target_eur": 1000.0,
+    "aov_hypothetique": {
+      "peche-carpe": 80.0,
+      "pieces-auto": 45.0,
+      "solaire-nomade": 180.0,
+      "sport-indoor": 120.0,
+      "survivalisme": 70.0
+    },
+    "commission_scenarii": {
+      "prudent": 0.07,
+      "central": 0.1,
+      "optimiste": 0.15
+    }
+  },
+  "niches": {
+    "peche-carpe": {
+      "seeds_valides": 8,
+      "longue_traine_mesuree": 19,
+      "mots_total_pool": 27,
+      "volume_total_pool_mois": 8397,
+      "trafic_atteignable_mois": 1008,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 5.6,
+          "ventes_mois_requises": 178.6,
+          "sessions_mois_requises": 11905,
+          "pages_requises_estimees": 319.0,
+          "niche_seule_suffit": false
+        },
+        "central": {
+          "commission_eur_par_vente": 8.0,
+          "ventes_mois_requises": 125.0,
+          "sessions_mois_requises": 6250,
+          "pages_requises_estimees": 167.5,
+          "niche_seule_suffit": false
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 12.0,
+          "ventes_mois_requises": 83.3,
+          "sessions_mois_requises": 2778,
+          "pages_requises_estimees": 74.4,
+          "niche_seule_suffit": false
+        },
+        "_trafic_niche_si_toutes_pages_ok": 1008,
+        "_mots_total_pool": 27
+      }
+    },
+    "pieces-auto": {
+      "seeds_valides": 9,
+      "longue_traine_mesuree": 20,
+      "mots_total_pool": 28,
+      "volume_total_pool_mois": 53933,
+      "trafic_atteignable_mois": 6472,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 3.15,
+          "ventes_mois_requises": 317.5,
+          "sessions_mois_requises": 21164,
+          "pages_requises_estimees": 91.6,
+          "niche_seule_suffit": false
+        },
+        "central": {
+          "commission_eur_par_vente": 4.5,
+          "ventes_mois_requises": 222.2,
+          "sessions_mois_requises": 11111,
+          "pages_requises_estimees": 48.1,
+          "niche_seule_suffit": false
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 6.75,
+          "ventes_mois_requises": 148.1,
+          "sessions_mois_requises": 4938,
+          "pages_requises_estimees": 21.4,
+          "niche_seule_suffit": true
+        },
+        "_trafic_niche_si_toutes_pages_ok": 6472,
+        "_mots_total_pool": 28
+      }
+    },
+    "solaire-nomade": {
+      "seeds_valides": 8,
+      "longue_traine_mesuree": 22,
+      "mots_total_pool": 29,
+      "volume_total_pool_mois": 3767,
+      "trafic_atteignable_mois": 452,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 12.6,
+          "ventes_mois_requises": 79.4,
+          "sessions_mois_requises": 5291,
+          "pages_requises_estimees": 339.4,
+          "niche_seule_suffit": false
+        },
+        "central": {
+          "commission_eur_par_vente": 18.0,
+          "ventes_mois_requises": 55.6,
+          "sessions_mois_requises": 2778,
+          "pages_requises_estimees": 178.2,
+          "niche_seule_suffit": false
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 27.0,
+          "ventes_mois_requises": 37.0,
+          "sessions_mois_requises": 1235,
+          "pages_requises_estimees": 79.2,
+          "niche_seule_suffit": false
+        },
+        "_trafic_niche_si_toutes_pages_ok": 452,
+        "_mots_total_pool": 29
+      }
+    },
+    "sport-indoor": {
+      "seeds_valides": 9,
+      "longue_traine_mesuree": 21,
+      "mots_total_pool": 28,
+      "volume_total_pool_mois": 36917,
+      "trafic_atteignable_mois": 4430,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 8.4,
+          "ventes_mois_requises": 119.0,
+          "sessions_mois_requises": 7937,
+          "pages_requises_estimees": 50.2,
+          "niche_seule_suffit": false
+        },
+        "central": {
+          "commission_eur_par_vente": 12.0,
+          "ventes_mois_requises": 83.3,
+          "sessions_mois_requises": 4167,
+          "pages_requises_estimees": 26.3,
+          "niche_seule_suffit": true
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 18.0,
+          "ventes_mois_requises": 55.6,
+          "sessions_mois_requises": 1852,
+          "pages_requises_estimees": 11.7,
+          "niche_seule_suffit": true
+        },
+        "_trafic_niche_si_toutes_pages_ok": 4430,
+        "_mots_total_pool": 28
+      }
+    },
+    "survivalisme": {
+      "seeds_valides": 4,
+      "longue_traine_mesuree": 20,
+      "mots_total_pool": 22,
+      "volume_total_pool_mois": 21395,
+      "trafic_atteignable_mois": 2567,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 4.9,
+          "ventes_mois_requises": 204.1,
+          "sessions_mois_requises": 13605,
+          "pages_requises_estimees": 116.6,
+          "niche_seule_suffit": false
+        },
+        "central": {
+          "commission_eur_par_vente": 7.0,
+          "ventes_mois_requises": 142.9,
+          "sessions_mois_requises": 7143,
+          "pages_requises_estimees": 61.2,
+          "niche_seule_suffit": false
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 10.5,
+          "ventes_mois_requises": 95.2,
+          "sessions_mois_requises": 3175,
+          "pages_requises_estimees": 27.2,
+          "niche_seule_suffit": false
+        },
+        "_trafic_niche_si_toutes_pages_ok": 2567,
+        "_mots_total_pool": 22
+      }
+    },
+    "sports-extremes": {
+      "monetisation": "prestations hors Amazon",
+      "longue_traine_mesuree": 23,
+      "modele": "exclue perimetre Amazon - partenaires prestataires directs"
+    }
+  },
+  "manquantes": {
+    "peche-carpe": [
+      "Quelle taille de canne à carpe ?",
+      "Quelle canne à carpe pour lancer loin ?",
+      "Comment et avec quoi pêcher la carpe ?",
+      "Comment avoir une carpe ?",
+      "Comment attirer la carpe en étang ?",
+      "Où pêcher la carpe de nuit dans le Nord ?",
+      "Où se pêche la carpe ?",
+      "Où pêcher à la journée dans le Nord ?",
+      "Comment déclarer un étang ?"
+    ],
+    "pieces-auto": [
+      "Comment brancher une lampe à LED ?",
+      "Quelles sont les meilleures ampoules LED H7 ?",
+      "Quelle ampoule LED choisir pour ma voiture ?",
+      "C'est quoi le filtre d'habitacle ?",
+      "Où se trouve filtre habitacle ?",
+      "Comment changer le filtre d'habitacle ?",
+      "Quelle différence entre filtre à air et filtre habitacle ?",
+      "Où se trouve le filtre à air de l'habitacle ?"
+    ],
+    "solaire-nomade": [
+      "Quelle surface de panneau solaire pour 100 kWc ?",
+      "Quel est l'efficacité des panneau solaire transparent ?",
+      "Quels sont les meilleurs panneaux solaires souples ?",
+      "Comment réveiller une batterie lithium ?",
+      "Quel chargeur pour batterie lithium LiFePO4 ?",
+      "Comment recharger une batterie lithium LiFePO4 ?"
+    ],
+    "sport-indoor": [
+      "Quel est l'appareil de musculation le plus complet ?",
+      "Quelle partie du corps fait travailler le rameur ?",
+      "Est-ce que faire du rameur fait maigrir ?",
+      "Quel est le meilleur moment pour faire du vélo elliptique ?",
+      "Est-ce que le vélo elliptique fait maigrir ?",
+      "Quel partie du corps fait travailler le vélo elliptique ?",
+      "Comment choisir vélo elliptique Decathlon ?"
+    ],
+    "survivalisme": [
+      "Quel est le meilleur kit de survie ?",
+      "Quel sac à dos survie ?",
+      "Quel kit de survie acheter ?",
+      "Où acheter un kit de survie ?",
+      "Qui A-t-il dans un kit de survie ?",
+      "Quelle nourriture mettre dans un sac de survie ?",
+      "Où trouver des rations de survie ?",
+      "Comment faire un ration ?"
+    ]
+  }
+}

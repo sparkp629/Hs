@@ -1,0 +1,241 @@
+{
+  "hypotheses": {
+    "conversion": {
+      "prudent": 0.015,
+      "central": 0.02,
+      "optimiste": 0.03
+    },
+    "ctr_part_de_voix": 0.12,
+    "ctr_top1": 0.3,
+    "net_target_eur": 1000.0,
+    "aov_hypothetique": {
+      "peche-carpe": 80.0,
+      "pieces-auto": 45.0,
+      "solaire-nomade": 180.0,
+      "sport-indoor": 120.0,
+      "survivalisme": 70.0
+    },
+    "commission_scenarii": {
+      "prudent": 0.07,
+      "central": 0.1,
+      "optimiste": 0.15
+    }
+  },
+  "niches": {
+    "peche-carpe": {
+      "seeds_valides": 8,
+      "volume_total_seeds_mois": 2347,
+      "kgr_min": 2.64,
+      "kgr_moy": 55.48,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 5.6,
+          "ventes_mois_requises": 178.6,
+          "sessions_mois_requises": 11905,
+          "pages_requises_si_trafic_niche": null
+        },
+        "central": {
+          "commission_eur_par_vente": 8.0,
+          "ventes_mois_requises": 125.0,
+          "sessions_mois_requises": 6250,
+          "pages_requises_si_trafic_niche": null,
+          "pages_requises": 177.5,
+          "niche_seule_suffit": false,
+          "trafic_niche_si_toutes_pages_ok": 282
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 12.0,
+          "ventes_mois_requises": 83.3,
+          "sessions_mois_requises": 2778,
+          "pages_requises_si_trafic_niche": null
+        }
+      }
+    },
+    "pieces-auto": {
+      "seeds_valides": 9,
+      "volume_total_seeds_mois": 33468,
+      "kgr_min": 0.61,
+      "kgr_moy": 1289.76,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 3.15,
+          "ventes_mois_requises": 317.5,
+          "sessions_mois_requises": 21164,
+          "pages_requises_si_trafic_niche": null
+        },
+        "central": {
+          "commission_eur_par_vente": 4.5,
+          "ventes_mois_requises": 222.2,
+          "sessions_mois_requises": 11111,
+          "pages_requises_si_trafic_niche": null,
+          "pages_requises": 24.9,
+          "niche_seule_suffit": false,
+          "trafic_niche_si_toutes_pages_ok": 4016
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 6.75,
+          "ventes_mois_requises": 148.1,
+          "sessions_mois_requises": 4938,
+          "pages_requises_si_trafic_niche": null
+        }
+      }
+    },
+    "solaire-nomade": {
+      "seeds_valides": 8,
+      "volume_total_seeds_mois": 712,
+      "kgr_min": 10.08,
+      "kgr_moy": 57.56,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 12.6,
+          "ventes_mois_requises": 79.4,
+          "sessions_mois_requises": 5291,
+          "pages_requises_si_trafic_niche": null
+        },
+        "central": {
+          "commission_eur_par_vente": 18.0,
+          "ventes_mois_requises": 55.6,
+          "sessions_mois_requises": 2778,
+          "pages_requises_si_trafic_niche": null,
+          "pages_requises": 260.1,
+          "niche_seule_suffit": false,
+          "trafic_niche_si_toutes_pages_ok": 85
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 27.0,
+          "ventes_mois_requises": 37.0,
+          "sessions_mois_requises": 1235,
+          "pages_requises_si_trafic_niche": null
+        }
+      }
+    },
+    "sport-indoor": {
+      "seeds_valides": 9,
+      "volume_total_seeds_mois": 32496,
+      "kgr_min": 0.64,
+      "kgr_moy": 28.32,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 8.4,
+          "ventes_mois_requises": 119.0,
+          "sessions_mois_requises": 7937,
+          "pages_requises_si_trafic_niche": null
+        },
+        "central": {
+          "commission_eur_par_vente": 12.0,
+          "ventes_mois_requises": 83.3,
+          "sessions_mois_requises": 4167,
+          "pages_requises_si_trafic_niche": null,
+          "pages_requises": 9.6,
+          "niche_seule_suffit": false,
+          "trafic_niche_si_toutes_pages_ok": 3900
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 18.0,
+          "ventes_mois_requises": 55.6,
+          "sessions_mois_requises": 1852,
+          "pages_requises_si_trafic_niche": null
+        }
+      }
+    },
+    "survivalisme": {
+      "seeds_valides": 4,
+      "volume_total_seeds_mois": 17243,
+      "kgr_min": 0.49,
+      "kgr_moy": 5.5,
+      "modele": {
+        "prudent": {
+          "commission_eur_par_vente": 4.9,
+          "ventes_mois_requises": 204.1,
+          "sessions_mois_requises": 13605,
+          "pages_requises_si_trafic_niche": null
+        },
+        "central": {
+          "commission_eur_par_vente": 7.0,
+          "ventes_mois_requises": 142.9,
+          "sessions_mois_requises": 7143,
+          "pages_requises_si_trafic_niche": null,
+          "pages_requises": 13.8,
+          "niche_seule_suffit": false,
+          "trafic_niche_si_toutes_pages_ok": 2069
+        },
+        "optimiste": {
+          "commission_eur_par_vente": 10.5,
+          "ventes_mois_requises": 95.2,
+          "sessions_mois_requises": 3175,
+          "pages_requises_si_trafic_niche": null
+        }
+      }
+    },
+    "sports-extremes": {
+      "seeds_valides": 10,
+      "monetisation": "prestations (0 produit Amazon)",
+      "modele": "exclue du perimetre Amazon - voir partenariats prestataires directs"
+    }
+  },
+  "manquantes": {
+    "peche-carpe": [
+      "carpe night market",
+      "confection bas de ligne",
+      "fil moulinet carpe"
+    ],
+    "pieces-auto": [
+      "capteur freinage ABS",
+      "kit plaquettes frein"
+    ],
+    "solaire-nomade": [
+      "cendrier solaire camping"
+    ],
+    "sport-indoor": [
+      "presse agrume electrique sport",
+      "vélo d'appartement"
+    ],
+    "sports-extremes": [
+      "rafting riviere"
+    ],
+    "survivalisme": [
+      "allumette storm",
+      "filtre eau gravitaire",
+      "kit premier secours survie",
+      "lyophilise 25 ans",
+      "lyophilisé 25 ans",
+      "sac d'urgence 72h"
+    ]
+  },
+  "synthese": {
+    "classement_sessions_requises_centrales": [
+      {
+        "niche": "solaire-nomade",
+        "sessions_requises": 2778,
+        "pages_requises_estimees": 260.1,
+        "niche_seule_suffit": false
+      },
+      {
+        "niche": "sport-indoor",
+        "sessions_requises": 4167,
+        "pages_requises_estimees": 9.6,
+        "niche_seule_suffit": false
+      },
+      {
+        "niche": "peche-carpe",
+        "sessions_requises": 6250,
+        "pages_requises_estimees": 177.5,
+        "niche_seule_suffit": false
+      },
+      {
+        "niche": "survivalisme",
+        "sessions_requises": 7143,
+        "pages_requises_estimees": 13.8,
+        "niche_seule_suffit": false
+      },
+      {
+        "niche": "pieces-auto",
+        "sessions_requises": 11111,
+        "pages_requises_estimees": 24.9,
+        "niche_seule_suffit": false
+      }
+    ],
+    "objectif_net_eur": 1000.0,
+    "verdict": "sport-indoor et solaire-nomade requièrent le moins de sessions (AOV élevé) ; peche-carpe / survivalisme demandent beaucoup de sessions (volume + AOV faibles). Aucune niche ne tient l'objectif seule avec SES seeds actuels sauf si longue traîne massive (cf pages_requises). Voir rapport passe5."
+  }
+}
