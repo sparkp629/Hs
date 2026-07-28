@@ -10,13 +10,17 @@ export default function Home() {
   const articles = getAllArticles();
   return (
     <>
+      <section className="home-banner">
+        <ArticleImage src="/media/banner-aquarium.png" alt="Aquarium d'eau douce planté, eau claire, équipement discret visible, sans poisson ni animal." caption="" priority />
+      </section>
+
       <section className="hero">
         <div className="hero-copy"><span className="eyebrow"><i /> L’aquariophilie, simplement</span><h1>Un aquarium vivant.<br /><em>Sans naviguer à vue.</em></h1><p>{site.description} Des réponses concrètes, sans jargon ni raccourci.</p><div className="hero-actions"><Link className="button button-primary" href="/demarrer-premier-aquarium">Démarrer mon aquarium <span>→</span></Link><Link className="text-button" href="/materiel-aquarium-debutant">Voir le matériel essentiel</Link></div><div className="trust-row"><span><b>✓</b> Guides indépendants</span><span><b>✓</b> Conseils vérifiés</span><span><b>✓</b> Pensé débutants</span></div></div>
         <div className="hero-aquarium" aria-hidden="true"><div className="tank-light" /><div className="plant p1">⌇</div><div className="plant p2">⌇</div><div className="plant p3">⌇</div><div className="hero-fish f1">◖)))›</div><div className="hero-fish f2">◖))›</div><i className="pebble x1" /><i className="pebble x2" /><i className="pebble x3" /></div>
       </section>
 
       <section className="section-shell home-result">
-        <ArticleImage src="/media/aquarium-plante-eau-claire.png" alt="Aquarium d’eau douce planté, eau claire, avec équipement visible, sans poisson ni animal." caption="Un aquarium équilibré : eau claire, plantes saines, équipement discret." priority />
+        <ArticleImage src="/media/aquarium-plante-eau-claire.png" alt="Aquarium d’eau douce planté, eau claire, avec équipement visible, sans poisson ni animal." caption="Un aquarium équilibré : eau claire, plantes saines, équipement discret." />
       </section>
 
       <section className="quick-paths section-shell"><div className="section-heading"><span className="eyebrow">Par où commencer ?</span><h2>Votre aquarium, étape par étape</h2><p>Choisissez le sujet qui correspond à votre situation aujourd’hui.</p></div><div className="path-grid">

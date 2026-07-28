@@ -4,11 +4,16 @@ import { getAllArticles } from "@/lib/content";
 import { ArticleCard } from "@/components/ArticleCard";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { Newsletter } from "@/components/Newsletter";
+import { ArticleImage } from "@/components/ArticleImage";
 
 export default function Home() {
   const articles = getAllArticles();
   return (
     <>
+      <section className="home-banner">
+        <ArticleImage src="/media/banner-peche.png" alt="Matériel de pêche à la carpe posé au sol, canne, moulinet et détecteur, sans poisson." caption="" priority />
+      </section>
+
       <section className="hero">
         <div className="hero-copy"><span className="eyebrow"><i /> La pêche à la carpe, simplement</span><h1>Une carpe au bord.<br /><em>Sans naviguer à vue.</em></h1><p>{site.description} Des réponses concrètes, sans jargon ni raccourci.</p><div className="hero-actions"><Link className="button button-primary" href="/etang-carpe-debutant">Démarrer ma pêche <span>→</span></Link><Link className="text-button" href="/canne-carpe-distance">Voir le matériel essentiel</Link></div><div className="trust-row"><span><b>✓</b> Guides indépendants</span><span><b>✓</b> Conseils vérifiés</span><span><b>✓</b> Pensé débutants</span></div></div>
         <img className="hero-media" src="/media/etang-carpe-backdrop.png" alt="Étang à carpe ensoleillé" width={840} height={605} />
