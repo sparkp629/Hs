@@ -36,13 +36,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/" className="brand footer-brand">
                   Auto<em>Guide</em>
                 </Link>
-                <p>Des conseils calmes et fiables pour un aquarium vivant, équilibré et durable.</p>
+                <p>Des conseils calmes et fiables pour entretenir et réparer votre voiture, sans vous faire avoir.</p>
               </div>
               <div>
                 <strong>Explorer</strong>
-                <Link href="/demarrer-premier-aquarium">Bien débuter</Link>
-                <Link href="/poissons-eau-douce-debutant">Choisir ses poissons</Link>
-                <Link href="/meilleur-filtre-aquarium">Guides matériel</Link>
+                <Link href="/plaquettes-freins-compatibilite">Freinage</Link>
+                <Link href="/ampoule-phare-homologation">Éclairage</Link>
+                <Link href="/pare-chocs-entretien">Carrosserie</Link>
               </div>
               <div>
                 <strong>À propos</strong>

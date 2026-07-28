@@ -36,13 +36,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/" className="brand footer-brand">
                   Surv<em>ieGuide</em>
                 </Link>
-                <p>Des conseils calmes et fiables pour un aquarium vivant, équilibré et durable.</p>
+                <p>Des conseils calmes et fiables pour vous préparer sans faire de stock inutile.</p>
               </div>
               <div>
                 <strong>Explorer</strong>
-                <Link href="/demarrer-premier-aquarium">Bien débuter</Link>
-                <Link href="/poissons-eau-douce-debutant">Choisir ses poissons</Link>
-                <Link href="/meilleur-filtre-aquarium">Guides matériel</Link>
+                <Link href="/sac-urgence-72h">Sac 72h</Link>
+                <Link href="/filtre-eau-survie">Eau</Link>
+                <Link href="/lyophilise-25-ans">Réserve</Link>
               </div>
               <div>
                 <strong>À propos</strong>
