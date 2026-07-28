@@ -1,10 +1,10 @@
 {
   "name": "SolaireGuide",
-  "niche": "SolaireGuide",
+  "niche": "Solaire nomade (van / chalet / secours)",
   "domain": "https://solaireguide.example",
   "locale": "fr-FR",
-  "tagline": "SolaireGuide - guides",
-  "description": "Guides pratiques pour SolaireGuide.",
+  "tagline": "Guides solaire nomade pour débutants",
+  "description": "Conseils calmes pour réussir votre installation solaire nomade : kit, régulateur, batterie, sans jargon.",
   "affiliate": {
     "amazon_tag": "TODO-amazon-tag",
     "disclosure": "En tant que Partenaire d’Amazon, SolaireGuide est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."

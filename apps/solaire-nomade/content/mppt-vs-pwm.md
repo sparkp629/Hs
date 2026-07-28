@@ -9,7 +9,7 @@ Le régulateur gère le flux panneau→batterie. MPPT et PWM ne sont pas équiva
 
 ## 1. MPPT
 
-Rendement ~95–98 %. Meilleur pour panneaux de puissance et batteries 12/24V.
+Rendement ~95–98 % (estimé). Meilleur pour panneaux de puissance et batteries 12/24V.
 
 ## 2. PWM
 

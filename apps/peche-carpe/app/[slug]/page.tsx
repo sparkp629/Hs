@@ -22,6 +22,14 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
   const article = getArticle(params.slug);
   if (!article) notFound();
 
+  const HERO_IMG: Record<string, { src: string; alt: string }> = {
+    "etang-carpe-debutant": { src: "/media/etang-carpe-backdrop.png", alt: "Étang à carpe no-kill" },
+    "canne-carpe-distance": { src: "/media/canne-carpe-3lbs.png", alt: "Canne à carpe 3 lbs" },
+    "annuaire-etangs-nokill": { src: "/media/etang-carpe-backdrop.png", alt: "Plan d'eau à carpe" },
+    "bouillette-saison": { src: "/media/bouillette-carpe.png", alt: "Bouillette carpe" },
+  };
+  const hero = HERO_IMG[article.slug];
+
   return (
     <div className="article-layout">
     <article className="article-content">
@@ -34,12 +42,13 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       {article.updated && (
         <p style={{ color: "var(--muted)", fontSize: "0.9rem" }}>Mis à jour le {article.updated}</p>
       )}
+      {hero && <img className="article-hero" src={hero.src} alt={hero.alt} width={1200} height={630} />}
       <AffiliateDisclosure />
       <ArticleEnhancements slug={article.slug} title={article.title} description={article.description} />
       <div dangerouslySetInnerHTML={{ __html: article.html }} />
       <AffiliateCta eyebrow="Lien rémunéré · Amazon" title="Besoin de passer à l’action ?" text="Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide." href={merchantLink(article.slug)} label="Voir le prix et la disponibilité" />
     </article>
-    <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/cycle-azote-aquarium"><small>À lire aussi</small><strong>Comprendre le cycle de l’azote</strong><span>Voir le guide →</span></Link></aside>
+    <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/etang-carpe-debutant"><small>À lire aussi</small><strong>Bien démarrer la pêche à la carpe</strong><span>Voir le guide →</span></Link></aside>
     </div>
   );
 }

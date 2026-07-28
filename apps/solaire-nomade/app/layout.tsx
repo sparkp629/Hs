@@ -36,13 +36,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <Link href="/" className="brand footer-brand">
                   Sola<em>ireGuide</em>
                 </Link>
-                <p>Des conseils calmes et fiables pour un aquarium vivant, équilibré et durable.</p>
+                <p>Des conseils calmes et fiables pour réussir votre installation solaire nomade, du kit à l'autonomie.</p>
               </div>
               <div>
                 <strong>Explorer</strong>
-                <Link href="/demarrer-premier-aquarium">Bien débuter</Link>
-                <Link href="/poissons-eau-douce-debutant">Choisir ses poissons</Link>
-                <Link href="/meilleur-filtre-aquarium">Guides matériel</Link>
+                <Link href="/kit-solaire-200w">Bien débuter</Link>
+                <Link href="/mppt-vs-pwm">Choisir son régulateur</Link>
+                <Link href="/batterie-lifepo4">Comprendre la batterie</Link>
               </div>
               <div>
                 <strong>À propos</strong>

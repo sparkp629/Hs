@@ -9,7 +9,7 @@ La LiFePO4 domine le solaire nomade : cycles nombreux, sûre chimiquement.
 
 ## 1. Cycles
 
-2000–4000 cycles selon usage (bien plus que plomb).
+2000–4000 cycles selon usage (estimé, bien plus que plomb).
 
 ## 2. Sécurité
 

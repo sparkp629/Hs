@@ -1,10 +1,10 @@
 {
   "name": "CarpeGuide",
-  "niche": "CarpeGuide",
+  "niche": "Pêche à la carpe (no-kill)",
   "domain": "https://carpeguide.example",
   "locale": "fr-FR",
-  "tagline": "CarpeGuide - guides",
-  "description": "Guides pratiques pour CarpeGuide.",
+  "tagline": "Guides de pêche à la carpe pour débutants",
+  "description": "Conseils calmes pour réussir votre pêche à la carpe : étangs no-kill, matériel, amorçage, sans jargon.",
   "affiliate": {
     "amazon_tag": "TODO-amazon-tag",
     "disclosure": "En tant que Partenaire d’Amazon, CarpeGuide est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."

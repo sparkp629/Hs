@@ -500,3 +500,424 @@ Exécuter les étapes dans l'ordre. Ne pas afficher les étapes 1 à 5 sauf la s
 Écrire 12 termes techniques réellement employés dans cette niche par ses praticiens. Contrainte : au moins 6 doivent être incompréhensibles pour un profane. Ce lexique devient la seule source des libellés, titres et exemples de la page. Interdiction d'employer un mot générique là où un terme du lexique existe.
 
 [AVERTISSEMENT : le fichier PROMPTS.md a été partiellement reconstitué. Les parties 1 et 2 ci-dessus (analyste SEO + agent de construction) sont complètes et fidèles au texte lu en session le 2026-07-27. La PARTIE 3 (PROGRAMME DA + front-end, ~lignes 485-950 de l'original) n'a été lue que jusqu'à l'ÉTAPE 1 du PROGRAMME et est INCOMPLÈTE. Le reste du PROGRAMME (étapes 2 à N, règles de sélection DA, génération de CSS/tokens) doit être restauré depuis ta source d'origine (Google Doc, export, historique) avant toute nouvelle génération DA. NE PAS considérer cette fin comme exhaustive.]
+
+NEWS INSTRUCTIONS : Je veux aussi que tu tente des générations d'images et vidéos, avec des prompts que tu dois écrire toi même au format minimaliste, c'est-à-dire, que les caractéristiques des textures visuels à générer soient suffisamment détaillés, mais sans superflus, pour représenter l'élément à représenter, de manière ultra réaliste, pour construire la confiance. Évidemment chaque élément img et vidéo à ajouter aux différents sites, exige une génération unique par élément, donc il faut en faire de multiples pour faire tous les éléments img nécessaire selon leur nombre, selon ce qui DOIT être représenter, pour faciliter le côté ludique du site et la navigation. Chaque prompts doivent décrire un élément précis par exemple un filtre d'aquarium (neuf ou usé), en gros plan, ou arrière plan, ou plan principal, tenue dans une main masculine et à la lumière. Ceci n'est qu'un exemple de prompt minimaliste, exigé, pour que tu saches le genre de prompt à écrire, en ne citant que les caractéristiques qui doivent être visible, uniquement, parce que c'est cela que le modèle doit générer. Autrement dit, tout autre élément ou détail qu'il ne doit PAS générer, ne sert strictement à RIEN de citer. D'ailleurs l'information "masculine" est totalement volontaire, car il est interdit de faire apparaître des mains féminine par ex. Et je préfère le préciser littéralement, en un mot, pour PAS que le modèle interprète la génération par défaut. Donc pour qu'il ne génére par exemple aucune représentation vivante, (ni animale, ni humaine ni insecte, etc) tu dois strictement reproduire la même méthode / exemple de prompting, sans citer les interdits que moi je te cite (ce sont nos secrets) ni les éléments qui ne sont pas à générer, car cela n'a aucun intérêt, car il à malheureusement une probabilité d'être généré. Interagi avec l'API de Stitch qui peut te faire de bon design avec img, donc une pierre de coup en ce qui concerne la contribution de la génération des Eléments visuels, par rapport à la DA des différentes pages de sites de niches, mais ATTENTION quand même, parce que tu n'as pas la main mise dessus, donc il pourrait malencontreusement générer une âme vivante.
+Sinon les modèles chatgpt, Sora etc peuvent faire le taff.
+Donc crée un dossier dans lequel il y aura ses éléments en les rassemblant tous au même endroit, s'il n'y a pas d'erreur 404 ou autre à la prod, à cause des éléments tous rassemblés dans un seul dossier.
+
+Et cette méthode de prompting est aussi à appliquer scrupuleusement pour les vidéos, avec Sora.
+
+Cela dans le but concret, d'ajouter des éléments img, vidéos aux sites de niches, aux emplacements stratégiques, et c'est comme ça que tu vas me prouver si les instructions dans le fichier PROMTPS.MD, que j'estime largement suffisant, t'aidera pour choisir des emplacements,  non déterminés à priori, et de les harmoniser avec le reste du contenu des chaque site (t'aura compris normalement, sans que je doive préciser d'infos supplémentaire).
+
+Et met moi aussi les urls directs des modèles de produits spécifiques à promouvoir, pour que je te les transmettre, parce qu'il faut que je fasse mes preuves, en faisant un minimum de commissions en 30 jours je crois, pour ensuite avoir accès à l'API pour que tu y ais accés directement. Mais pour l'instant je vais devoir te transmettre mes liens spécifiques pour chaque produit, manuellement, pour que tu les introduise à des endroits stratégiques des sites, comme convenu dans le fichier PROMPTS.MD
+
+5 images répondant directement aux besoins des internautes
+
+1. Vue complète du produit sous plusieurs angles
+
+À représenter : le produit seul, sur fond neutre, vu de face, de profil, de dos et en perspective. Les commandes, raccords, ouvertures ou éléments fonctionnels doivent être visibles.
+
+Exemple concret : pour une pompe d’arrosage, montrer la poignée, l’entrée d’eau, la sortie, le câble électrique et le bouchon de vidange.
+
+Besoin SEO satisfait : comprendre à quoi ressemble précisément le produit et vérifier qu’il correspond au modèle recherché.
+
+Requêtes concernées :
+« photo pompe d’arrosage », « à quoi ressemble… », « emplacement raccord… ».
+
+
+---
+
+2. Image annotée des dimensions et caractéristiques
+
+À représenter : une vue technique du produit avec les mesures essentielles : hauteur, largeur, profondeur, diamètre, poids, capacité ou longueur de câble.
+
+Exemple concret : pour une étagère murale, afficher sa largeur totale, sa profondeur, l’écartement entre les fixations et la charge maximale supportée.
+
+Besoin SEO satisfait : vérifier l’encombrement, la compatibilité avec l’espace disponible et les contraintes d’installation.
+
+Requêtes concernées :
+« dimensions de… », « quelle taille choisir », « compatible avec un espace de… ».
+
+
+---
+
+3. Montage présenté étape par étape
+
+À représenter : une séquence de trois à six images, chacune correspondant à une action : positionnement, assemblage, serrage, raccordement et contrôle final.
+
+Exemple concret : pour un mitigeur, montrer le passage des flexibles, la pose du joint, le serrage sous l’évier et le raccordement aux arrivées d’eau.
+
+Besoin SEO satisfait : savoir comment installer le produit et évaluer la difficulté du montage avant l’achat.
+
+Requêtes concernées :
+« comment installer… », « montage de… », « faut-il un professionnel pour… ».
+
+
+---
+
+4. Démontage, entretien ou remplacement d’une pièce
+
+À représenter : le produit ouvert ou partiellement démonté, avec les pièces amovibles clairement identifiées. Les gestes importants doivent être visibles, notamment le sens de rotation ou l’ordre de retrait.
+
+Exemple concret : pour un aspirateur, montrer comment retirer le filtre, vider le bac, nettoyer la brosse et replacer correctement les éléments.
+
+Besoin SEO satisfait : comprendre l’entretien, la réparabilité et la disponibilité des pièces d’usure.
+
+Requêtes concernées :
+« comment démonter… », « changer le filtre de… », « nettoyer… », « remplacer une pièce… ».
+
+
+---
+
+5. Résultat obtenu ou comparaison avant/après
+
+À représenter : deux images prises dans des conditions comparables : même cadrage, même lumière et même distance.
+
+Exemple concret : pour un nettoyeur de terrasse, montrer une dalle encrassée avant utilisation puis la même dalle après un passage.
+
+Besoin SEO satisfait : vérifier l’efficacité réelle du produit et visualiser le résultat attendu.
+
+Requêtes concernées :
+« est-ce efficace », « résultat avec… », « avant après… », « avis sur les performances de… ».
+
+
+---
+
+5 images répondant indirectement aux besoins des internautes
+
+1. Produit utilisé dans une situation réaliste
+
+À représenter : une personne utilisant le produit dans son environnement normal, avec une posture et une échelle crédibles.
+
+Exemple concret : montrer une personne utilisant un escabeau dans une cuisine pour atteindre un placard haut.
+
+Intérêt indirect : l’internaute comprend immédiatement la taille, la prise en main et l’usage réel du produit. L’image l’aide à se projeter sans répondre uniquement à une caractéristique technique.
+
+
+---
+
+2. Mise en scène du problème avant l’utilisation du produit
+
+À représenter : la difficulté rencontrée par l’utilisateur avant de présenter la solution.
+
+Exemple concret : pour un déshumidificateur, montrer de la condensation sur une fenêtre, des traces d’humidité ou du linge qui sèche difficilement dans une pièce.
+
+Intérêt indirect : l’image confirme à l’internaute qu’il se trouve sur une page correspondant à son problème, même s’il ne connaît pas encore le produit adapté.
+
+
+---
+
+3. Comparaison visuelle entre plusieurs solutions ou modèles
+
+À représenter : deux ou trois produits côte à côte, avec une échelle identique et quelques différences clairement signalées.
+
+Exemple concret : comparer un taille-haie filaire, un modèle sur batterie et un modèle thermique selon le poids, la longueur de coupe et la surface adaptée.
+
+Intérêt indirect : l’image aide à choisir une catégorie de produit et réduit l’hésitation entre plusieurs technologies ou niveaux de gamme.
+
+
+---
+
+4. Gros plan sur les éléments de qualité et de sécurité
+
+À représenter : les détails qui ne sont pas toujours visibles sur une photographie générale : finition, verrouillage, couture, joint, fixation, protection ou certification.
+
+Exemple concret : pour une chaise haute pour enfant, montrer le système de harnais, le verrouillage du plateau, les pieds antidérapants et les zones arrondies.
+
+Intérêt indirect : l’image rassure sur la robustesse, la sécurité et la durabilité. Elle répond aux objections qui peuvent empêcher l’achat.
+
+
+---
+
+5. Produit accompagné de ses accessoires et de son environnement compatible
+
+À représenter : le produit principal avec les accessoires inclus, les consommables nécessaires et les équipements compatibles, en distinguant clairement ce qui est fourni de ce qui est optionnel.
+
+Exemple concret : pour une perceuse, montrer la batterie, le chargeur, la mallette, les embouts et différents matériaux pouvant être percés.
+
+Intérêt indirect : l’internaute comprend l’écosystème du produit, anticipe ses futurs besoins et évite de découvrir après l’achat qu’un accessoire essentiel manque.
+
+
+---
+
+Principe de sélection pour une page de niche
+
+Une page produit ou un guide SEO performant devrait idéalement combiner :
+
+une image d’identification du produit ;
+
+une image technique avec dimensions ou compatibilités ;
+
+une image d’action montrant le montage ou l’utilisation ;
+
+une image de preuve présentant le résultat ;
+
+une image de réassurance consacrée à la qualité, à la sécurité ou à l’entretien.
+
+
+Chaque image doit apporter une information différente. Multiplier des photographies esthétiques presque identiques apporte moins de valeur que cinq images répondant chacune à une question précise du visiteur. Les légendes et textes alternatifs doivent décrire fidèlement ce qui est représenté, sans accumulation artificielle de mots-clés.
+
+Recommandations d’images pour les pages des sites de niche:
+
+1. Images répondant directement aux intentions de recherche
+
+Image directe n° 1 — Montage ou installation étape par étape
+
+Cette image doit montrer une opération précise, décomposée visuellement en plusieurs étapes numérotées. Chaque photographie doit cadrer le geste, la pièce concernée et le résultat attendu.
+
+Applications concrètes :
+
+- Aquariophilie : installation d’un filtre externe, depuis le raccordement des tuyaux jusqu’à l’amorçage.
+- Reptiles : montage complet d’un terrarium avec substrat, cachettes, chauffage et éclairage UVB.
+- Solaire nomade : branchement d’un panneau pliable à une station électrique portable.
+- Pièces auto : remplacement d’une ampoule de phare ou démontage d’un pare-chocs.
+- Pêche : montage d’une ligne à carpe avec plomb, bas de ligne et bouillette.
+- Survivalisme : montage d’un filtre à eau ou d’un abri d’urgence.
+
+Intentions SEO couvertes :
+
+- « comment installer… »
+- « comment monter… »
+- « branchement de… »
+- « remplacer… »
+- « tutoriel montage… »
+
+Intérêt pour le visiteur : il comprend immédiatement la difficulté de l’opération, les outils nécessaires et l’ordre des actions.
+
+---
+
+Image directe n° 2 — Vue annotée des composants
+
+Le produit ou l’installation doit être photographié dans son ensemble, avec des flèches et des légendes indiquant le nom et la fonction de chaque élément.
+
+Applications concrètes :
+
+- Aquarium : filtre, chauffage, aspiration, rejet d’eau, thermomètre et éclairage.
+- Terrarium : lampe chauffante, thermostat, sonde, zone chaude, zone froide et cachette.
+- Kit solaire : panneau, régulateur, batterie, convertisseur, connecteurs et prises de sortie.
+- Automobile : emplacement des vis, clips, fusibles, ampoules ou capteurs.
+- Matériel de pêche : moulinet, frein, anneaux, porte-moulinet et scion.
+- Sac de survie : compartiments consacrés à l’eau, au feu, aux soins et à la nourriture.
+
+Intentions SEO couvertes :
+
+- « composition de… »
+- « où se trouve… »
+- « à quoi sert… »
+- « pièces d’un… »
+- « schéma de branchement… »
+
+Intérêt pour le visiteur : l’image transforme une explication technique en information immédiatement compréhensible.
+
+---
+
+Image directe n° 3 — Dimensions, capacité et compatibilité
+
+Cette image doit présenter le produit à côté d’une échelle connue ou comporter des mesures clairement inscrites : longueur, largeur, hauteur, volume, poids ou diamètre.
+
+Applications concrètes :
+
+- Animalerie : dimensions minimales d’un aquarium ou d’un terrarium selon l’espèce.
+- Solaire : dimensions du panneau plié et déplié, poids du kit et espace nécessaire sur un toit.
+- Pièces auto : comparaison entre deux modèles de phares, balais d’essuie-glace ou filtres.
+- Sports extrêmes : taille d’un équipement en fonction de l’âge, du poids ou de la morphologie.
+- Pêche : longueur réelle d’une canne une fois montée et dimensions de transport.
+- Survivalisme : volume occupé par une tente, un réchaud ou une réserve alimentaire dans un sac.
+
+Intentions SEO couvertes :
+
+- « quelle taille choisir »
+- « dimensions de… »
+- « compatible avec… »
+- « capacité nécessaire pour… »
+- « combien de litres pour… »
+
+Intérêt pour le visiteur : il peut vérifier la compatibilité avant l’achat et éviter une erreur de taille ou de modèle.
+
+---
+
+Image directe n° 4 — Comparaison visuelle entre plusieurs produits ou solutions
+
+Les produits doivent être photographiés dans des conditions identiques : même angle, même échelle et même arrière-plan. Les principales différences peuvent être signalées directement sur l’image.
+
+Applications concrètes :
+
+- Aquariophilie : filtre interne contre filtre externe.
+- Reptiles : tapis chauffant contre lampe chauffante.
+- Solaire : panneau rigide contre panneau pliable.
+- Automobile : pièce d’origine contre pièce adaptable.
+- Pêche : moulinet débrayable contre moulinet classique.
+- Survivalisme : filtre à eau à pompe contre filtre par gravité.
+
+Intentions SEO couvertes :
+
+- « X ou Y »
+- « différence entre… »
+- « comparatif… »
+- « lequel choisir »
+- « meilleur type de… »
+
+Intérêt pour le visiteur : il identifie les différences sans devoir interpréter un long tableau technique.
+
+---
+
+Image directe n° 5 — Résultat réel, test ou démonstration de performance
+
+L’image doit fournir une preuve visuelle du résultat obtenu, idéalement dans des conditions reproductibles. Il peut s’agir d’un avant/après, d’une mesure ou d’une démonstration en situation réelle.
+
+Applications concrètes :
+
+- Aquarium : eau trouble avant filtration puis eau claire après plusieurs heures.
+- Terrarium : carte thermique montrant les températures des différentes zones.
+- Solaire : écran de la station affichant la puissance reçue en watts.
+- Automobile : faisceau lumineux avant et après réglage des phares.
+- Pêche : présentation d’un montage dans l’eau pour montrer son comportement.
+- Survivalisme : eau trouble avant filtration puis eau filtrée dans un récipient transparent.
+
+Intentions SEO couvertes :
+
+- « est-ce efficace »
+- « résultat de… »
+- « test réel »
+- « combien produit… »
+- « avant après… »
+
+Intérêt pour le visiteur : l’image apporte une preuve plus convaincante qu’une simple promesse commerciale.
+
+---
+
+2. Images répondant indirectement aux besoins des internautes
+
+Image indirecte n° 1 — Mise en situation réaliste de l’utilisateur
+
+Le produit doit être montré dans son environnement normal d’utilisation, avec une personne dont les gestes et la posture sont crédibles.
+
+Applications concrètes :
+
+- un aquariophile effectuant l’entretien hebdomadaire de son aquarium ;
+- un voyageur rechargeant une station électrique avec un panneau solaire près de son camping-car ;
+- un automobiliste remplaçant une pièce accessible sans pont élévateur ;
+- un pratiquant préparant son équipement avant un saut en parachute ;
+- un pêcheur installant son matériel au bord d’un étang ;
+- un randonneur utilisant un réchaud ou un filtre à eau.
+
+Besoin indirect satisfait : aider le visiteur à se projeter et à comprendre comment le produit s’intègre dans une utilisation réelle.
+
+---
+
+Image indirecte n° 2 — Représentation du problème avant sa résolution
+
+L’image montre la difficulté qui pousse l’internaute à rechercher une solution, avant même de présenter le produit recommandé.
+
+Applications concrètes :
+
+- algues envahissant les vitres d’un aquarium ;
+- reptile maintenu dans un terrarium mal aménagé ;
+- batterie vide pendant un séjour en autonomie ;
+- phare mal réglé ou pare-chocs endommagé ;
+- matériel de pêche désorganisé ou montage emmêlé ;
+- absence d’eau potable pendant une sortie en pleine nature.
+
+Besoin indirect satisfait : confirmer à l’internaute que la page comprend précisément son problème.
+
+Utilisation recommandée : en introduction d’un tutoriel, d’un comparatif ou d’une page consacrée aux erreurs fréquentes.
+
+---
+
+Image indirecte n° 3 — Vue d’ensemble de l’écosystème nécessaire
+
+Le produit principal doit être présenté avec les accessoires, consommables et équipements complémentaires indispensables à son utilisation.
+
+Applications concrètes :
+
+- Aquarium : filtre, chauffage, conditionneur, tests d’eau et produits d’entretien.
+- Terrarium : éclairage UVB, thermostat, substrat, cachettes et alimentation.
+- Solaire : panneau, batterie, câbles, adaptateurs et fusibles.
+- Pièces auto : pièce, outils, clips, joints et consommables.
+- Pêche : canne, moulinet, détecteur, épuisette et appâts.
+- Survivalisme : sac, filtre, réchaud, trousse de secours et rations.
+
+Besoin indirect satisfait : éviter que le visiteur achète un produit incomplet ou découvre trop tard qu’un accessoire supplémentaire est nécessaire.
+
+Précaution : distinguer visuellement les éléments inclus de ceux vendus séparément.
+
+---
+
+Image indirecte n° 4 — Gros plan sur la sécurité, la qualité ou la durabilité
+
+Cette image doit isoler les détails qui rassurent l’utilisateur : système de verrouillage, étanchéité, finition, protection électrique ou solidité des matériaux.
+
+Applications concrètes :
+
+- joint et fermeture d’un filtre d’aquarium ;
+- grille de protection autour d’une lampe chauffante ;
+- connecteur étanche et fusible d’un kit solaire ;
+- état d’un clip, d’un filetage ou d’une fixation automobile ;
+- mousqueton, harnais ou sangle d’un équipement sportif ;
+- couture renforcée, poignée ou fermeture d’un sac de survie.
+
+Besoin indirect satisfait : réduire les inquiétudes liées à la fiabilité, à la sécurité et à la durée de vie du produit.
+
+---
+
+Image indirecte n° 5 — Projection dans le résultat final recherché
+
+Contrairement à l’avant/après technique, cette image est plus émotionnelle. Elle montre la situation satisfaisante que l’utilisateur souhaite atteindre.
+
+Applications concrètes :
+
+- aquarium équilibré avec eau claire, plantes saines et poissons actifs ;
+- terrarium naturel correctement aménagé ;
+- van autonome alimenté par une installation solaire compacte ;
+- véhicule réparé avec un alignement propre des éléments de carrosserie ;
+- pêcheur installé confortablement sur un étang adapté à la carpe ;
+- campement organisé avec eau, énergie, nourriture et matériel accessibles.
+
+Besoin indirect satisfait : donner une représentation claire du bénéfice final et renforcer la motivation à suivre le guide ou à acheter le produit.
+
+---
+
+3. Priorités par niche
+
+Niche| Image directe prioritaire| Image indirecte prioritaire
+Animalerie| Installation complète de l’habitat| Résultat final sain et équilibré
+Panneaux solaires| Schéma réel de branchement| Utilisation autonome en camping-car
+Pièces auto| Démontage et remplacement étape par étape| Gros plan sur la compatibilité et la qualité
+Sports extrêmes| Présentation de l’activité et de l’équipement| Mise en situation sur le lieu de pratique
+Pêche| Montage précis de la ligne| Projection sur un étang adapté
+Survivalisme| Utilisation réelle du matériel| Organisation complète d’un équipement d’autonomie
+
+4. Exemple de séquence visuelle pour une page SEO
+
+Une page consacrée à la requête « comment installer un panneau solaire sur un camping-car » pourrait employer les images dans l’ordre suivant :
+
+1. camping-car sans installation solaire, illustrant le problème d’autonomie ;
+2. vue de l’ensemble du kit et de ses composants ;
+3. dimensions du panneau et emplacement prévu sur le toit ;
+4. préparation et nettoyage de la surface ;
+5. fixation du panneau ;
+6. passage des câbles ;
+7. branchement du régulateur et de la batterie ;
+8. gros plan sur le fusible et les protections ;
+9. affichage de la puissance produite ;
+10. camping-car utilisé en autonomie dans une situation réaliste.
+
+Cette succession accompagne l’internaute depuis l’identification de son besoin jusqu’au résultat final.
+
+5. Règles de production
+
+Chaque image doit répondre à une question distincte. Il faut éviter d’accumuler plusieurs photographies esthétiques presque identiques.
+
+Les images doivent notamment :
+
+- montrer les mains et les outils lorsque le geste est important ;
+- conserver un arrière-plan lisible ;
+- utiliser des flèches et des annotations courtes ;
+- présenter une échelle cohérente dans les comparaisons ;
+- distinguer les accessoires inclus des accessoires optionnels ;
+- représenter une utilisation techniquement correcte et sûre ;
+- employer des légendes descriptives correspondant au contenu réel de l’image.
+
+L’objectif n’est pas seulement d’illustrer le texte, mais de permettre à l’internaute de comprendre une partie de la réponse en observant les images, même avant d’avoir lu l’intégralité de la page.
+
+Et met moi aussi les urls directs des modèles de produits spécifiques à promouvoir dans un fichier spécifique, pour que je les cherche via mon interface, puis je te les transmet, parce qu'il faut que je fasse mes preuves, en faisant un minimum de commissions en 30 jours pour Amazon je crois, pour ensuite avoir un accès à l'API du programme Partenaire  pour que je te donne accés directement. Mais pour l'instant je vais devoir te transmettre mes liens spécifiques pour chaque produit, manuellement, pour que tu les introduise à des endroits stratégiques des sites, comme convenu dans le fichier PROMPTS.MD
