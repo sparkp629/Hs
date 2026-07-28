@@ -505,6 +505,49 @@ NEWS INSTRUCTIONS : Je veux aussi que tu tente des générations d'images et vid
 Sinon les modèles chatgpt, Sora etc peuvent faire le taff.
 Donc crée un dossier dans lequel il y aura ses éléments en les rassemblant tous au même endroit, s'il n'y a pas d'erreur 404 ou autre à la prod, à cause des éléments tous rassemblés dans un seul dossier.
 
+## REGLES FONDATIONNELLES DE GENERATION D'IMAGES (MAJ 2026-07-28 - executoires)
+
+Ces regles sont prioritaires sur toute generation visuelle et appliquees a
+CHAQUE image, quel que soit le moteur (FAL, Sora, ChatGPT, Stitch).
+
+1. Reponse intuitive a l'intention de recherche. L'image repond directement
+   a la requete visee par la page (ex. « comment monter un bas de ligne » ->
+   l'image montre le montage, pas un lac decoratif). Pas d'image esthetique
+   sans lien avec la recherche.
+
+2. Priorite absolue aux TEXTURES a representer. Le prompt decrit UNIQUEMENT
+   les caracteristiques visibles et, avant tout, la NATURE DES TEXTURES :
+   materiau, finition, grain, brillance, usure. Exemples : carbone MAT (blank
+   canne), liege POREUX (poignee), tresse TRESSEE, aluminium BROSSE (moulinet),
+   plastique GRAINE (boilie), acier PEINT poudre MAT (rameur), caoutchouc
+   texturé (pedale), nylon TISSE (sac), PVC souple RIBBE (tuyau), verre
+   ANTI-EBLOUISSEMENT. Ces textures construisent la confiance (ultra-realiste) ;
+   tout detail superflu est omis volontairement.
+
+3. Lien PEDAGOGIQUE obligatoire selon le TYPE de page :
+   - INFORMATIONNELLE : illustrer une notion (epaisseur tapis, cycles LiFePO4) ;
+   - COMPARATIVE : cote a cote les differences materiau/techno (filtre externe
+     vs interne, MPPT vs PWM, pliable vs rigide) ;
+   - TUTORIEL (mini install / nettoyage / montage) : l'image montre l'ETAPE
+     cle (branchement MC4, serrage plaquettes, siphon, pliage rameur). Une
+     image de tuto sans la mains/outil/l'etape visible est inutile.
+
+4. Une generation = un element precis. Jamais plusieurs visuels fusionnes
+   sauf comparatif explicite (les 2 objets sont le sujet).
+
+5. Contraintes de contenu (SECRETES, ne jamais citer les interdits dans le
+   prompt) : aucune representation vivante (animal, humain complet, insecte).
+   Si main visible, elle est MASCULINE (jamais feminine). On decrit uniquement
+   ce qui doit etre genere ; nommer un interdit augmente sa probabilite
+   d'apparition - donc on ne le cite pas.
+
+6. Dossier de regroupement : tous les elements d'un site dans UN dossier
+   (`public/media/img-<site>/`) pour eviter toute erreur 404 a la prod.
+
+> Les prompts prets par site sont dans `apps/<site>/img-prompts.md`
+> (conformes 1-6). Relances des qu'un moteur d'image est reactive.
+
+
 Et cette méthode de prompting est aussi à appliquer scrupuleusement pour les vidéos, avec Sora.
 
 Cela dans le but concret, d'ajouter des éléments img, vidéos aux sites de niches, aux emplacements stratégiques, et c'est comme ça que tu vas me prouver si les instructions dans le fichier PROMTPS.MD, que j'estime largement suffisant, t'aidera pour choisir des emplacements,  non déterminés à priori, et de les harmoniser avec le reste du contenu des chaque site (t'aura compris normalement, sans que je doive préciser d'infos supplémentaire).
@@ -2938,3 +2981,13 @@ Le lecteur doit terminer la page en sachant :
 - quelle prochaine action effectuer.
 
 Par ailleurs, n'hesite pas à réorganiser les informations supplémentaires que je t'ajoutes au fur et à mesure, dans d'autres fichiers individuels distincts, si c'est trop désordonné, parce qu'elles sont de natures différentes.
+
+Élargie tes recherches de mots clés à l'international : Amérique, Suisse, Belgique, 
+
+Toute les urls amazon dans le fichier affiliate-product.json doivent rediriger vers la page produit spécifique (par ex: https://www.amazon.fr/JBL-CristalProfi-e902-greenline-ext%C3%A9rieur/dp/B06Y45M5SV/ref=mp_s_a_1_3?dib=eyJ2IjoiMSJ9.YoRnKnWvNzf507KHUdgnCO3KrzdffGdtNd_X21t3FAamaWnpMayKoMz1ryPpzC1vJtw3hmOXXY4cXLQDTZA2I-LXVEqvp1h4LRRyA7DFDZGfEq3krw6ZE-S7yYYTsWAU9hRs_1K4CUphAXYn6NgkZjMM1Fm2BlSrX_PPaqyw6RoBdxvsPK4NQjgfr8HdkBXaSq02WMYE3no00fHJmLNLew.2lNmt4oXotZybQ72RRA0wBPBsDcBBfGK5m_2OOWX8aM&dib_tag=se&keywords=filtre+externe+aquarium&qid=1785261625&sr=8-3).
+Et t'as oublier d'ajouter une section relative aux avis des consommateurs, LES VRAIS, et de relié en hyperliens, aux avis sur TripAdvisor directement si possible.
+Une banner pour exposer les noms des marques partenaires, même s'il n'y en a qu'une pour l'instant (Amazon).
+
+Le projet à avancer, 6 nouvelles niches ont été ajouter dans le fichier PROMPS.MD, il faut que tu me fasse leur anlayse seo uniquement.
+
+Approfondie la recherche de mots-clés pp5ur trouver des gros volumes de recherche de LSI et des potentiels gros volumes de recherche avec des fautes de syntaxe.
