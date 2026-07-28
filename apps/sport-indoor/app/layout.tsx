@@ -8,7 +8,7 @@ import "./globals.css";
 
 const NAV = [
   ["Cardio", "/rameur-compact-appartement"],
-  ["Musculation", "/haltères-ajustables"],
+  ["Musculation", "/halteres-ajustables"],
   ["Suivi", "/montre-connectee-sport"],
 ] as const;
 
@@ -42,7 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 <strong>Explorer</strong>
                 <Link href="/tapis-fitness-pliable">Bien choisir son tapis</Link>
                 <Link href="/rameur-compact-appartement">Cardio en appartement</Link>
-                <Link href="/haltères-ajustables">Musculation maison</Link>
+                <Link href="/halteres-ajustables">Musculation maison</Link>
               </div>
               <div>
                 <strong>À propos</strong>
