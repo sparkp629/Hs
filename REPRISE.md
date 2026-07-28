@@ -28,6 +28,22 @@ dépendre du chat. Source de vérité = ce dépôt + mémoire Hermès (profil `d
   rameur-compact-appartement, halteres-ajustables, velo-pliable-interieur,
   montre-connectee-sport) + 5 images produits générées dans `public/media/`
   (NEWS INSTRUCTIONS PROMPTS §images). Build OK, cohérence contenu↔registre 5/5.
+
+### État images produit (NEWS INSTRUCTIONS — un élément par page, 2026-07-28)
+Cohérence image↔slug produit **100 % sur les 7 sites** (audit scripté) :
+- aquariophilie 25 médias (22 slugs produit + visuels existants), peche 7, pieces 5,
+  solaire 7, sport-indoor 5, sports-extremes 3 (slugs service-non-amazon → pas d'image
+  produit, normal), survivalisme 5.
+- Règle stricte appliquée : **aucune représentation vivante** (poisson/crevette/escargot/
+  humain) — pour les slugs aquario, images = MATÉRIEL seul (bac vide, siphon, nourriture,
+  cachette), conformément aux NEWS INSTRUCTIONS (interdiction d'être vivant).
+- Miroir racine `data/affiliate-products.json` synchronisé (section `sport-indoor` ajoutée).
+
+### Vidéos (NEWS INSTRUCTIONS — Sora)
+- **NON FAIT** : aucune vidéo générée (outil vidéo/Sora non disponible dans cet
+  environnement). À produire ultérieurement selon les mêmes prompts minimalistes
+  (objet seul, pas d'être vivant, pas de main féminine), un élément par page stratégique.
+
 - `config/monetisation.json` : `amazon_api:false` (mode NO_API) + fraîcheur 365 j.
 
 ## 2b. Amorçage des scaffolds (leçon 2026-07-27)
