@@ -4,11 +4,16 @@ import { getAllArticles } from "@/lib/content";
 import { ArticleCard } from "@/components/ArticleCard";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import { Newsletter } from "@/components/Newsletter";
+import { ArticleImage } from "@/components/ArticleImage";
 
 export default function Home() {
   const articles = getAllArticles();
   return (
     <>
+      <section className="home-banner">
+        <ArticleImage src="/media/banner-solaire.png" alt="Station solaire portable posée au sol, panneau pliable, batterie et régulateur, sans personne." caption="" priority />
+      </section>
+
       <section className="hero">
         <div className="hero-copy"><span className="eyebrow"><i /> Le solaire nomade, simplement</span><h1>De l'énergie au bord.<br /><em>Sans naviguer à vue.</em></h1><p>{site.description} Des réponses concrètes, sans jargon ni raccourci.</p><div className="hero-actions"><Link className="button button-primary" href="/kit-solaire-200w">Démarrer mon kit <span>→</span></Link><Link className="text-button" href="/mppt-vs-pwm">Voir le matériel essentiel</Link></div><div className="trust-row"><span><b>✓</b> Guides indépendants</span><span><b>✓</b> Conseils vérifiés</span><span><b>✓</b> Pensé débutants</span></div></div>
         <img className="hero-media" src="/media/van-solaire-backdrop.png" alt="Fourgon avec panneau solaire" width={840} height={605} />

@@ -21,3 +21,14 @@
 .article-figure figcaption{padding:13px 18px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);background:#171b1e}
 .home-result{max-width:1120px;margin:auto;padding:0 28px}
 .home-result .article-figure{margin-top:18px}
+
+/* Bannière grand format (NEWS INSTRUCTIONS : objet seul, sans être vivant) */
+.home-banner{margin:0;padding:0;line-height:0}
+.home-banner .article-figure{margin:0;border:0;border-radius:0;box-shadow:none;line-height:0}
+.home-banner .article-image{width:100%;height:auto;display:block}
+
+/* Cartes articles : vraies images produit au lieu de SVG abstraits */
+.card-visual{height:190px;display:block;position:relative;overflow:hidden;background:linear-gradient(145deg,#8fcfc9,#267c7d)}
+.card-visual .visual-symbol{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:48px;color:rgba(255,255,255,.82)}
+.card-img{width:100%;height:100%;object-fit:cover;display:block;transition:.3s transform}
+.article-card:hover .card-img{transform:scale(1.05)}
