@@ -66,7 +66,27 @@ Vérifier en fin : `grep` liens morts aquario + `pnpm build`.
   PartnersBar, ProductGrid, Reviews, Cta, DaProvider…) + globals.css.
 - Règles éditoriales/deploy : `PROMPTS.md` et `SPEC-NICHES.md` font foi (ne pas les résumer ici).
 
-## 5. État d'avancement (mis à jour 2026-07-27)
+## 5. État d'avancement (mis à jour 2026-07-28 — reprise session)
+
+- **PILOTE `aquariophilie` : COMPLET (21 pages)**, registre `affiliate-products.json`
+  désormais **21/21 slugs cohérents** (complété le 28/07 : 15 slugs manquants ajoutés
+  en type `recherche`, URLs Amazon.fr valides, aucun ASIN inventé). CTA pertinents sur
+  toutes les pages (plus de fallback générique « matériel aquarium eau douce »).
+- **5 autres sites** : contenu ↔ registre **cohérents** (peche 6/6, solaire 5/5,
+  pieces 5/5, sports 5/5, survivalisme 5/5). Travail non commité du 27/07 (ajout 6 slugs
+  peche/solaire/pieces déjà présents en contenu) validé + build vert.
+- **Cohérence globale** : exécuter `python3` audit contenu↔registre → **TOUS OK**.
+- **Builds** : 6/6 verts (aquariophilie 33 pages, peche 16ish, etc.) ; `pnpm -r typecheck`
+  OK (packages/data + packages/ui).
+- **Miroir racine** `data/affiliate-products.json` = copie de `apps/aquariophilie/...`
+  (non consommé par le code, chaque app lit son propre fichier). Resynchronisé le 28/07.
+- **Prochaine étape réelle** : commit des 7 fichiers `affiliate-products.json` modifiés
+  + déploiement Vercel preview. ⚠️ `git push` bloqué (token codespace rejeté) — nécessite
+  action utilisateur ou PAT repo-scope. Déploiement local preview validable via
+  `apps/<niche>/deploy.sh preview` si `VERCEL_TOKEN` fourni dans `.env`.
+- **Rapport §9** : voir section 8.
+
+## 5b. Audit contenu↔registre (reproductible)
 
 - **PILOTE `aquariophilie` : COMPLET (21 pages)** sur les 10–20 visés. Les 10 premières
   pages + 11 pages ajoutées (taille, coût, tropicaux, poisson rouge, cohabitation, escargots,
