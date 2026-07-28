@@ -3,10 +3,10 @@
   "products": {
     "solaire-nomade": {
       "kit-solaire-200w": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/panneau-solaire-pliable/s?k=panneau+solaire+pliable",
+        "type": "produit",
+        "url": "https://www.amazon.fr/dp/B0FMJJ5MHV",
         "intention": "Panneau solaire pliable 200W (ECO-WORTHY, kits 2x100W cités)",
-        "markdown": "[Panneau solaire pliable 200W](https://www.amazon.fr/panneau-solaire-pliable/s?k=panneau+solaire+pliable)"
+        "markdown": "[Panneau solaire pliable 200W](https://www.amazon.fr/dp/B0FMJJ5MHV)"
       },
       "mppt-vs-pwm": {
         "type": "recherche",
@@ -15,16 +15,16 @@
         "markdown": "[Régulateur MPPT 20A 12V](https://www.amazon.fr/Mppt-20A/s?k=Mppt+20A)"
       },
       "batterie-lifepo4": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/batterie-lithium-12v-100ah/s?k=batterie+lithium+12v+100ah",
+        "type": "produit",
+        "url": "https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8",
         "intention": "Batterie LiFePO4 12V 100Ah (Dyness, ECO-WORTHY cités)",
-        "markdown": "[Batterie LiFePO4 12V 100Ah](https://www.amazon.fr/batterie-lithium-12v-100ah/s?k=batterie+lithium+12v+100ah)"
+        "markdown": "[Batterie LiFePO4 12V 100Ah](https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8)"
       },
       "panneau-solaire-pliable-ou-rigide": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/panneau-solaire-pliable/s?k=panneau+solaire+pliable",
+        "type": "produit",
+        "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
         "intention": "Panneau solaire pliable vs rigide 100-200W",
-        "markdown": "[Panneau solaire pliable vs rigide 100-200W](https://www.amazon.fr/panneau-solaire-pliable/s?k=panneau+solaire+pliable)"
+        "markdown": "[Panneau solaire pliable vs rigide 100-200W](https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L)"
       },
       "entretien-installation-solaire-van": {
         "type": "recherche",

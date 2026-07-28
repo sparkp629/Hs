@@ -3,10 +3,10 @@
   "products": {
     "peche-carpe": {
       "canne-carpe-distance": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/canne-a-carpe-12-pieds/s?k=canne+a+carpe+12+pieds",
+        "type": "produit",
+        "url": "https://www.amazon.fr/Fox-Canne-carpe-12ft-Shrink/dp/B0FKCW976W",
         "intention": "Canne carpe 12ft 3-3.5lb (Fox EOS X, DAIWA Black Widow cités)",
-        "markdown": "[Canne carpe 12ft 3-3.5lb](https://www.amazon.fr/canne-a-carpe-12-pieds/s?k=canne+a+carpe+12+pieds)"
+        "markdown": "[Canne carpe 12ft 3-3.5lb](https://www.amazon.fr/Fox-Canne-carpe-12ft-Shrink/dp/B0FKCW976W)"
       },
       "etang-carpe-debutant": {
         "type": "recherche",
@@ -27,10 +27,10 @@
         "markdown": "[Annuaire géo]()"
       },
       "moulinet-carpe-comment-choisir": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/moulinet-carpe/s?k=moulinet+carpe",
+        "type": "produit",
+        "url": "https://www.amazon.fr/Moulinet-p%C3%AAche-Puissant-Double-Taille/dp/B0GW5FLJL9",
         "intention": "Moulinet carpe 6000-8000 (TICA, Shimano Baitrunner)",
-        "markdown": "[Moulinet carpe 6000-8000](https://www.amazon.fr/moulinet-carpe/s?k=moulinet+carpe)"
+        "markdown": "[Moulinet carpe 6000-8000](https://www.amazon.fr/Moulinet-p%C3%AAche-Puissant-Double-Taille/dp/B0GW5FLJL9)"
       },
       "base-de-ligne-carpe-montee": {
         "type": "recherche",

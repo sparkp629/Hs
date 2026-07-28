@@ -15,10 +15,10 @@
         "markdown": "[Rameur compact pliable](https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable)"
       },
       "halteres-ajustables": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/haltères-ajustables/s?k=haltères+ajustables",
+        "type": "produit",
+        "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
         "intention": "Haltères ajustables (PowerBlock, Bowflex, Ativafit) 2-24 kg",
-        "markdown": "[Haltères ajustables](https://www.amazon.fr/haltères-ajustables/s?k=haltères+ajustables)"
+        "markdown": "[Haltères ajustables](https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD)"
       },
       "velo-pliable-interieur": {
         "type": "recherche",
@@ -27,10 +27,10 @@
         "markdown": "[Vélo d'appartement pliable](https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable)"
       },
       "montre-connectee-sport": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/montre-connectée-sport/s?k=montre+connectée+sport",
+        "type": "produit",
+        "url": "https://www.amazon.fr/dp/B0DY1LR73D",
         "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)",
-        "markdown": "[Montre connectée cardio GPS](https://www.amazon.fr/montre-connectée-sport/s?k=montre+connectée+sport)"
+        "markdown": "[Montre connectée cardio GPS](https://www.amazon.fr/dp/B0DY1LR73D)"
       }
     }
   }
