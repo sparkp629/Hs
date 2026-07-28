@@ -28,12 +28,16 @@
     "sports-extremes": {
       "saut-parachute-reservation": { "type": "service-non-amazon", "url": "", "intention": "Saut tandem = prestation Viator/Wonderbox, pas produit Amazon -> CTA vers annuaire prestataires, pas Amazon" },
       "parapente-biplace-decouverte": { "type": "service-non-amazon", "url": "", "intention": "Vol biplace = prestation locale, pas produit Amazon" },
-      "canyoning-encadrement": { "type": "service-non-amazon", "url": "", "intention": "Canyoning encadré = prestation guide diplômé, pas produit Amazon" }
+      "canyoning-encadrement": { "type": "service-non-amazon", "url": "", "intention": "Canyoning encadré = prestation guide diplômé, pas produit Amazon" },
+      "choisir-centre-parachute-region": { "type": "service-non-amazon", "url": "", "intention": "Annuaire centres de saut par région = prestation, pas produit Amazon" },
+      "preparer-premier-saut-parachute": { "type": "service-non-amazon", "url": "", "intention": "Préparation saut = contenu éditorial prestation, pas produit Amazon" }
     },
     "survivalisme": {
       "filtre-eau-survie": { "type": "recherche", "url": "https://www.amazon.fr/filtre-%C3%A0-eau-survie/s?k=filtre+%C3%A0+eau+survie", "intention": "Filtre eau survie 0.01 micron (Purewell, Bachgold)" },
       "lyophilise-25-ans": { "type": "recherche", "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans", "intention": "Ration lyophilisée 25 ans (Rationbox, Emergency Food)" },
-      "sac-urgence-72h": { "type": "recherche", "url": "https://www.amazon.fr/s?k=sac+urgence+72h", "intention": "Sac d'urgence 72h complet" }
+      "sac-urgence-72h": { "type": "recherche", "url": "https://www.amazon.fr/s?k=sac+urgence+72h", "intention": "Sac d'urgence 72h complet" },
+      "eau-courante-filtrer-randonnee": { "type": "recherche", "url": "https://www.amazon.fr/filtre-%C3%A0-eau-randonn%C3%A9e/s?k=filtre+%C3%A0+eau+randonn%C3%A9e", "intention": "Filtre à eau nomade / paille filtrante randonnée (Sawyer, LifeStraw)" },
+      "liste-courses-preparation-crise": { "type": "recherche", "url": "https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie", "intention": "Rations de survie / lyophilisé / conserves pour préparation crise" }
     }
   }
 }
