@@ -79,7 +79,7 @@ export default function Home() {
         <div className="path-grid">
           <Link href="/tapis-fitness-pliable"><span className="path-number">01</span><i className="path-icon">⌂</i><strong>Je protège mon sol</strong><p>Tapis, épaisseur, adhérence : partez sur de bonnes bases.</p><b>Commencer →</b></Link>
           <Link href="/rameur-compact-appartement"><span className="path-number">02</span><i className="path-icon">◖›</i><strong>Je fais du cardio</strong><p>Un rameur pliable qui se range sous un lit.</p><b>Découvrir →</b></Link>
-          <Link href="/haltères-ajustables"><span className="path-number">03</span><i className="path-icon">◌</i><strong>Je muscle chez moi</strong><p>Haltères ajustables : un seul jeu, toute la progression.</p><b>Résoudre →</b></Link>
+          <Link href="/halteres-ajustables"><span className="path-number">03</span><i className="path-icon">◌</i><strong>Je muscle chez moi</strong><p>Haltères ajustables : un seul jeu, toute la progression.</p><b>Résoudre →</b></Link>
           <Link href="/montre-connectee-sport"><span className="path-number">04</span><i className="path-icon">✦</i><strong>Je mesure mes progrès</strong><p>Montre connectée : cardio, sommeil, séances.</p><b>Comparer →</b></Link>
         </div>
       </section>
