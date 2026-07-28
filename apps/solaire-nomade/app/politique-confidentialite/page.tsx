@@ -19,7 +19,7 @@ export default function Confidentialite() {
       <h2>Données collectées</h2>
       <p>Lorsque vous vous inscrivez, nous collectons uniquement votre prénom, votre adresse e-mail, la page d’origine, la date et la preuve de votre consentement. Ces données sont conservées dans un stockage privé situé dans l’Union européenne.</p>
       <h2>Finalité et base légale</h2>
-      <p>Ces données servent à envoyer les conseils SolaireGuide et, si vous l’avez explicitement accepté, des sélections commerciales liées à l’aquariophilie. La base légale est votre consentement. Elles ne sont ni vendues ni rendues publiques.</p>
+      <p>Ces données servent à envoyer les conseils SolaireGuide et, si vous l’avez explicitement accepté, des sélections commerciales liées à l’énergie solaire nomade. La base légale est votre consentement. Elles ne sont ni vendues ni rendues publiques.</p>
       <h2>Durée et retrait du consentement</h2>
       <p>Les données sont conservées jusqu’à votre désinscription ou pendant trois ans après votre dernière interaction. Chaque message devra proposer un lien de désinscription. Vous pouvez également écrire à {site.legal.contact}.</p>
       <h2>Cookies</h2>

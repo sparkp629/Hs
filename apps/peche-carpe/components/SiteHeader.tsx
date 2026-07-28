@@ -44,7 +44,7 @@ export function SiteHeader() {
       </div>
       {searchOpen && (
         <form className="search-panel" onSubmit={submit}>
-          <label htmlFor="site-search">Que cherchez-vous pour votre aquarium ?</label>
+          <label htmlFor="site-search">Que cherchez-vous pour votre pêche à la carpe ?</label>
           <div><input autoFocus id="site-search" value={query} onChange={(e) => setQuery(e.target.value)} placeholder="Ex. eau trouble, filtre, Betta…" /><button>Rechercher</button></div>
         </form>
       )}
