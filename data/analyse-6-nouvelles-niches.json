@@ -1,0 +1,187 @@
+{
+  "1-immunite": [
+    {
+      "kw": "vitamine d3",
+      "volume": 2258,
+      "kgr": 32.24,
+      "cpc": null,
+      "allintitle": 72800
+    },
+    {
+      "kw": "vitamine d3 k2",
+      "volume": 5100,
+      "kgr": 1.26,
+      "cpc": null,
+      "allintitle": 6440
+    },
+    {
+      "kw": "zinc cure",
+      "volume": 210,
+      "kgr": "NA",
+      "cpc": null,
+      "allintitle": "NA"
+    },
+    {
+      "kw": "complement immunite",
+      "volume": 106,
+      "kgr": "NA",
+      "cpc": null,
+      "allintitle": "NA"
+    },
+    {
+      "kw": "ravintsara huile essentielle",
+      "volume": 7400,
+      "kgr": 0.66,
+      "cpc": null,
+      "allintitle": 4860
+    }
+  ],
+  "2-anti-blues": [
+    {
+      "kw": "lampe luminotherapie",
+      "volume": 100,
+      "kgr": 5.04,
+      "cpc": null,
+      "allintitle": 504
+    },
+    {
+      "kw": "couverture lestee",
+      "volume": 2600,
+      "kgr": 0.12,
+      "cpc": null,
+      "allintitle": 325
+    },
+    {
+      "kw": "omega 3",
+      "volume": 50400,
+      "kgr": 65.87,
+      "cpc": null,
+      "allintitle": 3320000
+    },
+    {
+      "kw": "vitamine b3",
+      "volume": 5400,
+      "kgr": 0.89,
+      "cpc": null,
+      "allintitle": 4790
+    },
+    {
+      "kw": "luminotherapie saisonniere",
+      "volume": null,
+      "kgr": null,
+      "cpc": null,
+      "allintitle": null
+    }
+  ],
+  "3-peau-cheveux": [
+    {
+      "kw": "creme ceramide visage",
+      "volume": "NA",
+      "kgr": "NA",
+      "cpc": null,
+      "allintitle": "NA"
+    },
+    {
+      "kw": "serum hydratant visage",
+      "volume": 223,
+      "kgr": 3.61,
+      "cpc": null,
+      "allintitle": 806
+    },
+    {
+      "kw": "huile cheveux",
+      "volume": 6750,
+      "kgr": 9.45,
+      "cpc": null,
+      "allintitle": 63800
+    },
+    {
+      "kw": "bonnet soie cheveux",
+      "volume": 2769,
+      "kgr": 90.29,
+      "cpc": null,
+      "allintitle": 250000
+    },
+    {
+      "kw": "complement pousse cheveux",
+      "volume": 24,
+      "kgr": 5.71,
+      "cpc": null,
+      "allintitle": 137
+    }
+  ],
+  "4-cocooning": [
+    {
+      "kw": "plaid cocooning",
+      "volume": 6000,
+      "kgr": 0.23,
+      "cpc": null,
+      "allintitle": 1380
+    },
+    {
+      "kw": "coussin decoratif",
+      "volume": 20,
+      "kgr": 85.5,
+      "cpc": null,
+      "allintitle": 1710
+    },
+    {
+      "kw": "bougie parfumee",
+      "volume": 32,
+      "kgr": 312.19,
+      "cpc": null,
+      "allintitle": 9990
+    },
+    {
+      "kw": "diffuseur huile essentielle",
+      "volume": 1207,
+      "kgr": 29.41,
+      "cpc": null,
+      "allintitle": 35500
+    },
+    {
+      "kw": "textile premier prix",
+      "volume": null,
+      "kgr": null,
+      "cpc": null,
+      "allintitle": null
+    }
+  ],
+  "5-economies-energie": [
+    {
+      "kw": "thermostat connecte",
+      "volume": 1645,
+      "kgr": 0.24,
+      "cpc": null,
+      "allintitle": 394
+    },
+    {
+      "kw": "prise connectee",
+      "volume": 825,
+      "kgr": 0.65,
+      "cpc": null,
+      "allintitle": 533
+    },
+    {
+      "kw": "rideau thermique",
+      "volume": 3115,
+      "kgr": 0.34,
+      "cpc": null,
+      "allintitle": 1070
+    },
+    {
+      "kw": "kit isolation fenetre",
+      "volume": 50,
+      "kgr": "NA",
+      "cpc": null,
+      "allintitle": "NA"
+    },
+    {
+      "kw": "pompe a chaleur",
+      "volume": 6700,
+      "kgr": 4.51,
+      "cpc": null,
+      "allintitle": 30200
+    }
+  ]
+}
