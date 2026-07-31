@@ -18,3 +18,7 @@ Le rameur sollicite grand groupe musculaire (jambes, dos, bras) en un geste cont
 ## Notre réponse courte
 
 Le rameur aide à maigrir comme tout cardio : par la dépense régulière combinée à l'alimentation. Aucun appareil ne remplace le déficit calorique global.
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+

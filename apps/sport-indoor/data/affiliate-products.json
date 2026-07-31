@@ -3,56 +3,673 @@
   "products": {
     "sport-indoor": {
       "tapis-fitness-pliable": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable",
-        "intention": "Tapis de fitness pliable (Tunturi, Decathlon, Bwarm cités) pour sol et solives",
-        "markdown": "[Tapis de fitness pliable](https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Tapis de fitness pliable (Tunturi, Decathlon, Bwarm cités) pour sol et solives",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour tapis-fitness-pliable",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/tapis-fitness-pliable/s?k=tapis+fitness+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Tapis de fitness pliable (Tunturi, Decathlon, Bwarm cités) pour sol et solives",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "rameur-compact-appartement": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable",
-        "intention": "Rameur compact pliable (Concept2, Sportstech, Dripex) petit espace",
-        "markdown": "[Rameur compact pliable](https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur compact pliable (Concept2, Sportstech, Dripex) petit espace",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+compact+appartement",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-compact-appartement",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/rameur-pliable/s?k=rameur+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur compact pliable (Concept2, Sportstech, Dripex) petit espace",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "halteres-ajustables": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
-        "intention": "Haltères ajustables (PowerBlock, Bowflex, Ativafit) 2-24 kg",
-        "markdown": "[Haltères ajustables](https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
+            "label": "Voir le produit recommandé",
+            "intention": "Haltères ajustables (PowerBlock, Bowflex, Ativafit) 2-24 kg",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halteres+ajustables",
+            "label": "Voir les réponses & options disponibles",
+            "intention": "FAQ produit pour halteres-ajustables",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Haltères ajustables (PowerBlock, Bowflex, Ativafit) 2-24 kg",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "velo-pliable-interieur": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable",
-        "intention": "Vélo d'appartement pliable (Xterra, Ultrasport) cardio indoor",
-        "markdown": "[Vélo d'appartement pliable](https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo d'appartement pliable (Xterra, Ultrasport) cardio indoor",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+pliable+interieur",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-pliable-interieur",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/vélo-dappartement-pliable/s?k=vélo+dappartement+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo d'appartement pliable (Xterra, Ultrasport) cardio indoor",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "montre-connectee-sport": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/dp/B0DY1LR73D",
-        "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)",
-        "markdown": "[Montre connectée cardio GPS](https://www.amazon.fr/dp/B0DY1LR73D)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/dp/B0DY1LR73D",
+            "label": "Voir le produit recommandé",
+            "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=montre+connectee+sport",
+            "label": "Voir les réponses & options disponibles",
+            "intention": "FAQ produit pour montre-connectee-sport",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/dp/B0DY1LR73D",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Montre connectée cardio GPS (Garmin, Amazfit, Coros)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
-      "rameur-pliable-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+decathlon", "intention": "Rameur pliable Decathlon (Domyos)", "markdown": "[Rameur pliable Decathlon](https://www.amazon.fr/s?k=rameur+pliable+decathlon)" },
-      "rameur-pliable-petit-espace": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+petit+espace", "intention": "Rameur pliable petit espace", "markdown": "[Rameur pliable petit espace](https://www.amazon.fr/s?k=rameur+pliable+petit+espace)" },
-      "rameur-pliable-intersport": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+intersport", "intention": "Rameur pliable Intersport (Exr)", "markdown": "[Rameur pliable Intersport](https://www.amazon.fr/s?k=rameur+pliable+intersport)" },
-      "rameur-pliable-sous-le-lit": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit", "intention": "Rameur pliable range sous le lit", "markdown": "[Rameur pliable sous le lit](https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit)" },
-      "rameur-pliable-silencieux": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+silencieux", "intention": "Rameur pliable silencieux (résistance magnétique)", "markdown": "[Rameur pliable silencieux](https://www.amazon.fr/s?k=rameur+pliable+silencieux)" },
-      "rameur-pliable-go-sport": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+go+sport", "intention": "Rameur pliable Go Sport", "markdown": "[Rameur pliable Go Sport](https://www.amazon.fr/s?k=rameur+pliable+go+sport)" },
-      "rameur-pliable-pas-cher": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable+pas+cher", "intention": "Rameur pliable pas cher", "markdown": "[Rameur pliable pas cher](https://www.amazon.fr/s?k=rameur+pliable+pas+cher)" },
-      "rameur-fait-maigrir": { "type": "recherche", "url": "https://www.amazon.fr/s?k=rameur+pliable", "intention": "Rameur pliable (cardio maison)", "markdown": "[Rameur pliable](https://www.amazon.fr/s?k=rameur+pliable)" },
-      "velo-elliptique-domyos": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+domyos", "intention": "Vélo elliptique Domyos (Decathlon)", "markdown": "[Vélo elliptique Domyos](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+domyos)" },
-      "velo-elliptique-darty": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+darty", "intention": "Vélo elliptique Darty", "markdown": "[Vélo elliptique Darty](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+darty)" },
-      "velo-elliptique-intersport": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+intersport", "intention": "Vélo elliptique Intersport (Exr)", "markdown": "[Vélo elliptique Intersport](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+intersport)" },
-      "velo-elliptique-occasion": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+occasion", "intention": "Vélo elliptique d'occasion", "markdown": "[Vélo elliptique d'occasion](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+occasion)" },
-      "velo-elliptique-pliable": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable", "intention": "Vélo elliptique pliable", "markdown": "[Vélo elliptique pliable](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable)" },
-      "velo-elliptique-muscle": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique", "intention": "Vélo elliptique (muscles)", "markdown": "[Vélo elliptique](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique)" },
-      "velo-elliptique-fait-maigrir": { "type": "recherche", "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable", "intention": "Vélo elliptique pliable (cardio maison)", "markdown": "[Vélo elliptique pliable](https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable)" },
-      "halteres-ajustables-20kg": { "type": "recherche", "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+20kg", "intention": "Haltères ajustables 2-20 kg", "markdown": "[Haltères ajustables 20kg](https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+20kg)" },
-      "halteres-ajustables-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+decathlon", "intention": "Haltères ajustables Decathlon (Domyos)", "markdown": "[Haltères ajustables Decathlon](https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+decathlon)" },
-      "halteres-ajustables-powerblock": { "type": "recherche", "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+powerblock", "intention": "Haltères ajustables PowerBlock", "markdown": "[Haltères ajustables PowerBlock](https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+powerblock)" },
-      "tapis-fitness-pliable-epaisseur": { "type": "recherche", "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable", "intention": "Tapis de fitness pliable (épaisseur)", "markdown": "[Tapis de fitness pliable](https://www.amazon.fr/s?k=tapis+fitness+pliable)" },
-      "tapis-fitness-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=tapis+fitness+decathlon", "intention": "Tapis de fitness Decathlon (Domyos)", "markdown": "[Tapis de fitness Decathlon](https://www.amazon.fr/s?k=tapis+fitness+decathlon)" },
-      "montre-connectee-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/s?k=montre+connect%C3%A9e+sport+decathlon", "intention": "Montre connectée sport Decathlon", "markdown": "[Montre connectée Decathlon](https://www.amazon.fr/s?k=montre+connect%C3%A9e+sport+decathlon)" }
+      "rameur-pliable-decathlon": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+decathlon",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable Decathlon (Domyos)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+decathlon",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-decathlon",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+decathlon",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable Decathlon (Domyos)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-pliable-petit-espace": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+petit+espace",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable petit espace",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+petit+espace",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-petit-espace",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+petit+espace",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable petit espace",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-pliable-intersport": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+intersport",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable Intersport (Exr)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+intersport",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-intersport",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+intersport",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable Intersport (Exr)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-pliable-sous-le-lit": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable range sous le lit",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-sous-le-lit",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+sous+le+lit",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable range sous le lit",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-pliable-silencieux": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+silencieux",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable silencieux (résistance magnétique)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+silencieux",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-silencieux",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+silencieux",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable silencieux (résistance magnétique)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-pliable-go-sport": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+go+sport",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable Go Sport",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+go+sport",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-go-sport",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+go+sport",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable Go Sport",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-pliable-pas-cher": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+pas+cher",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable pas cher",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+pas+cher",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-pliable-pas-cher",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable+pas+cher",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable pas cher",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "rameur-fait-maigrir": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Rameur pliable (cardio maison)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+fait+maigrir",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour rameur-fait-maigrir",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=rameur+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rameur pliable (cardio maison)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-domyos": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+domyos",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique Domyos (Decathlon)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+domyos",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-domyos",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+domyos",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique Domyos (Decathlon)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-darty": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+darty",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique Darty",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+darty",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-darty",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+darty",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique Darty",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-intersport": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+intersport",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique Intersport (Exr)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+intersport",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-intersport",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+intersport",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique Intersport (Exr)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-occasion": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+occasion",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique d'occasion",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+occasion",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-occasion",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+occasion",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique d'occasion",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-pliable": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique pliable",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+pliable",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-pliable",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique pliable",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-muscle": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique (muscles)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+muscle",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-muscle",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique (muscles)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "velo-elliptique-fait-maigrir": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Vélo elliptique pliable (cardio maison)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=velo+elliptique+fait+maigrir",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour velo-elliptique-fait-maigrir",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=v%C3%A9lo+elliptique+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Vélo elliptique pliable (cardio maison)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "halteres-ajustables-20kg": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
+            "label": "Voir le produit recommandé",
+            "intention": "Haltères ajustables 2-20 kg",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halteres+ajustables+20kg",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour halteres-ajustables-20kg",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Haltères ajustables 2-20 kg",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "halteres-ajustables-decathlon": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+decathlon",
+            "label": "Voir le produit recommandé",
+            "intention": "Haltères ajustables Decathlon (Domyos)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halteres+ajustables+decathlon",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour halteres-ajustables-decathlon",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+decathlon",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Haltères ajustables Decathlon (Domyos)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "halteres-ajustables-powerblock": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+powerblock",
+            "label": "Voir le produit recommandé",
+            "intention": "Haltères ajustables PowerBlock",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halteres+ajustables+powerblock",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour halteres-ajustables-powerblock",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=halt%C3%A8res+ajustables+powerblock",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Haltères ajustables PowerBlock",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "tapis-fitness-pliable-epaisseur": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable",
+            "label": "Voir le produit recommandé",
+            "intention": "Tapis de fitness pliable (épaisseur)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable+epaisseur",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour tapis-fitness-pliable-epaisseur",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Tapis de fitness pliable (épaisseur)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "tapis-fitness-decathlon": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+decathlon",
+            "label": "Voir le produit recommandé",
+            "intention": "Tapis de fitness Decathlon (Domyos)",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+decathlon",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour tapis-fitness-decathlon",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+decathlon",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Tapis de fitness Decathlon (Domyos)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "montre-connectee-decathlon": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=montre+connect%C3%A9e+sport+decathlon",
+            "label": "Voir le produit recommandé",
+            "intention": "Montre connectée sport Decathlon",
+            "tag": "dilaw-09-21"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=montre+connectee+decathlon",
+            "label": "Voir les réponses & toutes les options disponibles",
+            "intention": "FAQ produit pour montre-connectee-decathlon",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=montre+connect%C3%A9e+sport+decathlon",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Montre connectée sport Decathlon",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "entrainement-interieur-hiver": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Amazon-Basics-Adjustable-Dumbbell/dp/B0DBH6SHGD",
+            "label": "Voir les haltères ajustables",
+            "intention": "Haltères ajustables pour entraînement indoor hiver",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=tapis+fitness+pliable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Tapis fitness pliable pour entraînement indoor hiver",
+            "tag": "dilaw-09-21"
+          }
+        }
+      }
     }
   }
 }

@@ -23,7 +23,7 @@ Comme pour toute activité aérienne, les restrictions s'appliquent avant la rec
 
 ## 2. Critères de choix de l'école
 
-Une bonne école de parapente se reconnaît à :
+Une bonne école de parapente se reconnaît à : Pour d'autres activités encadrées, consultez [le guide du canyoning](/canyoning-encadrement).
 
 1. **Pilote qualifié biplace** : diplôme FFVL visible, expérience de plusieurs centaines de vols.
 2. **Site de décollage** : orientation et dénivelé adaptés, accès sécurisé.

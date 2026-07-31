@@ -19,4 +19,8 @@ Decathlon couvre le tapis de fitness de l'étirement au cardio, avec des épaiss
 
 Le tapis Decathlon convient selon l'épaisseur choisie ; privilégiez l'épaisseur au sol et au type d'activité, pas au seul prix.
 
+## Voir aussi
+
+- [tapis de fitness pliable : guide](/tapis-fitness-pliable)
+
 > Placeholders : modèle Domyos exact, épaisseur confirmée → `provenance` + `verifiedAt` ([[DONNÉE: tapis Domyos ref X]]).

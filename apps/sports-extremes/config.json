@@ -1,12 +1,12 @@
 {
   "name": "ExtremeGuide",
-  "niche": "ExtremeGuide",
+  "niche": "Sports extrêmes & activités à risque",
   "domain": "https://extremeguide.example",
   "locale": "fr-FR",
-  "tagline": "ExtremeGuide - guides",
-  "description": "Guides pratiques pour ExtremeGuide.",
+  "tagline": "Annuaire activités extrêmes avec encadrement",
+  "description": "Trouver un centre de canyoning, paraputisme ou sports extrêmes près de chez vous, avec encadrement certifié.",
   "affiliate": {
-    "amazon_tag": "TODO-amazon-tag",
+    "amazon_tag": "monsitein06d7-21",
     "disclosure": "En tant que Partenaire d’Amazon, ExtremeGuide est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."
   },
   "legal": {

@@ -23,4 +23,9 @@ Une batterie portable maintient téléphone, éclairage et petit chauffage en co
 
 La batterie portable couvre les besoins critiques en coupure ; testez-la et rechargez-la avant la saison, capacité adaptée aux appareils.
 
+## Voir aussi
+
+- [éclairage de secours](/eclairage-secours)
+- [kit d'urgence familial](/kit-urgence-familial)
+
 > Placeholders : capacité Wh par usage → `provenance` + `verifiedAt` ([[DONNÉE: batterie secours Wh]]).

@@ -19,4 +19,9 @@ Certaines rations annoncent 25 ans. Cette durée n'est valable que si source con
 
 La ration 25 ans tient seulement si source constructeur ; vérifiez la durée mesurée, pas l'argument marketing.
 
+## Voir aussi
+
+- [lyophilisé 25 ans](/lyophilise-25-ans)
+- [ration de survie longue conservation](/ration-survie-longue-conservation)
+
 > Placeholders : durée mesurée par produit → `provenance` + `verifiedAt` ([[DONNÉE: ration 25 ans source]]).

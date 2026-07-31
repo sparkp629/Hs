@@ -20,3 +20,7 @@ Une autonomie d'une semaine évite la charge quotidienne. Confirmez la synchro a
 ## Notre réponse courte
 
 Vérifiez le GPS, l'autonomie d'au moins une semaine, et la compatibilité avec votre appli avant achat.
+## Voir aussi
+
+- [montre connectée Decathlon](/montre-connectee-decathlon)
+

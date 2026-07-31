@@ -18,3 +18,7 @@ L'elliptique est volumineux déplié. Le modèle pliable réduit l'emprise au so
 ## Notre réponse courte
 
 L'elliptique pliable est rationnel en petit espace si la stabilité au sol est confirmée ; mesurez l'encombrement rangé avant tout.
+## Voir aussi
+
+- [vélo elliptique : guide complet](/velo-elliptique-fait-maigrir)
+

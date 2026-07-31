@@ -19,4 +19,8 @@ Darty distribue plusieurs marques d'elliptiques, du premier prix au modèle acco
 
 L'elliptique Darty convient si résistance magnétique et stabilité confirmées ; comparez la garantie selon l'usage prévu.
 
+## Voir aussi
+
+- [vélo elliptique : guide complet](/velo-elliptique-fait-maigrir)
+
 > Placeholders : modèle Darty exact, garantie → `provenance` + `verifiedAt` ([[DONNÉE: vélo elliptique Darty ref X]]).

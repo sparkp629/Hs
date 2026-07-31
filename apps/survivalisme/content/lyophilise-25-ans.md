@@ -49,4 +49,9 @@ L'autonomie = (kcal/jour stockés) ÷ besoin. Un sac de 72 h couvre quelques jou
 
 Le matériel ne remplace pas une formation (premiers secours, gestion de l'eau). Durée affichée = mesurée, sinon placeholder.
 
+## Voir aussi
+
+- [ration de survie longue conservation](/ration-survie-longue-conservation)
+- [ration de survie 25 ans](/ration-survie-25-ans)
+
 > Placeholders : durée par produit → `provenance` + `verifiedAt` ([[DONNÉE: lyophilisé X 25 ans source]]).

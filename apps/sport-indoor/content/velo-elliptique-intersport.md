@@ -19,4 +19,8 @@ Intersport (marque Exr) propose des elliptiques de gamme moyenne, souvent avec u
 
 L'elliptique Intersport tient pour un budget maîtrisé ; vérifiez stabilité et amplitude avant le prix.
 
+## Voir aussi
+
+- [vélo elliptique : guide complet](/velo-elliptique-fait-maigrir)
+
 > Placeholders : modèle Exr exact, charge max → `provenance` + `verifiedAt` ([[DONNÉE: vélo elliptique Intersport ref X]]).

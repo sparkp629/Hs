@@ -22,3 +22,8 @@ Vérifiez que les plaques ne bougent pas au poignet et que le socle tient au sol
 ## Notre réponse courte
 
 Définissez la charge max visée, choisissez un réglage rapide, et vérifiez la stabilité au poignet.
+## Voir aussi
+
+- [rameur pliable](/rameur-pliable-epaisseur)
+- [vélo elliptique](/velo-elliptique-fait-maigrir)
+

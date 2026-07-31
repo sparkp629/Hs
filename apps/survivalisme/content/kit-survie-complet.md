@@ -23,4 +23,8 @@ Un « kit de survie complet » promet tout, mais le contenu réel varie. Vérifi
 
 Le kit complet vaut si contenu réel vérifié ; ajoutez toujours eau et nourriture, souvent absentes.
 
+## Voir aussi
+
+- [sac à dos de survie](/sac-dos-survie)
+
 > Placeholders : contenu exact kit, poids → `provenance` + `verifiedAt` ([[DONNÉE: kit complet contenu]]).

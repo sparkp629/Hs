@@ -1,12 +1,12 @@
 {
   "name": "AutoGuide",
-  "niche": "AutoGuide",
+  "niche": "Pièces auto & entretien",
   "domain": "https://autoguide.example",
   "locale": "fr-FR",
-  "tagline": "AutoGuide - guides",
-  "description": "Guides pratiques pour AutoGuide.",
+  "tagline": "Guides pièces auto et entretien, sans jargon",
+  "description": "Conseils calmes pour faire soi-même ou choisir ses pièces auto : freinage, éclairage, carrosserie, compatibilité modèle.",
   "affiliate": {
-    "amazon_tag": "TODO-amazon-tag",
+    "amazon_tag": "dilaw-09-21",
     "disclosure": "En tant que Partenaire d’Amazon, AutoGuide est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."
   },
   "legal": {

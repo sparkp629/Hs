@@ -19,4 +19,8 @@ Intersport propose sous sa marque Exr des rameurs pliables de gamme moyenne, sou
 
 Le rameur Intersport convient en complément d'un budget maîtrisé ; comparez le gabarit rangé et la charge max avant le prix.
 
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+
 > Placeholders : modèle Exr exact, charge max → `provenance` + `verifiedAt` ([[DONNÉE: rameur Intersport ref X]]).

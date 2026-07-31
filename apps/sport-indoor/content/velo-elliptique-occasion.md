@@ -18,3 +18,7 @@ Un elliptique d'occasion en bon état coûte bien moins cher. Mais l'usure méca
 ## Notre réponse courte
 
 L'elliptique d'occasion vaut le coup si cadre stable et résistance intacte ; testez avant tout paiement, pas après.
+## Voir aussi
+
+- [vélo elliptique : guide complet](/velo-elliptique-fait-maigrir)
+

@@ -20,7 +20,7 @@ Remplacer ses plaquettes de frein soi-même est accessible, à condition d'avoir
 
 ## 2. Critères de choix des plaquettes
 
-- **Référence exacte** : modèle + finition + année + essieu (avant/arrière).
+- **Référence exacte** : modèle + finition + année + essieu (avant/arrière). Voir [compatibilité par modèle](/plaquettes-freins-compatibilite).
 - **Indice de friction** conforme à l'origine.
 - **Homologation** : référence constructeur ou marque certifiée (ECE R90).
 

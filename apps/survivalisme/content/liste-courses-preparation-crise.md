@@ -50,3 +50,8 @@ Construisez le stock par vagues : d'abord eau + nourriture, puis chaleur/lumièr
 ## 6. Avertissement
 
 Le matériel ne remplace pas une formation. Premiers secours, gestion de l'eau, plan familial : formez-vous. Les durées de conservation affichées = mesurées (source constructeur) ou placeholders.
+
+## Voir aussi
+
+- [sac d'urgence 72h](/sac-urgence-72h)
+- [kit d'urgence familial](/kit-urgence-familial)

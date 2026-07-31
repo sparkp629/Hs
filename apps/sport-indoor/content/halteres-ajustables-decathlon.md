@@ -19,4 +19,8 @@ Decathlon propose des haltères ajustables d'entrée/milieu de gamme, souvent au
 
 Les haltères ajustables Decathlon conviennent pour démarrer ; vérifiez la charge max et la stabilité du mécanisme avant le prix.
 
+## Voir aussi
+
+- [haltères ajustables : guide complet](/halteres-ajustables)
+
 > Placeholders : modèle Domyos exact, charge max → `provenance` + `verifiedAt` ([[DONNÉE: haltères Domyos ref X]]).

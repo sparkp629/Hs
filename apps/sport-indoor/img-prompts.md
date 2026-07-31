@@ -1,97 +1,342 @@
-# Prompts d'images sport-indoor (conformes PROMPTS.md — NEWS INSTRUCTIONS + MAJ pédagogique)
+# Prompts images — sport-indoor
+Total articles : 26
+Images prévues : 130
 
-Générés le 2026-07-28. À lancer dès qu'un moteur d'image est réactivé
-(FAL crédité / OpenAI / proxy Nous). Destinés à répondre à l'INTENTION de
-recherche de la page, avec priorité aux TEXTURES réelles de l'objet et un lien
-PÉDAGOGIQUE explicite (tuto mini install, comparatif, page info).
+## halteres-ajustables-20kg — Haltères ajustables 20 kg : couvrir toute la progression
+Cluster : Renforcement
 
-Règles (PROMPTS.md + MAJ) :
-- prompt minimaliste = UNIQUEMENT caractéristiques visibles + textures ;
-- AUCUNE représentation vivante (ni humain complet, ni animal) ;
-- main MASCULINE uniquement si main visible (jamais féminine) ;
-- une génération = un élément précis ;
-- ultra-réaliste, textures détaillées = confiance ;
-- chaque image doit avoir un lien pédagogique clair avec la page cible.
+1. Vue complète du produit Haltères ajustables 20 kg : couvrir toute la progression sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
 
-Dossier destination : `apps/sport-indoor/public/media/img-sport/`
+2. Image annotée des dimensions et caractéristiques de Haltères ajustables 20 kg : couvrir toute la progression avec mesures inscrites, échelle cohérente
 
-## rameur-compact-appartement (tuto mini : pliage/rangement)
-### D1 — textures + pédagogie pliage
-Slug : `rameur-compact-appartement`
-Prompt: close-up of a folded rowing machine, matte black powder-coated steel
-frame, textured rubber footrest, brushed aluminium rail joint, pivot hinge
-visible, on a light wood floor, held by a masculine hand demonstrating the
-fold, soft daylight, ultra-realistic macro product photography
-Lien péda: montre le mécanisme de pliage (tuto rangement appartement)
+3. Montage ou installation étape par étape pour Haltères ajustables 20 kg : couvrir toute la progression, mains masculines visibles à chaque étape, arrière-plan lisible
 
-### D2 — comparatif résistance
-Slug : `rameur-pliable-silencieux`
-Prompt: three rowing machine resistance close-ups side by side on a neutral
-surface: magnetic disc (smooth matte metal), air fan (perforated plastic),
-water tank (translucent tank with ripple texture), ultra-realistic product
-photography, no person
-Lien péda: compare les 3 types de résistance (page silencieux)
+4. Démontage, entretien ou remplacement d'une pièce de Haltères ajustables 20 kg : couvrir toute la progression, gros plan sur les détails, sens de rotation indiqué
 
-## rameur-pliable-decathlon (intention "decathlon")
-### D3 — produit Decathlon
-Slug : `rameur-pliable-decathlon`
-Prompt: a rowing machine with a fabric seat textured in woven mesh, plastic
-moulded pedal with grip dots, steel frame with slightly glossy paint, brand
-badge area blank, on a plain grey background, ultra-realistic product photography
-Lien péda: identification produit Decathlon (page comparatif marques)
+5. Résultat obtenu avec Haltères ajustables 20 kg : couvrir toute la progression ou comparaison avant/après, conditions reproductibles
 
-## velo-pliable-interieur (tuto : réglage selle)
-### D4 — texture + réglage selle
-Slug : `velo-pliable-interieur` / `velo-elliptique-pliable`
-Prompt: close-up of an indoor bike seat post, knurled aluminium lock collar,
-textured synthetic leather saddle, quick-release lever in a masculine hand,
-neutral background, ultra-realistic macro photography
-Lien péda: montre le réglage de hauteur de selle (tuto utilisateur)
+## halteres-ajustables-decathlon — Haltères ajustables Decathlon : la gamme Domyos
+Cluster : Renforcement
 
-## velo-elliptique-muscle (page info : muscles)
-### D5 — pédagogie musculaire indirecte
-Slug : `velo-elliptique-muscle`
-Prompt: side view of an elliptical trainer pedal and moving arm handle, matte
-steel frame, textured rubber grip, showing the motion arc on a plain floor,
-ultra-realistic product photography, no person
-Lien péda: illustre le mouvement complet sollicitant jambes/bras (page info)
+1. Vue complète du produit Haltères ajustables Decathlon : la gamme Domyos sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
 
-## halteres-ajustables (tuto : mécanisme de réglage)
-### D6 — texture sélecteur
-Slug : `halteres-ajustables` / `halteres-ajustables-powerblock`
-Prompt: close-up of an adjustable dumbbell selector, cast-iron plates with
-matte black paint and moulded number markers, plastic dial with ridged grip,
-held by a masculine hand, ultra-realistic macro photography
-Lien péda: montre le réglage de la charge (tuto mécanisme)
+2. Image annotée des dimensions et caractéristiques de Haltères ajustables Decathlon : la gamme Domyos avec mesures inscrites, échelle cohérente
 
-## montre-connectee-sport (intention : cardio/gps)
-### D7 — textures écran/capteur
-Slug : `montre-connectee-sport` / `montre-connectee-decathlon`
-Prompt: close-up of a sport watch, matte plastic case, Gorilla-style glass
-screen with anti-glare sheen, textured silicone strap, green optical heart
-sensor on the back, on a neutral surface, ultra-realistic macro photography
-Lien péda: montre le capteur cardio + écran (page choix GPS)
+3. Montage ou installation étape par étape pour Haltères ajustables Decathlon : la gamme Domyos, mains masculines visibles à chaque étape, arrière-plan lisible
 
-## tapis-fitness-pliable (page info : épaisseur)
-### D8 — pédagogie épaisseur
-Slug : `tapis-fitness-pliable` / `tapis-fitness-pliable-epaisseur`
-Prompt: side view of a folded fitness mat showing thickness, textured
-non-slip TPE foam surface, stitched edge, on a wood floor with a ruler beside
-it, ultra-realistic product photography
-Lien péda: montre l'épaisseur réelle (page choix épaisseur)
+4. Démontage, entretien ou remplacement d'une pièce de Haltères ajustables Decathlon : la gamme Domyos, gros plan sur les détails, sens de rotation indiqué
 
-## rameur-fait-maigrir (page info : cardio)
-### D9 — situation indirecte
-Slug : `rameur-fait-maigrir`
-Prompt: a rowing machine in a small apartment corner, folded against a wall,
-matte frame, on a light floor, calm natural light, ultra-realistic interior
-photography, no person
-Lien péda: projette l'usage domicile (page bénéfice cardio)
+5. Résultat obtenu avec Haltères ajustables Decathlon : la gamme Domyos ou comparaison avant/après, conditions reproductibles
 
-## velo-elliptique-occasion (page info : vérification)
-### D10 — pédagogie usure
-Slug : `velo-elliptique-occasion`
-Prompt: close-up of a used elliptical pedal joint showing light scuff marks
-on matte paint and a clean bearing, on a neutral surface, ultra-realistic
-detail photography
-Lien péda: montre les points de contrôle d'occasion (page vérification)
+## halteres-ajustables-powerblock — Haltères ajustables PowerBlock : gamme et usage
+Cluster : Renforcement
+
+1. Vue complète du produit Haltères ajustables PowerBlock : gamme et usage sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Haltères ajustables PowerBlock : gamme et usage avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Haltères ajustables PowerBlock : gamme et usage, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Haltères ajustables PowerBlock : gamme et usage, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Haltères ajustables PowerBlock : gamme et usage ou comparaison avant/après, conditions reproductibles
+
+## halteres-ajustables — Haltères ajustables : comment choisir (charge, réglage, stabilité)
+Cluster : Musculation
+
+1. Vue complète du produit Haltères ajustables : comment choisir (charge, réglage, stabilité) sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Haltères ajustables : comment choisir (charge, réglage, stabilité) avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Haltères ajustables : comment choisir (charge, réglage, stabilité), mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Haltères ajustables : comment choisir (charge, réglage, stabilité), gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Haltères ajustables : comment choisir (charge, réglage, stabilité) ou comparaison avant/après, conditions reproductibles
+
+## montre-connectee-decathlon — Montre connectée sport Decathlon : la gamme GPS
+Cluster : Suivi
+
+1. Vue complète du produit Montre connectée sport Decathlon : la gamme GPS sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Montre connectée sport Decathlon : la gamme GPS avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Montre connectée sport Decathlon : la gamme GPS, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Montre connectée sport Decathlon : la gamme GPS, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Montre connectée sport Decathlon : la gamme GPS ou comparaison avant/après, conditions reproductibles
+
+## montre-connectee-sport — Montre connectée sport : comment choisir (GPS, autonomie, synchro)
+Cluster : Suivi
+
+1. Vue complète du produit Montre connectée sport : comment choisir (GPS, autonomie, synchro) sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Montre connectée sport : comment choisir (GPS, autonomie, synchro) avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Montre connectée sport : comment choisir (GPS, autonomie, synchro), mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Montre connectée sport : comment choisir (GPS, autonomie, synchro), gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Montre connectée sport : comment choisir (GPS, autonomie, synchro) ou comparaison avant/après, conditions reproductibles
+
+## rameur-compact-appartement — Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement)
+Cluster : Cardio
+
+1. Vue complète du produit Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement) sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement) avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement), mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement), gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement) ou comparaison avant/après, conditions reproductibles
+
+## rameur-fait-maigrir — Le rameur fait-il maigrir ? Ce que dit le cardio
+Cluster : Cardio
+
+1. Vue complète du produit Le rameur fait-il maigrir ? Ce que dit le cardio sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Le rameur fait-il maigrir ? Ce que dit le cardio avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Le rameur fait-il maigrir ? Ce que dit le cardio, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Le rameur fait-il maigrir ? Ce que dit le cardio, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Le rameur fait-il maigrir ? Ce que dit le cardio ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-decathlon — Rameur pliable Decathlon : lequel choisir selon l'espace
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable Decathlon : lequel choisir selon l'espace sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable Decathlon : lequel choisir selon l'espace avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable Decathlon : lequel choisir selon l'espace, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable Decathlon : lequel choisir selon l'espace, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable Decathlon : lequel choisir selon l'espace ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-go-sport — Rameur pliable Go Sport : une option d'entrée de gamme
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable Go Sport : une option d'entrée de gamme sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable Go Sport : une option d'entrée de gamme avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable Go Sport : une option d'entrée de gamme, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable Go Sport : une option d'entrée de gamme, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable Go Sport : une option d'entrée de gamme ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-intersport — Rameur pliable Intersport : comparer l'offre cardio
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable Intersport : comparer l'offre cardio sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable Intersport : comparer l'offre cardio avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable Intersport : comparer l'offre cardio, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable Intersport : comparer l'offre cardio, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable Intersport : comparer l'offre cardio ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-pas-cher — Rameur pliable pas cher : jusqu'où descendre sans regret
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable pas cher : jusqu'où descendre sans regret sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable pas cher : jusqu'où descendre sans regret avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable pas cher : jusqu'où descendre sans regret, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable pas cher : jusqu'où descendre sans regret, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable pas cher : jusqu'où descendre sans regret ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-petit-espace — Rameur pliable petit espace : ranger sous un lit ou debout
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable petit espace : ranger sous un lit ou debout sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable petit espace : ranger sous un lit ou debout avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable petit espace : ranger sous un lit ou debout, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable petit espace : ranger sous un lit ou debout, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable petit espace : ranger sous un lit ou debout ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-silencieux — Rameur pliable silencieux : quel type de résistance
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable silencieux : quel type de résistance sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable silencieux : quel type de résistance avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable silencieux : quel type de résistance, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable silencieux : quel type de résistance, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable silencieux : quel type de résistance ou comparaison avant/après, conditions reproductibles
+
+## rameur-pliable-sous-le-lit — Rameur pliable sous le lit : le stockage ultime
+Cluster : Cardio
+
+1. Vue complète du produit Rameur pliable sous le lit : le stockage ultime sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Rameur pliable sous le lit : le stockage ultime avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Rameur pliable sous le lit : le stockage ultime, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Rameur pliable sous le lit : le stockage ultime, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Rameur pliable sous le lit : le stockage ultime ou comparaison avant/après, conditions reproductibles
+
+## tapis-fitness-decathlon — Tapis de fitness Decathlon : la gamme Domyos
+Cluster : Renforcement
+
+1. Vue complète du produit Tapis de fitness Decathlon : la gamme Domyos sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Tapis de fitness Decathlon : la gamme Domyos avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Tapis de fitness Decathlon : la gamme Domyos, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Tapis de fitness Decathlon : la gamme Domyos, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Tapis de fitness Decathlon : la gamme Domyos ou comparaison avant/après, conditions reproductibles
+
+## tapis-fitness-pliable-epaisseur — Tapis de fitness pliable : épaisseur et sol
+Cluster : Renforcement
+
+1. Vue complète du produit Tapis de fitness pliable : épaisseur et sol sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Tapis de fitness pliable : épaisseur et sol avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Tapis de fitness pliable : épaisseur et sol, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Tapis de fitness pliable : épaisseur et sol, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Tapis de fitness pliable : épaisseur et sol ou comparaison avant/après, conditions reproductibles
+
+## tapis-fitness-pliable — Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement)
+Cluster : Sol & protection
+
+1. Vue complète du produit Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement) sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement) avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement), mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement), gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement) ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-darty — Vélo elliptique Darty : positionnement et choix
+Cluster : Cardio
+
+1. Vue complète du produit Vélo elliptique Darty : positionnement et choix sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo elliptique Darty : positionnement et choix avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo elliptique Darty : positionnement et choix, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo elliptique Darty : positionnement et choix, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo elliptique Darty : positionnement et choix ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-domyos — Vélo elliptique Domyos (Decathlon) : lequel choisir
+Cluster : Cardio
+
+1. Vue complète du produit Vélo elliptique Domyos (Decathlon) : lequel choisir sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo elliptique Domyos (Decathlon) : lequel choisir avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo elliptique Domyos (Decathlon) : lequel choisir, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo elliptique Domyos (Decathlon) : lequel choisir, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo elliptique Domyos (Decathlon) : lequel choisir ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-fait-maigrir — Le vélo elliptique fait-il maigrir le ventre ?
+Cluster : Cardio
+
+1. Vue complète du produit Le vélo elliptique fait-il maigrir le ventre ? sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Le vélo elliptique fait-il maigrir le ventre ? avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Le vélo elliptique fait-il maigrir le ventre ?, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Le vélo elliptique fait-il maigrir le ventre ?, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Le vélo elliptique fait-il maigrir le ventre ? ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-intersport — Vélo elliptique Intersport : comparer l'offre Exr
+Cluster : Cardio
+
+1. Vue complète du produit Vélo elliptique Intersport : comparer l'offre Exr sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo elliptique Intersport : comparer l'offre Exr avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo elliptique Intersport : comparer l'offre Exr, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo elliptique Intersport : comparer l'offre Exr, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo elliptique Intersport : comparer l'offre Exr ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-muscle — Vélo elliptique : quels muscles travaille-t-il
+Cluster : Cardio
+
+1. Vue complète du produit Vélo elliptique : quels muscles travaille-t-il sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo elliptique : quels muscles travaille-t-il avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo elliptique : quels muscles travaille-t-il, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo elliptique : quels muscles travaille-t-il, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo elliptique : quels muscles travaille-t-il ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-occasion — Vélo elliptique d'occasion : les vérifications avant achat
+Cluster : Cardio
+
+1. Vue complète du produit Vélo elliptique d'occasion : les vérifications avant achat sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo elliptique d'occasion : les vérifications avant achat avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo elliptique d'occasion : les vérifications avant achat, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo elliptique d'occasion : les vérifications avant achat, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo elliptique d'occasion : les vérifications avant achat ou comparaison avant/après, conditions reproductibles
+
+## velo-elliptique-pliable — Vélo elliptique pliable : ranger un cardio encombrant
+Cluster : Cardio
+
+1. Vue complète du produit Vélo elliptique pliable : ranger un cardio encombrant sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo elliptique pliable : ranger un cardio encombrant avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo elliptique pliable : ranger un cardio encombrant, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo elliptique pliable : ranger un cardio encombrant, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo elliptique pliable : ranger un cardio encombrant ou comparaison avant/après, conditions reproductibles
+
+## velo-pliable-interieur — Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement)
+Cluster : Cardio
+
+1. Vue complète du produit Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement) sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement) avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement), mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement), gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement) ou comparaison avant/après, conditions reproductibles
+

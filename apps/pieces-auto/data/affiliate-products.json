@@ -3,34 +3,112 @@
   "products": {
     "pieces-auto": {
       "ampoule-phare-homologation": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9",
-        "intention": "Ampoule H7 LED homologuée ECE (Philips Ultinon, Osram, Sinoparcel)",
-        "markdown": "[Ampoule H7 LED homologuée ECE](https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9",
+            "label": "Voir le produit recommandé",
+            "intention": "Ampoule H7 LED homologuée ECE (Philips Ultinon, Osram, Sinoparcel)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Ampoule H7 LED homologuée ECE (Philips Ultinon, Osram, Sinoparcel)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "plaquettes-freins-compatibilite": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/RIDEX-402B1202/dp/B092MZW94G",
-        "intention": "Plaquettes avant Peugeot 308 (RIDEX / Valeo / Ferodo selon immat)",
-        "markdown": "[Plaquettes avant Peugeot 308](https://www.amazon.fr/RIDEX-402B1202/dp/B092MZW94G)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/RIDEX-402B1202/dp/B092MZW94G",
+            "label": "Voir le produit recommandé",
+            "intention": "Plaquettes avant Peugeot 308 (RIDEX / Valeo / Ferodo selon immat)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/RIDEX-402B1202/dp/B092MZW94G",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Plaquettes avant Peugeot 308 (RIDEX / Valeo / Ferodo selon immat)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "pare-chocs-entretien": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/s?k=pare+chocs+avant+voiture",
-        "intention": "Pare-chocs avant (par réf véhicule)",
-        "markdown": "[Pare-chocs avant](https://www.amazon.fr/s?k=pare+chocs+avant+voiture)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=pare+chocs+avant+voiture",
+            "label": "Voir le produit recommandé",
+            "intention": "Pare-chocs avant (par réf véhicule)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=pare+chocs+avant+voiture",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Pare-chocs avant (par réf véhicule)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "changer-plaquettes-soi-meme-outils": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/Plaquettes-Compatible-GSX-R750-GSX1300R-GSXR1100W/dp/B0H4YM31D5",
-        "intention": "Plaquettes frein + outils changement (cale, clé)",
-        "markdown": "[Plaquettes frein + outils changement](https://www.amazon.fr/Plaquettes-Compatible-GSX-R750-GSX1300R-GSXR1100W/dp/B0H4YM31D5)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Plaquettes-Compatible-GSX-R750-GSX1300R-GSXR1100W/dp/B0H4YM31D5",
+            "label": "Voir le produit recommandé",
+            "intention": "Plaquettes frein + outils changement (cale, clé)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Plaquettes-Compatible-GSX-R750-GSX1300R-GSXR1100W/dp/B0H4YM31D5",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Plaquettes frein + outils changement (cale, clé)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "diagnostiquer-feux-defectueux": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9",
-        "intention": "Ampoule H7 LED homologuée ECE (diagnostic feux)",
-        "markdown": "[Ampoule H7 LED homologuée ECE](https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9",
+            "label": "Voir le produit recommandé",
+            "intention": "Ampoule H7 LED homologuée ECE (diagnostic feux)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ampoule-h7-led-homologu%C3%A9/s?k=ampoule+h7+led+homologu%C3%A9",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Ampoule H7 LED homologuée ECE (diagnostic feux)",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "controle-technique-voyage-long": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+urgence+voiture+long+course",
+            "label": "Voir le kit de secours",
+            "intention": "Kit urgence voyage longue distance (batterie, cric, chaînes)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+urgence+voiture",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit urgence voiture pour voyage long",
+            "tag": "dilaw-09-21"
+          }
+        }
       }
     }
   }

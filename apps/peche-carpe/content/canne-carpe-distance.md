@@ -33,6 +33,8 @@ La longueur de la canne joue aussi : 12 pieds reste la norme polyvalente, 13 pie
 
 ## 3. Compatibilité moulinet
 
+Un moulinet trop léger fatigue la canne ; trop lourd, il déséquilibre. Visez un ratio proche de la puissance de la canne. Voir le [guide complet du moulinet carpe](/moulinet-carpe-comment-choisir) et [canne + moulinet ensemble ou séparé](/ensemble-canne-carpe-moulinet).
+
 Un moulinet trop léger fatigue la canne ; trop lourd, il déséquilibre. Visez un ratio proche de la puissance de la canne (voir [[DONNÉE: recommandation moulinet par canne]]).
 
 Critères pratiques :

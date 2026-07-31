@@ -12,6 +12,8 @@ Le remplacement d'une ampoule de phare paraît anodin, mais c'est la conformité
 ## 1. Critères de choix de l'ampoule
 
 - **Type de culot** : défini par le modèle et l'année (H7, H4, H11, H1, HB3/HB4…). L'LED n'est pas toujours autorisé en remplacement d'une halogène d'origine.
+
+Pour un diagnostic de feux défectueux, voir [diagnostiquer des feux défectueux](/diagnostiquer-feux-defectueux).
 - **Température de couleur** : entre 4 300 K (blanc neutre) et 6 000 K (blanc froid). Au-delà, le rendu bleuté n'est généralement pas homologué pour la route.
 - **Puissance** : respecter la valeur d'origine. Une surpuissance sans faisceau adapté disperse la lumière.
 - **Marquage E** : la lettre dans un cercle (ex. **E1**, **E4**) atteste l'homologation européenne. Sans cela, l'ampoule est réservée au hors-piste / compétition.

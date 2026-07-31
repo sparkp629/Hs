@@ -20,3 +20,8 @@ Un écran qui affiche watts, rpm et temps suffit pour structurer une séance. Ce
 ## Notre réponse courte
 
 Privilégiez la résistance magnétique, mesurez le gabarit plié et vérifiez le suivi des watts.
+## Voir aussi
+
+- [rameur pliable](/rameur-pliable-epaisseur)
+- [tapis de fitness pliable](/tapis-fitness-pliable)
+

@@ -23,6 +23,8 @@ Les restrictions s'appliquent avant de choisir une date :
 
 ## 2. Niveaux et choix du parcours
 
+Le bon niveau évite les accidents et les mauvaises surprises. Pour d'autres activités encadrées, voir [parapente biplace : découvrir en vol accompagné](/parapente-biplace-decouverte).
+
 Le bon niveau évite les accidents et les mauvaises surprises :
 
 1. **Initiation (famille)** : marche aquatique, petits sauts optionnels, rappels courts. Adapté aux enfants.

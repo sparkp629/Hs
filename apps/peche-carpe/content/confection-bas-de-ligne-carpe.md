@@ -11,7 +11,7 @@ Le bas de ligne confectionné évite les retours et s'adapte à la conformation 
 
 ## Étapes clés
 
-- **Tube / line aligner** : guide l'eschage.
+- **Tube / line aligner** : guide l'eschage. Voir [monter son bas de ligne carpe](/base-de-ligne-carpe-montee).
 - **Noeud** : un noeud lâche (ou boucle) préserve la résistance.
 - **Esche** : taille selon l'appétit saisonnier.
 

@@ -1,7 +1,7 @@
-# Aquariophilie — site pilote
+# AutoGuide — site pilote
 
-Site de contenu SEO (Next.js 14, App Router, TypeScript) pour la niche **aquariophilie eau douce**.
-Premier site du portefeuille (voir `../../data/classement-final.md`).
+Site de contenu SEO (Next.js 14, App Router, TypeScript) pour la niche **pièces auto & entretien**.
+Site de suivi dans le portefeuille (voir `../../data/classement-final.md`).
 
 ## Fonctionnement
 - **Contenu** : fichiers Markdown dans `content/*.md` (frontmatter : `title`, `description`, `cluster`, `updated`).
@@ -12,7 +12,7 @@ Premier site du portefeuille (voir `../../data/classement-final.md`).
 
 ## Ajouter un article
 Créer `content/mon-article.md` avec le frontmatter. Il apparaît automatiquement (accueil + sitemap).
-Arborescence éditoriale cible : `../../data/content-architecture-aquariophilie.md`.
+Arborescence éditoriale cible : `../../data/content-architecture-pieces-auto.md`.
 
 ## Développement
 ```bash
@@ -22,5 +22,5 @@ npm run build   # build de production
 ```
 
 ## Déploiement Vercel
-App déployable seule (Root Directory = `apps/aquariophilie`). Renseigner le domaine dans `config.json`
+App déployable seule (Root Directory = `apps/pieces-auto`). Renseigner le domaine dans `config.json`
 et le tag d'affiliation avant mise en production. Ajouter un bandeau cookies si cookies non essentiels.

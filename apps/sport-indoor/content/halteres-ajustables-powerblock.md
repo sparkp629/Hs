@@ -19,4 +19,8 @@ PowerBlock utilise un sélecteur interne (manette) qui remplace une série de pa
 
 Les PowerBlock gagnent sur la compacité et la vitesse ; testez la prise carrée avant d'investir, et vérifiez la charge max.
 
+## Voir aussi
+
+- [haltères ajustables : guide complet](/halteres-ajustables)
+
 > Placeholders : modèle PowerBlock exact, charge max → `provenance` + `verifiedAt` ([[DONNÉE: PowerBlock ref X charge]]).

@@ -15,7 +15,7 @@ Le premier saut en parachute en tandem génère autant d'envie que d'angoisse. L
 
 ## 1. Avant de réserver
 
-Commencez par les limites (âge, poids, contre-indications médicales). Un centre sérieux refuse un participant hors limites à l'accueil, réservation payée ou non. Déclarez :
+Commencez par les limites (âge, poids, contre-indications médicales). Pour trouver votre centre par région, consultez [comment réserer un saut en parachute par département](/saut-parachute-reservation). Un centre sérieux refuse un participant hors limites à l'accueil, réservation payée ou non. Déclarez :
 
 - Grossesse, opération récente, problèmes cardiaques ou de dos.
 - Traitement anticoagulant ou tout ce qui pèse sur le certificat médical.

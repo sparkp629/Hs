@@ -4,7 +4,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
-APP_DIR="$ROOT/apps/aquariophilie"
+APP_DIR="$ROOT/apps/peche-carpe"
 ENV_FILE="$ROOT/.env"
 
 # 1) Charger le token depuis .env si présent

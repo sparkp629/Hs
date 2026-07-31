@@ -16,3 +16,9 @@ L'elliptique brûle de l'énergie en continu, sans choc articulaire. C'est un ou
 ## Notre réponse courte
 
 Le vélo elliptique contribue à maigrir par la dépense globale régulière ; le "ventre" répond au déficit calorique général, pas à un exercice local.
+
+## Voir aussi
+
+- [Halterès ajustables : guide complet](/halteres-ajustables)
+- [Rameur pliable : guide complet](/rameur-pliable-epaisseur)
+

@@ -23,4 +23,8 @@ Une trousse de secours sert si son contenu est complet et non périmé. Vérifie
 
 La trousse de secours doit être complète et non périmée ; une vérification semestrielle évite l'impasse le jour J.
 
+## Voir aussi
+
+- [sac d'urgence 72h](/sac-urgence-72h)
+
 > Placeholders : contenu exact trousse, dates → `provenance` + `verifiedAt` ([[DONNÉE: trousse secours contenu]]).

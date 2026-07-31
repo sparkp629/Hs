@@ -11,6 +11,8 @@ La pêche à la carpe (carp fishing) séduit par sa dimension stratégique : on 
 
 Privilégiez un **étang no-kill** pour débuter : le poisson est remis à l'eau, l'apprentissage se fait sans pression. Vérifiez la **réglementation** (saison, nuit autorisée ou non, nombre de cannes).
 
+Consultez l'[annuaire des étangs no-kill](/annuaire-etangs-nokill) pour repérer un spot près de chez vous.
+
 Quelques repères pour repérer un bon spot débutant :
 - **Accès simple** : parking proche, sentier stable, idéalement accès PMR.
 - **Carpodrome** : plan d'eau géré, poissons connus, ambiance pédagogique.
@@ -20,10 +22,10 @@ Quelques repères pour repérer un bon spot débutant :
 
 ## 2. Le matériel de base
 
-- **Canne 3 lbs** (livres de résistance) : polyvalente pour l'étang.
-- **Moulinet** à grande réserve (4000–6000) avec bon frein.
-- **Tresse + bas de ligne** : le bas de ligne protège le poisson (chevauchement).
-- **Bouillette** : amorce et esche selon la saison.
+- **Canne 3 lbs** (livres de résistance) : polyvalente pour l'étang. Voir [choisir sa canne à carpe](/canne-carpe-distance).
+- **Moulinet** à grande réserve (4000–6000) avec bon frein. Voir [choisir son moulinet carpe](/moulinet-carpe-comment-choisir).
+|- **Tresse + bas de ligne** : le bas de ligne protège le poisson (chevauchement). Voir [montage carpe en ligne](/confection-bas-de-ligne-carpe).
+|- **Bouillette** : amorce et esche selon la saison. Voir [bouillette : saison, parfums et amorçage](/bouillette-saison).
 
 Budget première setup : on peut démarrer avec du matériel d'entrée de gamme correct sans viser le haut de gamme. L'essentiel est la cohérence du montage, pas le prix.
 

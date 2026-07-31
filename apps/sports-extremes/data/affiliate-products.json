@@ -3,34 +3,54 @@
   "products": {
     "sports-extremes": {
       "saut-parachute-reservation": {
-        "type": "service-non-amazon",
-        "url": "",
-        "intention": "Saut tandem = prestation Viator/Wonderbox, pas produit Amazon -> CTA vers annuaire prestataires, pas Amazon",
-        "markdown": "[Saut tandem = prestation Viator/Wonderbox, pas produit Amazon -> CTA vers annuaire prestataires, pas Amazon]()"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "https://www.amazon.fr/Wonderbox-Coffret-cadeau-AVENTURE-EVASION/dp/B074CLWRYQ",
+            "label": "Voir le coffret Wonderbox saut en parachute",
+            "intention": "Saut tandem = prestation Viator/Wonderbox, pas produit Amazon"
+          }
+        }
       },
       "parapente-biplace-decouverte": {
-        "type": "service-non-amazon",
-        "url": "",
-        "intention": "Vol biplace = prestation locale, pas produit Amazon",
-        "markdown": "[Vol biplace = prestation locale, pas produit Amazon]()"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "https://www.amazon.fr/Wonderbox-Sport-Tendance-Extr%C3%AAme-Activit%C3%A9/dp/B0BBRZTHC3",
+            "label": "Voir le coffret Wonderbox parapente biplace",
+            "intention": "Vol biplace = prestation locale via Wonderbox"
+          }
+        }
       },
       "canyoning-encadrement": {
-        "type": "service-non-amazon",
-        "url": "",
-        "intention": "Canyoning encadré = prestation guide diplômé, pas produit Amazon",
-        "markdown": "[Canyoning encadré = prestation guide diplômé, pas produit Amazon]()"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "https://www.amazon.fr/Wonderbox-100-%C3%89motions-Coffret-Cadeau-Aventure/dp/B074CJ141C",
+            "label": "Voir le coffret Wonderbox canyoning",
+            "intention": "Canyoning encadré = prestation via Wonderbox"
+          }
+        }
       },
       "choisir-centre-parachute-region": {
-        "type": "service-non-amazon",
-        "url": "",
-        "intention": "Annuaire centres de saut par région = prestation, pas produit Amazon",
-        "markdown": "[Annuaire centres de saut par région = prestation, pas produit Amazon]()"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "https://www.amazon.fr/Wonderbox-activit%C3%A9s-Lambroghini-l%C3%A9lastique-h%C3%A9licopt%C3%A8re/dp/B074CK29BZ",
+            "label": "Voir le coffret Wonderbox évasion sportive",
+            "intention": "Annuaire/choix centre de saut via box cadeau"
+          }
+        }
       },
       "preparer-premier-saut-parachute": {
-        "type": "service-non-amazon",
-        "url": "",
-        "intention": "Préparation saut = contenu éditorial prestation, pas produit Amazon",
-        "markdown": "[Préparation saut = contenu éditorial prestation, pas produit Amazon]()"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "https://www.amazon.fr/Smartbox-Illusions-exp%C3%A9rience-bien-%C3%AAtre-personnes/dp/B07Z5LM72J",
+            "label": "Voir le coffret Smartbox premiers sauts",
+            "intention": "Préparation saut = expérience cadeau Smartbox"
+          }
+        }
       }
     }
   }

@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## Le bon plan d'eau près de chez soi
 
-Dans le Nord, les étangs à carpe se réservent et appliquent des règlements variables (no-kill, nb de cannes, nuit).
+Dans le Nord, les étangs à carpe se réservent et appliquent des règlements variables (no-kill, nb de cannes, nuit). Pour le guide général de choix, voir [l'annuaire étangs no-kill](/annuaire-etangs-nokill).
 
 ## Vérifier avant de partir
 

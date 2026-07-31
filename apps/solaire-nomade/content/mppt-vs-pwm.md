@@ -9,7 +9,7 @@ Le régulateur gère le flux panneau→batterie. MPPT et PWM ne sont pas équiva
 
 ## 1. MPPT
 
-Rendement ~95–98 % (estimé). Meilleur pour panneaux de puissance et batteries 12/24V.
+Rendement ~95–98 % (estimé). Meilleur pour panneaux de puissance et batteries [LiFePO4](/batterie-lifepo4) 12/24V. Intègrent dans le [kit solaire 200W](/kit-solaire-200w).
 
 > ⚠️ **Avertissement LiFePO4** : avant toute mention de produit, rappelons qu'une LiFePO4 doit être protégée contre la surcharge et le court-circuit (BMS obligatoire). Un régulateur de qualité participe à cette protection.
 

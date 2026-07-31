@@ -1,0 +1,139 @@
+{
+  "_comment": "URLs de PRODUITS/SERVICES identifiés pour chaque article (intention directe ou indirecte de l'internaute). Sources: recherches web réelles Amazon.fr (juillet 2026). À transformer en lien affilié via l'interface Amazon Partenaires (coller l'URL -> Amazon génère le lien avec ton tag), puis remplacer le champ 'url' par le lien tagué. Ne jamais inventer d'ASIN. Champs: type = 'produit' (dp/ASIN trouvé), 'recherche' (URL de recherche Amazon valide), 'service-non-amazon' (pas de produit Amazon pertinent -> pas de CTA Amazon).",
+  "products": {
+    "anti-blues": {
+      "lampe-luminotherapie-choix": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir le produit recommandé",
+            "intention": "Lampe luminothérapie 10 000 lux (Philips, Lumie, Beurer)"
+          },
+          "faq": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir les réponses & options",
+            "intention": "FAQ lampe luminothérapie 10 000 lux"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Lampe luminothérapie 10 000 lux (Philips, Lumie, Beurer)"
+          }
+        }
+      },
+      "couverture-lestee-bien-etre": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Good-Nite-Couverture-lest%C3%A9e-Anti-Stress/dp/B0D7MF2DZ5",
+            "label": "Voir le produit recommandé",
+            "intention": "Couverture lestée bien-être (5-10 kg)"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/couverture-lestee-15kg/s?k=couverture+lest%C3%A9e+15kg",
+            "label": "Voir les réponses & options",
+            "intention": "FAQ couverture lestée"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Good-Nite-Couverture-lest%C3%A9e-Anti-Stress/dp/B0D7MF2DZ5",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Couverture lestée bien-être (5-10 kg)"
+          }
+        }
+      },
+      "lampe-luminotherapie-marque": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir le produit recommandé",
+            "intention": "Lampe luminothérapie marque fiable"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/lampe-luminoth%C3%A9rapie/s?k=lampe+luminoth%C3%A9rapie",
+            "label": "Voir les réponses & options",
+            "intention": "FAQ lampe luminothérapie marque"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Lampe luminothérapie marque fiable"
+          }
+        }
+      },
+      "couverture-lestee-poids-15kg": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Feluna%C2%AE-XXL-Couverture-Lest%C3%A9e-155x200cm/dp/B08N1K57VZ",
+            "label": "Voir le produit recommandé",
+            "intention": "Couverture lestée 15 kg (8 kg)"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/couverture-lestee-15kg/s?k=couverture+lest%C3%A9e+15kg",
+            "label": "Voir les réponses & options",
+            "intention": "FAQ couverture 8 kg"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Feluna%C2%AE-XXL-Couverture-Lest%C3%A9e-155x200cm/dp/B08N1K57VZ",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Couverture lestée 15 kg (8 kg)"
+          }
+        }
+      },
+      "luminotherapie-hiver-difficile": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir le produit recommandé",
+            "intention": "Luminothérapie pour hiver difficile"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/lampe-luminoth%C3%A9rapie/s?k=lampe+luminoth%C3%A9rapie",
+            "label": "Voir les réponses & options",
+            "intention": "FAQ luminothérapie hiver"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Lampe-Luminoth%C3%A9rapie-10-000-Lux/dp/B09NNJQTWJ",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Luminothérapie pour hiver difficile"
+          }
+        }
+      },
+      "couverture-lestee-nuit-blanche": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Sivio-Couverture-lest%C3%A9e-pour-adulte/dp/B0CW9PVQZ8",
+            "label": "Voir le produit recommandé",
+            "intention": "Couverture lestée 6 kg pour nuit blanche"
+          },
+          "faq": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/couverture-lestee/s?k=couverture+lest%C3%A9e",
+            "label": "Voir les réponses & options",
+            "intention": "FAQ couverture nuit blanche"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Sivio-Couverture-lest%C3%A9e-pour-adulte/dp/B0CW9PVQZ8",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Couverture lestée 6 kg pour nuit blanche"
+          }
+        }
+      }
+    }
+  }
+}

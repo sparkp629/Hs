@@ -46,4 +46,10 @@ Le sac 72h couvre trois jours. Au-delà, il faut réapprovisionnement ou plan é
 
 Le matériel ne remplace pas une formation. Premiers secours, orientation, traitement de l'eau : formez-vous. Durée affichée = mesurée.
 
+## Voir aussi
+
+- [sac à dos de survie](/sac-dos-survie)
+- [liste de vérification trousse de secours](/trousse-secours-verification)
+- [couverture de survie](/couverture-survie)
+
 > Placeholders : contenance/poids par modèle → `provenance` + `verifiedAt` ([[DONNÉE: sac X poids kg]]).

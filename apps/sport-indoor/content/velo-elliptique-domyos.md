@@ -19,4 +19,8 @@ Decathlon (Domyos) couvre le vélo elliptique d'entrée à milieu de gamme, avec
 
 Pour un premier elliptique, visez la résistance magnétique et mesurez l'emprise au sol avant tout. Comparez ensuite l'amplitude du mouvement.
 
+## Voir aussi
+
+- [vélo elliptique : guide complet](/velo-elliptique-fait-maigrir)
+
 > Placeholders : modèle Domyos exact, charge max, dimensions → `provenance` + `verifiedAt` ([[DONNÉE: vélo elliptique Domyos ref X]]).

@@ -17,6 +17,8 @@ Les plaquettes de frein s'usent et se remplacent. La bonne pièce dépend de **v
 - **Étrier compatible** : vérifier que la plaquette s'insère sans cale ni usinage.
 - **Homologation** : privilégier les pièces portant une référence constructeur ou une marque certifiée (ECE R90 pour le freinage).
 
+Pour la procédure de remplacement complète, voir [changer ses plaquettes soi-même](/changer-plaquettes-soi-meme-outils).
+
 ## 2. Tableau de compatibilité
 
 | Véhicule (exemple) | Essieu | Référence indicative | Statut |

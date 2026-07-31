@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## Une approche différente du poste carpe
 
-La pêche « au coup » vise la carpe avec une canne feeder ou anglaise : dépose fine, détecteur de touche, détection immédiate. C'est une alternative au rush traditionnel, souvent plus discrète.
+La pêche « au coup » vise la carpe avec une canne feeder ou anglaise. Pour le choix de canne classique, voir [choisir sa canne à carpe](/canne-carpe-distance).
 
 ## Critères
 
@@ -17,6 +17,6 @@ La pêche « au coup » vise la carpe avec une canne feeder ou anglaise : dépos
 
 ## Notre réponse courte
 
-Pour la carpe au coup, privilégiez une canne feeder sensible et un scion progressif ; le détecteur électronique sécurise les touches discrètes.
+Pour la carpe au coup, privilégiez une canne feeder sensible et un scion progressif ; le détecteur électronique sécurise les touches discrètes. Pour le choix de canne classique, voir [choisir sa canne à carpe](/canne-carpe-distance).
 
 > Placeholders : référence exacte canne au coup, longueur, puissance → `provenance` + `verifiedAt` ([[DONNÉE: canne carpe au coup ref X]]).

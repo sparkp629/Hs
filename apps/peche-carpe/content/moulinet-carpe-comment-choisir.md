@@ -13,7 +13,7 @@ On parle de « taille » (ex. 4000, 5000, 6000) pour désigner la contenance et 
 
 - **4000–5000** : étangs rapprochés, cannes 3 lbs, confort maximal.
 - **6000–7000** : distance moyenne, bon compromis.
-- **8000+** : gros leurres lourds, grands lacs, réserve pour le combat au large.
+- **8000+** : gros leurres lourds, grands lacs, réserve pour le combat au large. Voir [quand le 8000 est justifié](/moulinet-carpe-8000).
 
 La bonne taille dépend de la **distance visée** et de la **puissance de la canne** : un 8000 sur une 3 lbs déséquilibre nettement.
 
@@ -50,6 +50,8 @@ Réglage de base : serrer le frein à environ [[DONNÉE: réglage frein par cann
 | Grand lac / lourd | 8000+ | 25–30 lb | Combat long |
 
 ## 6. Compatibilité avec la canne
+
+Un moulinet trop léger fatigue la canne ; trop lourd, il déséquilibre. Visez un ratio proche de la puissance de la canne. Voir [choisir sa canne à carpe](/canne-carpe-distance).
 
 Un moulinet trop léger fatigue la canne ; trop lourd, il déséquilibre. Visez un ratio proche de la puissance de la canne. L'équilibre se juge en main : le centre de gravité ne doit pas être collé au moulinet.
 

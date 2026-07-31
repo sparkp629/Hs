@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## La référence entrée de gamme
 
-Daiwa (Black Widow) propose des cannes carpe 12ft 3–3,5lb au bon rapport qualité/prix, souvent recommandées pour débuter en rush.
+Daiwa (Black Widow) propose des cannes carpe 12ft 3–3,5lb au bon rapport qualité/prix. Voir [comment choisir sa canne à carpe](/canne-carpe-distance).
 
 ## Choix
 
@@ -17,6 +17,6 @@ Daiwa (Black Widow) propose des cannes carpe 12ft 3–3,5lb au bon rapport quali
 
 ## Notre réponse courte
 
-La Daiwa Black Widow 12ft 3–3,5lb tient pour débuter ; montez en gamme seulement si distance et combat le justifient.
+La Daiwa Black Widow 12ft 3–3,5lb tient pour débuter ; montez en gamme seulement si distance et combat le justifient. Voir [matériel de base pour commencer](/etang-carpe-debutant).
 
 > Placeholders : référence Daiwa exacte, puissance, longueur → `provenance` + `verifiedAt` ([[DONNÉE: canne Daiwa ref X]]).

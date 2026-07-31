@@ -23,4 +23,9 @@ En coupure, l'éclairage devient critique. Une source fiable et rechargeable év
 
 L'éclairage de secours combine lampe + énergie rechargeable ; testez-le avant la saison, autonomie adaptée à la durée de coupure.
 
+## Voir aussi
+
+- [batterie portable de secours](/batterie-portable-secours)
+- [kit voiture hiver](/kit-voiture-hiver)
+
 > Placeholders : autonomie lampe, capacité recharge → `provenance` + `verifiedAt` ([[DONNÉE: éclairage secours autonomie]]).

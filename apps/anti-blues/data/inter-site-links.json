@@ -1,0 +1,79 @@
+{
+  "_comment": "Maillage inter-sites : liens contextuels entre niches selon la topologie de synergie validée. Chaque lien répond à la question : 'Est-ce que le lecteur de cet article pourrait avoir ce problème-là aussi ?'",
+  "_version": "2.0 - articles manquants créés (11/11)",
+  "inter_site_links": {
+    "anti-blues": {
+      "couverture-lestee-bien-etre": [
+        { "target_site": "solaire-nomade", "target_slug": "kit-solaire-hiver-camping-car", "anchor": "Autonomie énergétique en hiver", "context": "Pour une nuit en camping-car sans réseau, un kit solaire garantit une autonomie complète.", "type": "contextuel" }
+      ],
+      "lampe-luminotherapie-choix": [
+        { "target_site": "solaire-nomade", "target_slug": "kit-solaire-hiver-camping-car", "anchor": "Équipement solaire hivernal", "context": "En complément de la luminothérapie, un kit solaire vous garantit un éclairage autonome.", "type": "contextuel" },
+        { "target_site": "sport-indoor", "target_slug": "entrainement-interieur-hiver", "anchor": "Fitness à l'intérieur en hiver", "context": "Pour rester actif à l'intérieur pendant les longues nuits d'hiver, combinez luminothérapie et sport indoor.", "type": "contextuel" }
+      ],
+      "luminotherapie-hiver-difficile": [
+        { "target_site": "solaire-nomade", "target_slug": "autonomie-electrique-winter-van", "anchor": "Autonomie électrique en hiver", "context": "La luminothérapie intérieure se complète avec une autonomie solaire pour vos déplacements hivernaux.", "type": "contextuel" },
+        { "target_site": "sport-indoor", "target_slug": "entrainement-interieur-hiver", "anchor": "Rester actif en hiver", "context": "La luminothérapie se complète avec un entraînement indoor pour combattre la morosité hivernale.", "type": "contextuel" }
+      ]
+    },
+    "solaire-nomade": {
+      "kit-solaire-200w": [
+        { "target_site": "survivalisme", "target_slug": "kit-urgence-voiture-hiver", "anchor": "Kit urgence hiver", "context": "Un kit solaire nomade double de kit urgence pour votre voiture en hiver.", "type": "complementaire" }
+      ],
+      "kit-solaire-hiver-camping-car": [
+        { "target_site": "survivalisme", "target_slug": "kit-urgence-voiture-hiver", "anchor": "Kit urgence pour voiture en hiver", "context": "Un kit solaire nomade est aussi un kit de survie : préparez votre voiture pour l'hiver.", "type": "contextuel" },
+        { "target_site": "sports-extremes", "target_slug": "kit-urgence-voyage-extreme", "anchor": "Kit urgence outdoor", "context": "Pour un voyage extrême, un kit solaire complète votre équipement de survie.", "type": "complementaire" }
+      ],
+      "autonomie-electrique-winter-van": [
+        { "target_site": "sport-indoor", "target_slug": "entrainement-interieur-hiver", "anchor": "Entraînement à l'intérieur avec autonomie", "context": "Rester équipé d'électricité solaire complète votre routine fitness intérieure.", "type": "complementaire" },
+        { "target_site": "survivalisme", "target_slug": "kit-urgence-voiture-hiver", "anchor": "Préparation hiver complète", "context": "L'autonomie électrique en hiver inclut un kit urgence voiture pour la sécurité.", "type": "complementaire" }
+      ],
+      "kit-solar-camping-car-setup": [
+        { "target_site": "survivalisme", "target_slug": "kit-urgence-voyage-extreme", "anchor": "Kit urgence outdoor", "context": "Un bon installation solaire camping-car setup nécessite aussi un kit urgence pour les voyages extrêmes.", "type": "complementaire" }
+      ]
+    },
+    "survivalisme": {
+      "kit-urgence-voiture-hiver": [
+        { "target_site": "peche-carpe", "target_slug": "peche-en-milieu-sauvage", "anchor": "Pêche durable en milieu sauvage", "context": "Un kit de survie inclut l'accès à des sources alimentaires : la pêche responsable.", "type": "complementaire" },
+        { "target_site": "solaire-nomade", "target_slug": "kit-solaire-hiver-camping-car", "anchor": "Autonomie solaire hiver", "context": "Dans un hiver difficile, un kit solaire garantit l'éclairage et la recharge d'urgence.", "type": "contextuel" }
+      ],
+      "kit-urgence-voyage-extreme": [
+        { "target_site": "survivalisme", "target_slug": "survie-en-milieu-isole", "anchor": "Stratégie d'attente", "context": "Un kit urgence voyage extreme doit être couplé à une stratégie de survie en milieu isolé.", "type": "contextuel" },
+        { "target_site": "sports-extremes", "target_slug": "preparer-premier-saut-parachute", "anchor": "Préparation sécurisée", "context": "Pour une activité extrême, un kit urgence complet est indispensable.", "type": "complementaire" }
+      ],
+      "survie-en-milieu-isole": [
+        { "target_site": "peche-carpe", "target_slug": "peche-en-milieu-sauvage", "anchor": "Source d'alimentation naturelle", "context": "En survie, la pêche en milieu sauvage devient une compétence essentielle.", "type": "contextuel" },
+        { "target_site": "solaire-nomade", "target_slug": "kit-solaire-camping-car-setup", "anchor": "Installation solaire nomade", "context": "Un système solaire nomade complète votre survie en milieu isolé.", "type": "complementaire" }
+      ]
+    },
+    "peche-carpe": {
+      "peche-en-milieu-sauvage": [
+        { "target_site": "survivalisme", "target_slug": "survie-en-milieu-isole", "anchor": "Survie en milieu isolé", "context": "La pêche en autonomie est une compétence essentielle en survie. Découvrez la suite de l'expérience.", "type": "contextuel" },
+        { "target_site": "sports-extremes", "target_slug": "kit-urgence-voyage-extreme", "anchor": "Kit urgence outdoor", "context": "Pour une pêche en milieu sauvage, un kit urgence voyage extreme est recommandé.", "type": "complementaire" }
+      ]
+    },
+    "sport-indoor": {
+      "entrainement-interieur-hiver": [
+        { "target_site": "anti-blues", "target_slug": "lampe-luminotherapie-choix", "anchor": "Luminothérapie pour l'hiver", "context": "Votre routine fitness intérieure se complète avec une lampe de luminothérapie pour combattre la morosité hivernale.", "type": "contextuel" },
+        { "target_site": "solaire-nomade", "target_slug": "autonomie-electrique-winter-van", "anchor": "Éclairage autonome", "context": "Un kit solaire garantit un éclairage autonome pour vos séances de sport indoor en hiver.", "type": "contextuel" }
+      ]
+    },
+    "pieces-auto": {
+      "controle-technique-voyage-long": [
+        { "target_site": "solaire-nomade", "target_slug": "kit-solar-camping-car-setup", "anchor": "Kit solaire pour camping-car", "context": "Votre véhicule préparé au voyage longue distance peut être équipé d'un kit solaire pour l'autonomie.", "type": "complementaire" },
+        { "target_site": "survivalisme", "target_slug": "kit-urgence-voiture-hiver", "anchor": "Kit urgence voiture hiver", "context": "Un voyage longue distance nécessite aussi un kit urgence voiture hiver pour la sécurité.", "type": "complementaire" }
+      ]
+    },
+    "aquariophilie": {
+      "filtre-externe-aquarium": [
+        { "target_site": "anti-blues", "target_slug": "couverture-lestee-bien-etre", "anchor": "Bien-être et relax", "context": "Le stress réduit par le regard de votre aquarium se complète avec les bénéfices de la couverture lestée.", "type": "contextuel" },
+        { "target_site": "survivalisme", "target_slug": "eau-courante-filtrer-randonnee", "anchor": "Filtration d'eau", "context": "Les principes de filtration d'un aquarium externe s'appliquent à la filtration d'eau en milieu naturel.", "type": "contextuel" }
+      ]
+    },
+    "sports-extremes": {
+      "saut-parachute-reservation": [
+        { "target_site": "survivalisme", "target_slug": "kit-urgence-voyage-extreme", "anchor": "Kit urgence pour activités extrêmes", "context": "Préparez votre séjour extrême avec un kit de survie adapté.", "type": "complementaire" },
+        { "target_site": "survivalisme", "target_slug": "survie-en-milieu-isole", "anchor": "Survie en zone isolée", "context": "Un saut en parachute peut vous amener en milieu isolé : préparez-vous avec nos conseils de survie.", "type": "contextuel" }
+      ]
+    }
+  }
+}

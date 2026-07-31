@@ -49,4 +49,9 @@ Eau filtrée disponible ÷ consommation réelle. Un adulte compte environ 3 L/jo
 
 Le matériel ne remplace pas une formation. Premiers secours, reconnaissance des sources, traitement de l'eau : suivez une formation reconnue avant de compter sur ce seul équipement.
 
+## Voir aussi
+
+- [filtre à eau par gravité](/filtre-eau-gravitaire)
+- [filtrer l'eau courante en randonnée](/eau-courante-filtrer-randonnee)
+
 > Placeholders : volume/débit par modèle → `provenance` + `verifiedAt` ([[DONNÉE: filtre X volume L]], [[DONNÉE: débit modèle Y]]).

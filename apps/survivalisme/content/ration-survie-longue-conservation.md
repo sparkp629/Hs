@@ -19,4 +19,9 @@ La réserve alimentaire longue conservation se décline en lyophilisé, conserve
 
 La réserve longue conservation s'adapte à l'eau et à la chaleur dispo ; vérifiez durée mesurée et apport kcal, pas le seul slogan.
 
+## Voir aussi
+
+- [lyophilisé 25 ans](/lyophilise-25-ans)
+- [ration de survie 25 ans](/ration-survie-25-ans)
+
 > Placeholders : durée/apport par produit → `provenance` + `verifiedAt` ([[DONNÉE: ration longue conservation durée]]).

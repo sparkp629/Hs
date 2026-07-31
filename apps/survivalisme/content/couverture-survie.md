@@ -19,4 +19,9 @@ La couverture de survie (drap argenté) limite la perte de chaleur par rayonneme
 
 La couverture de survie limite la perte de chaleur en attente ; elle complète, ne remplace pas, un vêtement adapté.
 
+## Voir aussi
+
+- [sac d'urgence 72h](/sac-urgence-72h)
+- [kit voiture hiver](/kit-voiture-hiver)
+
 > Placeholders : température min couverte → `provenance` + `verifiedAt` ([[DONNÉE: couverture survie temp]]).

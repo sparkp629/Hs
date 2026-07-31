@@ -1,17 +1,17 @@
 {
   "name": "SurvieGuide",
-  "niche": "SurvieGuide",
-  "domain": "https://survieguide.example",
+  "niche": "Survie & autonomie",
+  "domain": "https://survie.example",
   "locale": "fr-FR",
-  "tagline": "SurvieGuide - guides",
-  "description": "Guides pratiques pour SurvieGuide.",
+  "tagline": "Guides survie & autonomie",
+  "description": "Préparer son kit de survie, filtres à eau, couvertures, batterie de secours : conseils sans ambiance.",
   "affiliate": {
-    "amazon_tag": "TODO-amazon-tag",
+    "amazon_tag": "dilaw-09-21",
     "disclosure": "En tant que Partenaire d’Amazon, SurvieGuide est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."
   },
   "legal": {
     "editeur": "TODO — Nom / société",
-    "contact": "TODO@survieguide.example",
+    "contact": "TODO@survie.example",
     "hebergeur": "Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA"
   }
 }

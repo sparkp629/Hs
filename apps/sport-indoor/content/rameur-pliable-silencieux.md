@@ -18,3 +18,7 @@ Mécanique : qualité des roulements, stabilité du cadre. Un rail mal fixé tra
 ## Notre réponse courte
 
 Pour un appartement, la résistance magnétique est le choix silencieux par défaut ; vérifiez aussi la stabilité au sol.
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+

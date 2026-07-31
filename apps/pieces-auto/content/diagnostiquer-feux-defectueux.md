@@ -38,6 +38,8 @@ Un feu défectueux n'implique pas toujours une ampoule grillée. La méthode de 
 ## 4. Critères de choix de l'ampoule de remplacement
 
 - **Type de culot** conforme au modèle.
+
+Pour le choix complet et le réglage du faisceau, voir [remplacer une ampoule et homologation](/ampoule-phare-homologation).
 - **Marquage E** obligatoire pour la route.
 - **Température** ≤ 6 000 K pour l'homologation routière.
 - **Paire** recommandée.

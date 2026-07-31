@@ -16,14 +16,16 @@ La bouillette est l'esche reine de la carpe. Son efficacité dépend autant du p
 
 Le choix du parfum n'est pas une science exacte : il suit la température de l'eau et l'appétit du poisson. En eau froide, les profils « nourish » (poisson, crustacé) souvent mieux ; en eau chaude, les profils fruités tiennent mieux.
 
-## 2. Amorçage raisonné
+## Amorçage raisonné
 
 Amorcer, c'est créer un spot que le poisson visite régulièrement. Pas besoin de tonnes : la régularité bat le volume.
 
 Principes :
 - **Cohérence** : même spot, même profil, sur plusieurs sessions.
-- **Dosage** : commencer léger, observer, ajuster. Mieux vaut sous-amorcer que saturer.
+- **Dosage** : commencer léger, observer, ajuster.
 - **Présentation** : l'esche doit se détacher de l'amorce, pas se noyer dedans.
+
+Voir aussi [le guide du bas de ligne carpe](/base-de-ligne-carpe-montee) pour la présentation.
 
 ## 3. Erreurs de débutant
 

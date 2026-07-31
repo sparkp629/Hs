@@ -18,3 +18,7 @@ L'elliptique sollicite en chaîne : poussée des jambes, travail des fessiers, t
 ## Notre réponse courte
 
 L'elliptique travaille jambes, fessiers et bras sans choc ; l'intensité se règle par la résistance, pas par le poids porté.
+## Voir aussi
+
+- [vélo elliptique : guide complet](/velo-elliptique-fait-maigrir)
+

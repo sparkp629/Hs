@@ -1,0 +1,17 @@
+{
+  "name": "AntiBlues",
+  "niche": "Dépression saisonnière & bien-être hiver (matériel)",
+  "domain": "https://antiblues.example",
+  "locale": "fr-FR",
+  "tagline": "Lampes luminothérapie et couvertures lestées pour traverser l'hiver sereinement",
+  "description": "Guides indépendants pour choisir une lampe luminothérapie ou une couverture lestée adaptée à votre hiver. Matériel, tests et conseils sans allégation médicale.",
+  "affiliate": {
+    "amazon_tag": "dilaw-09-21",
+    "disclosure": "En tant que Partenaire d'Amazon, AntiBlues est rémunéré pour les achats éligibles. Les liens concernés sont signalés ; cela ne modifie pas votre prix."
+  },
+  "legal": {
+    "editeur": "TODO — Nom / société",
+    "contact": "TODO@antiblues.example",
+    "hebergeur": "Vercel Inc., 340 S Lemon Ave #4133, Walnut, CA 91789, USA"
+  }
+}

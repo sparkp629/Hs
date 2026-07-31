@@ -3,47 +3,365 @@
   "products": {
     "survivalisme": {
       "filtre-eau-survie": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/-/en/Purewell/dp/B0FNMH8VNC",
-        "intention": "Filtre eau survie 0.01 micron (Purewell, Bachgold)",
-        "markdown": "[Filtre eau survie 0.01 micron](https://www.amazon.fr/-/en/Purewell/dp/B0FNMH8VNC)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/-/en/Purewell/dp/B0FNMH8VNC",
+            "label": "Voir le produit recommandé",
+            "intention": "Filtre eau survie 0.01 micron (Purewell, Bachgold)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/-/en/Purewell/dp/B0FNMH8VNC",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Filtre eau survie 0.01 micron (Purewell, Bachgold)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "lyophilise-25-ans": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans",
-        "intention": "Ration lyophilisée 25 ans (Rationbox, Emergency Food)",
-        "markdown": "[Ration lyophilisée 25 ans](https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans",
+            "label": "Voir le produit recommandé",
+            "intention": "Ration lyophilisée 25 ans (Rationbox, Emergency Food)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Ration lyophilisée 25 ans (Rationbox, Emergency Food)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "sac-urgence-72h": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/durgence-personnes-catastrophes-naturelles-situations/dp/B0FBXMYSW6",
-        "intention": "Sac d'urgence 72h complet",
-        "markdown": "[Sac d'urgence 72h complet](https://www.amazon.fr/durgence-personnes-catastrophes-naturelles-situations/dp/B0FBXMYSW6)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/durgence-personnes-catastrophes-naturelles-situations/dp/B0FBXMYSW6",
+            "label": "Voir le produit recommandé",
+            "intention": "Sac d'urgence 72h complet",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/durgence-personnes-catastrophes-naturelles-situations/dp/B0FBXMYSW6",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Sac d'urgence 72h complet",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "eau-courante-filtrer-randonnee": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/Sawyer-Mini-water-filter-system/dp/B00UJHLMJW",
-        "intention": "Filtre à eau nomade / paille filtrante randonnée (Sawyer, LifeStraw)",
-        "markdown": "[Filtre à eau nomade / paille filtrante randonnée](https://www.amazon.fr/Sawyer-Mini-water-filter-system/dp/B00UJHLMJW)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Sawyer-Mini-water-filter-system/dp/B00UJHLMJW",
+            "label": "Voir le produit recommandé",
+            "intention": "Filtre à eau nomade / paille filtrante randonnée (Sawyer, LifeStraw)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Sawyer-Mini-water-filter-system/dp/B00UJHLMJW",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Filtre à eau nomade / paille filtrante randonnée (Sawyer, LifeStraw)",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
       "liste-courses-preparation-crise": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie",
-        "intention": "Rations de survie / lyophilisé / conserves pour préparation crise",
-        "markdown": "[Rations de survie / lyophilisé / conserves pour préparation crise](https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie",
+            "label": "Voir le produit recommandé",
+            "intention": "Rations de survie / lyophilisé / conserves pour préparation crise",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ration-de-survie/s?k=ration+de+survie",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Rations de survie / lyophilisé / conserves pour préparation crise",
+            "tag": "dilaw-09-21"
+          }
+        }
       },
-      "kit-urgence-familial": { "type": "recherche", "url": "https://www.amazon.fr/s?k=kit+d%27urgence+familial", "intention": "Kit d'urgence familial", "markdown": "[Kit d'urgence familial](https://www.amazon.fr/s?k=kit+d%27urgence+familial)" },
-      "reserve-eau-survie": { "type": "recherche", "url": "https://www.amazon.fr/s?k=r%C3%A9serve+eau+survie", "intention": "Réserve d'eau survie", "markdown": "[Réserve d'eau survie](https://www.amazon.fr/s?k=r%C3%A9serve+eau+survie)" },
-      "kit-voiture-hiver": { "type": "recherche", "url": "https://www.amazon.fr/s?k=kit+voiture+hiver", "intention": "Kit voiture hiver", "markdown": "[Kit voiture hiver](https://www.amazon.fr/s?k=kit+voiture+hiver)" },
-      "batterie-portable-secours": { "type": "recherche", "url": "https://www.amazon.fr/s?k=batterie+portable+secours", "intention": "Batterie portable de secours", "markdown": "[Batterie portable de secours](https://www.amazon.fr/s?k=batterie+portable+secours)" },
-      "trousse-secours-verification": { "type": "recherche", "url": "https://www.amazon.fr/s?k=trousse+de+secours", "intention": "Trousse de secours", "markdown": "[Trousse de secours](https://www.amazon.fr/s?k=trousse+de+secours)" },
-      "ration-survie-25-ans": { "type": "recherche", "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans", "intention": "Ration de survie 25 ans", "markdown": "[Ration de survie 25 ans](https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans)" },
-      "kit-survie-complet": { "type": "recherche", "url": "https://www.amazon.fr/s?k=kit+de+survie+complet", "intention": "Kit de survie complet", "markdown": "[Kit de survie complet](https://www.amazon.fr/s?k=kit+de+survie+complet)" },
-      "ration-survie-longue-conservation": { "type": "recherche", "url": "https://www.amazon.fr/s?k=ration+survie+longue+conservation", "intention": "Ration survie longue conservation", "markdown": "[Ration survie longue conservation](https://www.amazon.fr/s?k=ration+survie+longue+conservation)" },
-      "eclairage-secours": { "type": "recherche", "url": "https://www.amazon.fr/s?k=%C3%A9clairage+de+secours", "intention": "Éclairage de secours", "markdown": "[Éclairage de secours](https://www.amazon.fr/s?k=%C3%A9clairage+de+secours)" },
-      "sac-dos-survie": { "type": "recherche", "url": "https://www.amazon.fr/s?k=sac+%C3%A0+dos+survie", "intention": "Sac à dos de survie", "markdown": "[Sac à dos de survie](https://www.amazon.fr/s?k=sac+%C3%A0+dos+survie)" },
-      "filtre-eau-gravitaire": { "type": "recherche", "url": "https://www.amazon.fr/s?k=filtre+eau+gravitaire", "intention": "Filtre à eau par gravité", "markdown": "[Filtre à eau par gravité](https://www.amazon.fr/s?k=filtre+eau+gravitaire)" },
-      "couverture-survie": { "type": "recherche", "url": "https://www.amazon.fr/s?k=couverture+de+survie", "intention": "Couverture de survie", "markdown": "[Couverture de survie](https://www.amazon.fr/s?k=couverture+de+survie)" }
+      "kit-urgence-familial": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+d%27urgence+familial",
+            "label": "Voir le produit recommandé",
+            "intention": "Kit d'urgence familial",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+d%27urgence+familial",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit d'urgence familial",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "reserve-eau-survie": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=r%C3%A9serve+eau+survie",
+            "label": "Voir le produit recommandé",
+            "intention": "Réserve d'eau survie",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=r%C3%A9serve+eau+survie",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Réserve d'eau survie",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "kit-voiture-hiver": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+voiture+hiver",
+            "label": "Voir le produit recommandé",
+            "intention": "Kit voiture hiver",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+voiture+hiver",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit voiture hiver",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "batterie-portable-secours": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=batterie+portable+secours",
+            "label": "Voir le produit recommandé",
+            "intention": "Batterie portable de secours",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=batterie+portable+secours",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Batterie portable de secours",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "trousse-secours-verification": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=trousse+de+secours",
+            "label": "Voir le produit recommandé",
+            "intention": "Trousse de secours",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=trousse+de+secours",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Trousse de secours",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "ration-survie-25-ans": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans",
+            "label": "Voir le produit recommandé",
+            "intention": "Ration de survie 25 ans",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ration-de-survie-25-ans/s?k=ration+de+survie+25+ans",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Ration de survie 25 ans",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "kit-survie-complet": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+de+survie+complet",
+            "label": "Voir le produit recommandé",
+            "intention": "Kit de survie complet",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+de+survie+complet",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit de survie complet",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "ration-survie-longue-conservation": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=ration+survie+longue+conservation",
+            "label": "Voir le produit recommandé",
+            "intention": "Ration survie longue conservation",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=ration+survie+longue+conservation",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Ration survie longue conservation",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "eclairage-secours": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=%C3%A9clairage+de+secours",
+            "label": "Voir le produit recommandé",
+            "intention": "Éclairage de secours",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=%C3%A9clairage+de+secours",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Éclairage de secours",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "sac-dos-survie": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=sac+%C3%A0+dos+survie",
+            "label": "Voir le produit recommandé",
+            "intention": "Sac à dos de survie",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=sac+%C3%A0+dos+survie",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Sac à dos de survie",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "filtre-eau-gravitaire": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=filtre+eau+gravitaire",
+            "label": "Voir le produit recommandé",
+            "intention": "Filtre à eau par gravité",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=filtre+eau+gravitaire",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Filtre à eau par gravité",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "couverture-survie": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/couverture-de-survie/s?k=couverture+de+survie",
+            "label": "Voir le produit recommandé",
+            "intention": "Couverture de survie",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/couverture-de-survie/s?k=couverture+de+survie",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Couverture de survie",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "kit-urgence-voiture-hiver": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/kit-voiture-hiver/s?k=kit+voiture+hiver",
+            "label": "Voir le kit urgence hiver complet",
+            "intention": "Kit urgence voiture hiver (chaînes, couverture, batterie)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/kit-voiture-hiver/s?k=kit+voiture+hiver",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit urgence voiture hiver",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "kit-urgence-voyage-extreme": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+urgence+randonnee+survie",
+            "label": "Voir le kit urgence outdoor",
+            "intention": "Kit urgence voyage extreme (survie, eau, feu)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+urgence+randonnee+survie",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit urgence voyage extreme",
+            "tag": "dilaw-09-21"
+          }
+        }
+      },
+      "survie-en-milieu-isole": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+survie+milieu+isol%C3%A9",
+            "label": "Voir le kit de survie minimal",
+            "intention": "Kit survie en milieu isolé (abri, feu, eau)",
+            "tag": "dilaw-09-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=kit+survie+milieu+isol%C3%A9",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit survie en milieu isolé",
+            "tag": "dilaw-09-21"
+          }
+        }
+      }
     }
   }
 }

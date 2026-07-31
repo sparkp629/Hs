@@ -19,3 +19,7 @@ La résistance magnétique reste la plus discrète. Évitez la résistance à ai
 ## Notre réponse courte
 
 Pour un studio, privilégiez un modèle range-sous-le-lit en résistance magnétique, et pesez le poids à manipuler au quotidien.
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+

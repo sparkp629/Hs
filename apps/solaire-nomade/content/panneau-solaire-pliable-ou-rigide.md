@@ -21,10 +21,10 @@ Transportable, posable au sol pour suivre le soleil, plus cher au watt et moins 
 
 ## 4. Critères de choix
 
-- **Rendement au m²** : rigide > pliable (estimé [[DONNÉE: rendement rigide %]] vs [[DONNÉE: rendement pliable %]]).
+| **Rendement au m²** : rigide > pliable (estimé [[DONNÉE: rendement rigide %]] vs [[DONNÉE: rendement pliable %]]). Voir [choisir son régulateur MPPT/PWM](/mppt-vs-pwm).
 - **Mobilité** : pliable pour pose au sol, rigide pour fixe.
 - **Budget** : rigide moins cher au watt.
-- **Pose** : toit (rigide) vs campement (pliable).
+| **Pose** : toit (rigide) vs campement (pliable). Voir [installation solaire van](/entretien-installation-solaire-van) pour le câblage et les fixes.
 
 ## 5. Dimensionnement avec marge
 

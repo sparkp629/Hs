@@ -5,7 +5,7 @@ cluster: "Matériel carpe"
 updated: "2026-07-28"
 ---
 
-Le bas de ligne est le dernier maillon entre vous et le poisson. Il conditionne la **présentation de l'esche**, la **discétion** et la **sécurité** (élingue, décrocheur). Bien monté, il améliore le ferrage sans stresser le poisson.
+Le bas de ligne est le dernier maillon entre vous et le poisson. Voir [confection pas à pas](/confection-bas-de-ligne-carpe) pour monter son propre montage.
 
 ## 1. Les matériaux
 

@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## L'appât suit la température
 
-La carpe mange moins en eau froide. Le parfum et la taille de l'esche doivent s'adapter à l'activité du poisson.
+La carpe mange moins en eau froide. Le parfum et la taille de l'esche doivent s'adapter à l'activité du poisson. Pour le matériel de base, voir [commencer la pêche à la carpe](/etang-carpe-debutant).
 
 ## Selon la saison
 

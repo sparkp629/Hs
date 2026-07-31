@@ -19,4 +19,8 @@ Un jeu ajustable 2-20 kg couvre du renforcement léger à l'effort intense sans 
 
 Les haltères ajustables 20 kg tiennent pour la progression complète ; privilégiez un sélecteur fiable et un bloc stable au poignet.
 
+## Voir aussi
+
+- [haltères ajustables : guide complet](/halteres-ajustables)
+
 > Placeholders : modèle exact, pas de 2-20 kg confirmé → `provenance` + `verifiedAt` ([[DONNÉE: haltères ajustables 20kg ref X]]).

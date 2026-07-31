@@ -20,3 +20,7 @@ On peut compresser la console et le design. On ne compresse pas la solidité du 
 ## Notre réponse courte
 
 Le rameur pliable pas cher tient la route avec résistance magnétique et charge max confirmée ; au-delà, le confort s'effondre.
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+

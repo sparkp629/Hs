@@ -10,3 +10,7 @@ out/
 next-env.d.ts
 .tsbuildinfo
 .claude-data/
+.env
+
+.env
+.qwen_chat.json

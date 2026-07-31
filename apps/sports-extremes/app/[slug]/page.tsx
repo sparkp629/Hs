@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { InterSiteLinks } from "@/components/InterSiteLinks";
 import type { Metadata } from "next";
 import { getAllSlugs, getArticle } from "@/lib/content";
 import { pageMetadata, articleJsonLd } from "@/lib/seo";
@@ -6,7 +7,16 @@ import { AffiliateDisclosure } from "@/components/AffiliateDisclosure";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import Link from "next/link";
 import { ArticleEnhancements } from "@/components/ArticleEnhancements";
-import { merchantLink } from "@/lib/affiliate";
+import { merchantLink, ctaLabel } from "@/lib/affiliate";
+// === Stratégie CTA multiple - injecté par système d'orchestration ===
+const CTA_BLOCKS: Record<string, string[]> = {
+  "sports-extremes": ["critiques_de_choix", "conclusion"],
+};
+const CTA_TITLES: Record<string, { eyebrow: string; title: string; text: string }> = {
+  critiques_de_choix: { eyebrow: "Matériel testé · Amazon", title: "Notre sélection éditoriale", text: "Voici le matériel que nous avons retenu après comparaison des critères pratiques et du rapport qualité/prix." },
+  conclusion: { eyebrow: "Lien rémunéré · Amazon", title: "Besoin de passer à l'action ?", text: "Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide." }
+};
+// === Fin stratégie CTA ===
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -38,18 +48,30 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       <ArticleEnhancements slug={article.slug} title={article.title} description={article.description} />
       <div dangerouslySetInnerHTML={{ __html: article.html }} />
       {(() => {
-        const serviceSlugs = ["saut-parachute-reservation", "parapente-biplace-decouverte", "canyoning-encadrement"];
-        const isService = serviceSlugs.includes(article.slug);
-        return (
-          <AffiliateCta
-            eyebrow={isService ? "Prestation encadrée" : "Lien rémunéré · Amazon"}
-            title={isService ? "Prêt à réserver votre activité ?" : "Besoin de passer à l’action ?"}
-            text={isService ? "Comparez les prestataires certifiés (brevet d’État, avis vérifiés) avant de réserver votre session." : "Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide."}
-            href={merchantLink(article.slug)}
-            label="Voir le prix et la disponibilité"
-          />
-        );
+        const blocks = CTA_BLOCKS["sports-extremes"] || [];
+        return blocks
+          .filter((b) => {
+            const link = merchantLink(article.slug, b, "sports-extremes");
+            return link && link.length > 0;
+          })
+          .map((b) => {
+            const link = merchantLink(article.slug, b, "sports-extremes");
+            const label = ctaLabel(article.slug, b, "sports-extremes");
+            const { eyebrow, title, text } = CTA_TITLES[b] || CTA_TITLES["conclusion"];
+            return (
+              <AffiliateCta
+                key={b}
+                block={b}
+                eyebrow={eyebrow}
+                title={title}
+                text={text}
+                href={link}
+                label={label}
+              />
+            );
+          });
       })()}
+      <InterSiteLinks slug={article.slug} siteKey="sports-extremes" />
     </article>
     <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/parapente-biplace-decouverte"><small>À lire aussi</small><strong>Découvrir le parapente en biplace</strong><span>Voir le guide →</span></Link></aside>
     </div>

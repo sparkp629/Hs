@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## L'option d'entrée
 
-Decathlon (Caperlan) propose des cannes carpe 10ft d'entrée de gamme, souvent au meilleur prix pour tester la pratique sans investir.
+Decathlon (Caperlan) propose des cannes carpe 10ft d'entrée de gamme. Pour le comparatif complet, voir [choisir sa canne à carpe](/canne-carpe-distance).
 
 ## Limites
 
@@ -17,6 +17,6 @@ Decathlon (Caperlan) propose des cannes carpe 10ft d'entrée de gamme, souvent a
 
 ## Notre réponse courte
 
-La canne Decathlon 10ft convient pour découvrir la carpe en étang rapproché ; passez en 12ft dès que la distance compte.
+La canne Decathlon 10ft convient pour découvrir la carpe en étang rapproché ; passez en 12ft dès que la distance compte. Pour le comparatif complet, voir [choisir sa canne à carpe](/canne-carpe-distance).
 
 > Placeholders : référence Caperlan exacte, puissance → `provenance` + `verifiedAt` ([[DONNÉE: canne Decathlon 10ft ref X]]).

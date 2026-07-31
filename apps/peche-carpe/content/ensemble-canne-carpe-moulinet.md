@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## Ensemble ou pièces séparées ?
 
-Les coffrets « canne + moulinet » rassurent le débutant mais masquent l'équilibre réel. Un ensemble cohérent reste pratique si les deux pièces sont de qualité.
+Les coffrets « canne + moulinet » rassurent le débutant mais masquent l'équilibre réel. Un ensemble cohérent reste pratique si les deux pièces sont de qualité. Voir [choisir sa canne à carpe](/canne-carpe-distance) et [choisir son moulinet](/moulinet-carpe-comment-choisir).
 
 ## Vérifier avant d'acheter
 

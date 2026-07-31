@@ -19,4 +19,8 @@ Decathlon propose des montres GPS d'entrée de gamme, souvent complètes pour d�
 
 La montre Decathlon convient pour débuter ; vérifiez GPS et autonomie selon vos séances, pas seulement le prix.
 
+## Voir aussi
+
+- [montre connectée sport](/montre-connectee-sport)
+
 > Placeholders : modèle Decathlon exact, autonomie → `provenance` + `verifiedAt` ([[DONNÉE: montre Decathlon ref X]]).

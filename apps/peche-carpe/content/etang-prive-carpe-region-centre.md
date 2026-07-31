@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## Une région riche en plans d'eau
 
-La région Centre concentre de nombreux étangs privés à carpe, souvent à réserver à l'avance selon la saison.
+La région Centre concentre de nombreux étangs privés à carpe, souvent à réserver à l'avance selon la saison. Pour le guide général de choix, voir [l'annuaire étangs no-kill](/annuaire-etangs-nokill) et [préparer sa session carpe de nuit](/etang-prive-carpe-nuit).
 
 ## Critères de choix
 

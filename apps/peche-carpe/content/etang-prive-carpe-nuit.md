@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## La session de nuit se prépare
 
-Une session de nuit en étang privé exige plus que la canne : autonomie, éclairage, confort et respect du règlement du plan d'eau.
+Une session de nuit en étang privé exige plus que la canne : autonomie, éclairage, confort et respect du règlement du plan d'eau. Pour choisir votre étang, voir [l'annuaire étangs no-kill](/annuaire-etangs-nokill) et [les étangs région Centre](/etang-prive-carpe-region-centre).
 
 ## Échéance réelle
 

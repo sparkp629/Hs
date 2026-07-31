@@ -1,0 +1,2027 @@
+{
+  "anti-blues": {
+    "tag": "dilaw-09-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "faq",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "couverture-lestee-bien-etre",
+        "title": "Couverture lestée : bien-être, sommeil et comment choisir le bon poids",
+        "cluster": "Couverture lestée",
+        "word_count": 418,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "couverture-lestee-nuit-blanche",
+        "title": "Couverture lestée pour nuit blanche : efficace ou placebo ?",
+        "cluster": "Couverture lestée",
+        "word_count": 438,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "lampe-luminotherapie-choix",
+        "title": "Lampe luminothérapie : comment choisir efficace et sans se tromper",
+        "cluster": "Luminothérapie",
+        "word_count": 366,
+        "headings_count": 6,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "lampe-luminotherapie-marque",
+        "title": "Lampe luminothérapie : les marques fiables et comment les choisir",
+        "cluster": "Luminothérapie",
+        "word_count": 366,
+        "headings_count": 8,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "luminotherapie-hiver-difficile",
+        "title": "Luminothérapie en hiver : protocole, durée et bons réflexes",
+        "cluster": "Luminothérapie",
+        "word_count": 368,
+        "headings_count": 8,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "aquariophilie": {
+    "tag": "dilaw-09-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "erreurs",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "changement-eau-aquarium",
+        "title": "Changement d'eau : fréquence et méthode sans stress",
+        "cluster": "Eau & paramètres (problèmes)",
+        "word_count": 281,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "cohabitation-poissons-aquarium",
+        "title": "Cohabitation en aquarium : quels poissons peuvent vivre ensemble",
+        "cluster": "Quels poissons d'eau douce",
+        "word_count": 252,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "combattant-betta-prix-entretien",
+        "title": "Poisson combattant (Betta) : prix, entretien et vérités",
+        "cluster": "Quels poissons d'eau douce",
+        "word_count": 322,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "combien-coute-aquarium",
+        "title": "Combien coûte un aquarium (vrai budget de départ)",
+        "cluster": "Débuter en aquariophilie eau douce",
+        "word_count": 336,
+        "headings_count": 3,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "crevettes-eau-douce-aquarium",
+        "title": "Crevettes d'eau douce en aquarium : guide du débutant",
+        "cluster": "Crevettes & invertébrés",
+        "word_count": 314,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "cycle-azote-aquarium",
+        "title": "Le cycle de l'azote en aquarium expliqué simplement",
+        "cluster": "Débuter en aquariophilie eau douce",
+        "word_count": 406,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "demarrer-premier-aquarium",
+        "title": "Comment démarrer son premier aquarium, étape par étape",
+        "cluster": "Débuter en aquariophilie eau douce",
+        "word_count": 347,
+        "headings_count": 6,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "eau-aquarium-trouble",
+        "title": "Eau d'aquarium trouble : causes et solutions",
+        "cluster": "Eau & paramètres",
+        "word_count": 543,
+        "headings_count": 6,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "eau-verte-algues-aquarium",
+        "title": "Eau verte et algues : comment combattre sans polluer",
+        "cluster": "Eau & paramètres (problèmes)",
+        "word_count": 248,
+        "headings_count": 3,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "eclairage-led-aquarium",
+        "title": "Éclairage LED aquarium : bien éclairer ses plantes",
+        "cluster": "Matériel & guides d'achat",
+        "word_count": 252,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "escargots-aquarium-utiles-nuisibles",
+        "title": "Escargots d'aquarium : utiles ou nuisibles ?",
+        "cluster": "Crevettes & invertébrés",
+        "word_count": 209,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "materiel-aquarium-debutant",
+        "title": "Quel matériel pour débuter en aquarium : la liste complète",
+        "cluster": "Matériel & guides d'achat",
+        "word_count": 342,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "meilleur-aquarium-debutant",
+        "title": "Meilleur aquarium débutant : tout équipé ou en pièces détachées ?",
+        "cluster": "Matériel & guides d'achat",
+        "word_count": 301,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": true
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "meilleur-chauffage-aquarium",
+        "title": "Meilleur chauffage d'aquarium : comment bien choisir",
+        "cluster": "Matériel & guides d'achat",
+        "word_count": 279,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "meilleur-filtre-aquarium",
+        "title": "Meilleur filtre d'aquarium : comment bien choisir (par volume)",
+        "cluster": "Matériel & guides d'achat",
+        "word_count": 346,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "nitrites-nitrates-ph-aquarium",
+        "title": "Nitrites, nitrates et pH : bien mesurer l'eau de son aquarium",
+        "cluster": "Eau & paramètres",
+        "word_count": 358,
+        "headings_count": 6,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "poisson-rouge-verites",
+        "title": "Le poisson rouge : vérités et idées reçues",
+        "cluster": "Quels poissons d'eau douce",
+        "word_count": 281,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "poissons-eau-chaude-tropicaux",
+        "title": "Poissons d'eau chaude (tropicaux) : les incontournables pour débuter",
+        "cluster": "Quels poissons d'eau douce",
+        "word_count": 243,
+        "headings_count": 3,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "poissons-eau-douce-debutant",
+        "title": "Poissons d'eau douce pour débuter : le top des espèces faciles",
+        "cluster": "Quels poissons d'eau douce",
+        "word_count": 336,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "poissons-eau-froide-sans-chauffage",
+        "title": "Poissons d'eau froide sans chauffage : les bonnes espèces",
+        "cluster": "Quels poissons d'eau douce",
+        "word_count": 384,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "quelle-taille-aquarium-choisir",
+        "title": "Quelle taille d'aquarium choisir (par volume et par projet)",
+        "cluster": "Débuter en aquariophilie eau douce",
+        "word_count": 353,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "peche-carpe": {
+    "tag": "monsitein06d7-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "erreurs",
+      "faq",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "annuaire-etangs-nokill",
+        "title": "Étangs no-kill près de chez vous : annuaire et saison",
+        "cluster": "Annuaire étangs",
+        "word_count": 199,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": false,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "base-de-ligne-carpe-montee",
+        "title": "Bas de ligne carpe : monter sa ligne et choisir le bon montage",
+        "cluster": "Matériel carpe",
+        "word_count": 496,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "bouillette-carpe-parfum-saison",
+        "title": "Bouillette carpe : parfum et saison",
+        "cluster": "Appâts carpe",
+        "word_count": 173,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "bouillette-saison",
+        "title": "Bouillette carpe : saison, parfums et amorçage",
+        "cluster": "Matériel carpe",
+        "word_count": 536,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "canne-carpe-10-pieds-decathlon",
+        "title": "Canne carpe 10 pieds Decathlon : bonne affaire de départ",
+        "cluster": "Matériel carpe",
+        "word_count": 143,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "canne-carpe-au-coup",
+        "title": "Canne carpe 'au coup' : pêche au feeder et à l'anglaise",
+        "cluster": "Matériel carpe",
+        "word_count": 165,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "canne-carpe-daiwa",
+        "title": "Canne carpe Daiwa : la gamme Black Widow et au-delà",
+        "cluster": "Matériel carpe",
+        "word_count": 144,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "canne-carpe-distance",
+        "title": "Choisir sa canne à carpe : 3 lbs, distance de lancer et compatibilité",
+        "cluster": "Matériel carpe",
+        "word_count": 771,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "canne-carpe-fox",
+        "title": "Canne carpe Fox : EOS et gammes emblématiques",
+        "cluster": "Matériel carpe",
+        "word_count": 148,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "canne-carpe-haut-de-gamme",
+        "title": "Canne carpe haut de gamme : ce qui justifie le prix",
+        "cluster": "Matériel carpe",
+        "word_count": 180,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "confection-bas-de-ligne-carpe",
+        "title": "Montage carpe 'en ligne' : confection pas à pas",
+        "cluster": "Montage carpe",
+        "word_count": 161,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "ensemble-canne-carpe-moulinet",
+        "title": "Ensemble canne carpe + moulinet : coffret ou pièces séparées",
+        "cluster": "Matériel carpe",
+        "word_count": 168,
+        "headings_count": 3,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "etang-carpe-debutant",
+        "title": "Commencer la pêche à la carpe : étang, matériel et bases",
+        "cluster": "Débuter la pêche à la carpe",
+        "word_count": 628,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "etang-carpe-nord",
+        "title": "Étang carpe Nord : choisir son plan d'eau",
+        "cluster": "Étangs carpe",
+        "word_count": 158,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "etang-prive-carpe-nuit",
+        "title": "Étang carpe privé de nuit : préparer la session",
+        "cluster": "Étangs carpe",
+        "word_count": 175,
+        "headings_count": 3,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "etang-prive-carpe-region-centre",
+        "title": "Étang carpe privé région Centre : où réserver",
+        "cluster": "Étangs carpe",
+        "word_count": 148,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "moulinet-carpe-8000",
+        "title": "Moulinet carpe 8000 : quand le plus gros est justifié",
+        "cluster": "Matériel carpe",
+        "word_count": 148,
+        "headings_count": 3,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "moulinet-carpe-comment-choisir",
+        "title": "Moulinet carpe : comment choisir taille, frein et réserve",
+        "cluster": "Matériel carpe",
+        "word_count": 595,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "faq",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "pieces-auto": {
+    "tag": "dilaw-09-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "ampoule-phare-homologation",
+        "title": "Changer une ampoule : réglage phare et homologation",
+        "cluster": "Éclairage auto",
+        "word_count": 666,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "changer-plaquettes-soi-meme-outils",
+        "title": "Changer ses plaquettes de frein soi-même : outils et étapes",
+        "cluster": "Freinage auto",
+        "word_count": 425,
+        "headings_count": 6,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "diagnostiquer-feux-defectueux",
+        "title": "Diagnostiquer des feux défectueux : causes et vérifications",
+        "cluster": "Éclairage auto",
+        "word_count": 442,
+        "headings_count": 6,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "pare-chocs-entretien",
+        "title": "Pare-chocs et carrosserie : prix et pièces d'usure",
+        "cluster": "Carrosserie & entretien",
+        "word_count": 483,
+        "headings_count": 8,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "plaquettes-freins-compatibilite",
+        "title": "Plaquettes de frein : compatibilité par modèle et niveau",
+        "cluster": "Freinage auto",
+        "word_count": 543,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "solaire-nomade": {
+    "tag": "monsitein06d7-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "erreurs",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "batterie-lifepo4",
+        "title": "Batterie LiFePO4 : sécurité et cycles",
+        "cluster": "Solaire nomade",
+        "word_count": 306,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "entretien-installation-solaire-van",
+        "title": "Entretien et installation d'un solaire van",
+        "cluster": "Solaire nomade",
+        "word_count": 308,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "kit-solaire-200w",
+        "title": "Dimensionner un kit solaire nomade 200 W",
+        "cluster": "Solaire nomade",
+        "word_count": 443,
+        "headings_count": 6,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "mppt-vs-pwm",
+        "title": "Régulateur MPPT vs PWM : lequel choisir",
+        "cluster": "Solaire nomade",
+        "word_count": 336,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "panneau-solaire-pliable-ou-rigide",
+        "title": "Panneau solaire pliable ou rigide : lequel choisir",
+        "cluster": "Solaire nomade",
+        "word_count": 315,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "sport-indoor": {
+    "tag": "dilaw-09-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "faq",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "halteres-ajustables-20kg",
+        "title": "Haltères ajustables 20 kg : couvrir toute la progression",
+        "cluster": "Renforcement",
+        "word_count": 154,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "halteres-ajustables-decathlon",
+        "title": "Haltères ajustables Decathlon : la gamme Domyos",
+        "cluster": "Renforcement",
+        "word_count": 125,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "halteres-ajustables-powerblock",
+        "title": "Haltères ajustables PowerBlock : gamme et usage",
+        "cluster": "Renforcement",
+        "word_count": 143,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "halteres-ajustables",
+        "title": "Haltères ajustables : comment choisir (charge, réglage, stabilité)",
+        "cluster": "Musculation",
+        "word_count": 146,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "montre-connectee-decathlon",
+        "title": "Montre connectée sport Decathlon : la gamme GPS",
+        "cluster": "Suivi",
+        "word_count": 118,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "montre-connectee-sport",
+        "title": "Montre connectée sport : comment choisir (GPS, autonomie, synchro)",
+        "cluster": "Suivi",
+        "word_count": 131,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-compact-appartement",
+        "title": "Rameur compact pour appartement : lequel choisir (résistance, bruit, rangement)",
+        "cluster": "Cardio",
+        "word_count": 138,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-fait-maigrir",
+        "title": "Le rameur fait-il maigrir ? Ce que dit le cardio",
+        "cluster": "Cardio",
+        "word_count": 137,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-decathlon",
+        "title": "Rameur pliable Decathlon : lequel choisir selon l'espace",
+        "cluster": "Cardio",
+        "word_count": 172,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-go-sport",
+        "title": "Rameur pliable Go Sport : une option d'entrée de gamme",
+        "cluster": "Cardio",
+        "word_count": 139,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-intersport",
+        "title": "Rameur pliable Intersport : comparer l'offre cardio",
+        "cluster": "Cardio",
+        "word_count": 137,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-pas-cher",
+        "title": "Rameur pliable pas cher : jusqu'où descendre sans regret",
+        "cluster": "Cardio",
+        "word_count": 134,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-petit-espace",
+        "title": "Rameur pliable petit espace : ranger sous un lit ou debout",
+        "cluster": "Cardio",
+        "word_count": 138,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-silencieux",
+        "title": "Rameur pliable silencieux : quel type de résistance",
+        "cluster": "Cardio",
+        "word_count": 117,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "rameur-pliable-sous-le-lit",
+        "title": "Rameur pliable sous le lit : le stockage ultime",
+        "cluster": "Cardio",
+        "word_count": 128,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "tapis-fitness-decathlon",
+        "title": "Tapis de fitness Decathlon : la gamme Domyos",
+        "cluster": "Renforcement",
+        "word_count": 125,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "tapis-fitness-pliable-epaisseur",
+        "title": "Tapis de fitness pliable : épaisseur et sol",
+        "cluster": "Renforcement",
+        "word_count": 114,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "tapis-fitness-pliable",
+        "title": "Tapis de fitness pliable : comment bien choisir (épaisseur, sol, rangement)",
+        "cluster": "Sol & protection",
+        "word_count": 190,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-darty",
+        "title": "Vélo elliptique Darty : positionnement et choix",
+        "cluster": "Cardio",
+        "word_count": 131,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-domyos",
+        "title": "Vélo elliptique Domyos (Decathlon) : lequel choisir",
+        "cluster": "Cardio",
+        "word_count": 143,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-fait-maigrir",
+        "title": "Le vélo elliptique fait-il maigrir le ventre ?",
+        "cluster": "Cardio",
+        "word_count": 123,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-intersport",
+        "title": "Vélo elliptique Intersport : comparer l'offre Exr",
+        "cluster": "Cardio",
+        "word_count": 125,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-muscle",
+        "title": "Vélo elliptique : quels muscles travaille-t-il",
+        "cluster": "Cardio",
+        "word_count": 128,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-occasion",
+        "title": "Vélo elliptique d'occasion : les vérifications avant achat",
+        "cluster": "Cardio",
+        "word_count": 115,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-elliptique-pliable",
+        "title": "Vélo elliptique pliable : ranger un cardio encombrant",
+        "cluster": "Cardio",
+        "word_count": 113,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "velo-pliable-interieur",
+        "title": "Vélo d'appartement pliable : lequel choisir (silence, suivi, rangement)",
+        "cluster": "Cardio",
+        "word_count": 135,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "faq",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "sports-extremes": {
+    "tag": "monsitein06d7-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "canyoning-encadrement",
+        "title": "Canyoning : activité, département et encadrement",
+        "cluster": "Canyoning",
+        "word_count": 609,
+        "headings_count": 6,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "choisir-centre-parachute-region",
+        "title": "Choisir un centre de saut en parachute par région",
+        "cluster": "Parachutisme",
+        "word_count": 511,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "parapente-biplace-decouverte",
+        "title": "Parapente biplace : découvrir en vol accompagné",
+        "cluster": "Parapente",
+        "word_count": 576,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "preparer-premier-saut-parachute",
+        "title": "Préparer son premier saut en parachute en tandem",
+        "cluster": "Parachutisme",
+        "word_count": 518,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "saut-parachute-reservation",
+        "title": "Saut en parachute : réserver par département et limites",
+        "cluster": "Parachutisme",
+        "word_count": 709,
+        "headings_count": 6,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "conclusion"
+        ]
+      }
+    ]
+  },
+  "survivalisme": {
+    "tag": "dilaw-09-21",
+    "cta_blocks": [
+      "critiques_de_choix",
+      "erreurs",
+      "conclusion"
+    ],
+    "articles": [
+      {
+        "slug": "batterie-portable-secours",
+        "title": "Batterie portable de secours : autonomie et recharge",
+        "cluster": "Énergie",
+        "word_count": 154,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "couverture-survie",
+        "title": "Couverture de survie : à quoi elle sert vraiment",
+        "cluster": "Préparation",
+        "word_count": 130,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "eau-courante-filtrer-randonnee",
+        "title": "Filtrer l'eau courante en randonnée : méthode et matos",
+        "cluster": "Eau & survie",
+        "word_count": 338,
+        "headings_count": 7,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "eclairage-secours",
+        "title": "Éclairage de secours : lampe, piles et recharge",
+        "cluster": "Énergie",
+        "word_count": 150,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "filtre-eau-gravitaire",
+        "title": "Filtre à eau par gravité : autonomie en campagne",
+        "cluster": "Eau & survie",
+        "word_count": 119,
+        "headings_count": 3,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "filtre-eau-survie",
+        "title": "Filtre à eau de survie : autonomie et usage",
+        "cluster": "Eau & survie",
+        "word_count": 449,
+        "headings_count": 7,
+        "sections": {
+          "critiques": true,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "kit-survie-complet",
+        "title": "Kit de survie complet : critères de choix",
+        "cluster": "Préparation",
+        "word_count": 159,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "kit-urgence-familial",
+        "title": "Kit d'urgence familial : que mettre dedans",
+        "cluster": "Préparation",
+        "word_count": 167,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "kit-voiture-hiver",
+        "title": "Équiper sa voiture pour l'hiver",
+        "cluster": "Préparation",
+        "word_count": 164,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "liste-courses-preparation-crise",
+        "title": "Liste de courses préparation crise : kit de départ",
+        "cluster": "Préparation",
+        "word_count": 391,
+        "headings_count": 7,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "lyophilise-25-ans",
+        "title": "Lyophilisé 25 ans : comprendre la conservation",
+        "cluster": "Alimentation longue conservation",
+        "word_count": 411,
+        "headings_count": 7,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "ration-survie-25-ans",
+        "title": "Ration de survie 25 ans : comprendre la durée",
+        "cluster": "Alimentation longue conservation",
+        "word_count": 134,
+        "headings_count": 4,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "ration-survie-longue-conservation",
+        "title": "Ration de survie longue conservation : lyophilisé ou boîte",
+        "cluster": "Alimentation longue conservation",
+        "word_count": 137,
+        "headings_count": 4,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "reserve-eau-survie",
+        "title": "Réserve d'eau de survie : stocker et renouveler",
+        "cluster": "Eau & autonomie",
+        "word_count": 156,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "sac-dos-survie",
+        "title": "Sac à dos de survie : contenu et organisation",
+        "cluster": "Préparation",
+        "word_count": 154,
+        "headings_count": 5,
+        "sections": {
+          "critiques": true,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "sac-urgence-72h",
+        "title": "Sac d'urgence 72h : que mettre dedans",
+        "cluster": "Préparation",
+        "word_count": 381,
+        "headings_count": 7,
+        "sections": {
+          "critiques": false,
+          "erreurs": true,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      },
+      {
+        "slug": "trousse-secours-verification",
+        "title": "Liste de vérification trousse de secours",
+        "cluster": "Préparation",
+        "word_count": 135,
+        "headings_count": 5,
+        "sections": {
+          "critiques": false,
+          "erreurs": false,
+          "faq": true,
+          "conclusion": false
+        },
+        "has_existing_cta": false,
+        "suggested_cta_blocks": [
+          "critiques_de_choix",
+          "erreurs",
+          "conclusion"
+        ]
+      }
+    ]
+  }
+}

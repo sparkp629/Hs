@@ -3,34 +3,148 @@
   "products": {
     "solaire-nomade": {
       "kit-solaire-200w": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/dp/B0FMJJ5MHV",
-        "intention": "Panneau solaire pliable 200W (ECO-WORTHY, kits 2x100W cités)",
-        "markdown": "[Panneau solaire pliable 200W](https://www.amazon.fr/dp/B0FMJJ5MHV)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
+            "label": "Voir le produit recommandé",
+            "intention": "Panneau solaire pliable 200W (ECO-WORTHY, kits 2x100W cités)",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Panneau solaire pliable 200W (ECO-WORTHY, kits 2x100W cités)",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "mppt-vs-pwm": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/Mppt-20A/s?k=Mppt+20A",
-        "intention": "Régulateur MPPT 20A 12V",
-        "markdown": "[Régulateur MPPT 20A 12V](https://www.amazon.fr/Mppt-20A/s?k=Mppt+20A)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/Mppt-20A/s?k=Mppt+20A",
+            "label": "Voir le produit recommandé",
+            "intention": "Régulateur MPPT 20A 12V",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/Mppt-20A/s?k=Mppt+20A",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Régulateur MPPT 20A 12V",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "batterie-lifepo4": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8",
-        "intention": "Batterie LiFePO4 12V 100Ah (Dyness, ECO-WORTHY cités)",
-        "markdown": "[Batterie LiFePO4 12V 100Ah](https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8",
+            "label": "Voir le produit recommandé",
+            "intention": "Batterie LiFePO4 12V 100Ah (Dyness, ECO-WORTHY cités)",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Batterie LiFePO4 12V 100Ah (Dyness, ECO-WORTHY cités)",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "panneau-solaire-pliable-ou-rigide": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
-        "intention": "Panneau solaire pliable vs rigide 100-200W",
-        "markdown": "[Panneau solaire pliable vs rigide 100-200W](https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
+            "label": "Voir le produit recommandé",
+            "intention": "Panneau solaire pliable vs rigide 100-200W",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Panneau solaire pliable vs rigide 100-200W",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "entretien-installation-solaire-van": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/kit-solaire-van/s?k=kit+solaire+van",
-        "intention": "Kit solaire van / accessoires installation",
-        "markdown": "[Kit solaire van / accessoires installation](https://www.amazon.fr/kit-solaire-van/s?k=kit+solaire+van)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/kit-solaire-van/s?k=kit+solaire+van",
+            "label": "Voir le produit recommandé",
+            "intention": "Kit solaire van / accessoires installation",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/kit-solaire-van/s?k=kit+solaire+van",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit solaire van / accessoires installation",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "kit-solaire-hiver-camping-car": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
+            "label": "Voir le kit solaire 200W hiver",
+            "intention": "Panneau solaire pliable 200W hiver camping-car",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Panneau-solaire-pliable-Monocrystalline-photovolta%C3%AFques/dp/B09PRBWF1L",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit solaire 200W pour camping-car hiver",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "autonomie-electrique-winter-van": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8",
+            "label": "Voir la batterie LiFePO4 100Ah",
+            "intention": "Batterie LiFePO4 12V 100Ah pour hiver",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/-/en/Dyness-Batterie-Bluetooth-Protection-Camping-Car/dp/B0G2B9XNZ8",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Batterie LiFePO4 100Ah pour autonomie hiver",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "kit-solar-camping-car-setup": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Mppt-20A/s?k=Mppt+20A",
+            "label": "Voir le régulateur MPPT 20A",
+            "intention": "Régulateur MPPT 20A pour kit solaire camping-car",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/kit-solaire-camping-car/s?k=kit+solaire+camping+car",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Kit solaire camping-car complet setup",
+            "tag": "monsitein06d7-21"
+          }
+        }
       }
     }
   }

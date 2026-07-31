@@ -31,7 +31,7 @@ Le bon centre est d'abord proche : moins de route, moins de stress, plus de cré
 
 ## 3. Régions et spécificités
 
-- **Sud-Est (PACA)** : nombreux centres, beau temps fréquent, mer ou montagne.
+- **Sud-Est (PACA)** : nombreux centres, beau temps fréquent, mer ou montagne. [Réservez votre saut par département](/saut-parachute-reservation).
 - **Sud-Ouest (Occitanie)** : tarifs souvent compétitifs, terrains variés.
 - **Ouest et Centre** : centres plus saisonniers, réservez tôt l'été.
 - **Île-de-France** : proximité mais moins de jours dégagés, prix parisiens.

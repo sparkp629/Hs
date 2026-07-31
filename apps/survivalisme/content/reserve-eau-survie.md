@@ -23,4 +23,9 @@ En coupure, l'eau potable devient la priorité. Une réserve raisonnable évite 
 
 Stockez 3 L/jour/personne et rotationnez avant péremption ; une réserve d'eau testée est la première assurance contre une coupure.
 
+## Voir aussi
+
+- [filtrer l'eau courante](/eau-courante-filtrer-randonnee)
+- [filtre à eau de survie](/filtre-eau-survie)
+
 > Placeholders : durée conservation eau stockée → `provenance` + `verifiedAt` ([[DONNÉE: eau stockée durée]]).

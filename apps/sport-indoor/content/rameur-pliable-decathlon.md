@@ -19,4 +19,8 @@ Decathlon (marque Domyos) propose des rameurs pliables d'entrée et de milieu de
 
 Pour un premier rameur pliable, visez la résistance magnétique et mesurez le gabarit plié avant tout. Comparez ensuite l'amplitude du rail et la qualité de la selle.
 
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+
 > Placeholders : modèle exact, charge max, dimensions rangées → `provenance` + `verifiedAt` ([[DONNÉE: rameur pliable Decathlon ref X]]).

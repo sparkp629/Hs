@@ -19,26 +19,70 @@ const searches: Record<string, string> = {
   "confection-bas-de-ligne-carpe": "confection bas de ligne carpe",
   "bouillette-carpe-parfum-saison": "bouillette carpe parfum saison",
   "moulinet-carpe-8000": "moulinet carpe 8000",
+  "peche-en-milieu-sauvage": "pêche durable en milieu sauvage",
 };
 
-type ProductEntry = { type?: string; url?: string };
+type CtaBlock = {
+  type?: string;
+  url?: string;
+  label?: string;
+  intention?: string;
+};
 
-export function merchantLink(slug: string, app = "peche-carpe"): string {
+type ProductEntry = {
+  type?: string;
+  url?: string;
+  cta_blocks?: Record<string, CtaBlock>;
+};
+
+/**
+ * Retourne l'URL taguée pour un bloc CTA donné d'un article.
+ * Format: ctaBlocks.{block_name}.url
+ * Si le bloc n'existe pas, fallback sur l'ancien format products.{slug}.url
+ */
+export function merchantLink(slug: string, block: string, app = "peche-carpe"): string {
   const registry = (productsData as any).products?.[app]?.[slug] as ProductEntry | undefined;
-  const tagOk = site.affiliate.amazon_tag && !site.affiliate.amazon_tag.startsWith("TODO");
 
+  if (registry?.cta_blocks?.[block]) {
+    const blk = registry.cta_blocks[block];
+    if (blk.type === "service-non-amazon" || !blk.url) return "";
+    return withTag(blk.url, site.affiliate.amazon_tag);
+  }
+
+  // Fallback: legacy format ou recherche
   if (registry && registry.type !== "service-non-amazon" && registry.url) {
-    return tagOk ? withTag(registry.url, site.affiliate.amazon_tag) : registry.url;
+    return withTag(registry.url, site.affiliate.amazon_tag);
   }
   if (registry && registry.type === "service-non-amazon") return "";
 
   const query = searches[slug] ?? "matériel pêche carpe";
   const params = new URLSearchParams({ k: query });
-  if (tagOk) params.set("tag", site.affiliate.amazon_tag);
+  if (site.affiliate.amazon_tag) params.set("tag", site.affiliate.amazon_tag);
   return `https://www.amazon.fr/s?${params.toString()}`;
 }
 
+/**
+ * Retourne le libellé du bouton pour un bloc CTA donné.
+ */
+export function ctaLabel(slug: string, block: string, app = "peche-carpe"): string {
+  const registry = (productsData as any).products?.[app]?.[slug] as ProductEntry | undefined;
+
+  if (registry?.cta_blocks?.[block]?.label) {
+    return registry.cta_blocks[block].label!;
+  }
+
+  // Fallbacks par type de bloc
+  const fallbacks: Record<string, string> = {
+    critiques_de_choix: "Voir le meilleur rapport qualité/prix",
+    erreurs_frequentes: "Éviter les pièges : quel matériel choisir",
+    faq: "Réponse aux questions fréquentes",
+    conclusion: "Voir le prix et la disponibilité",
+  };
+  return fallbacks[block] || "Voir l'offre";
+}
+
 function withTag(url: string, tag: string): string {
+  if (!tag) return url;
   const sep = url.includes("?") ? "&" : "?";
   return `${url}${sep}tag=${encodeURIComponent(tag)}`;
 }

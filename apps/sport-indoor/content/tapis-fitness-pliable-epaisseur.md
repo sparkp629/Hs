@@ -18,3 +18,7 @@ Un tapis épais amortit les chocs vers le dessous. L'adhérence évite les gliss
 ## Notre réponse courte
 
 Le tapis pliable se choisit sur l'épaisseur adaptée au sol et à l'usage ; mesurez l'espace et vérifiez le pliage avant achat.
+## Voir aussi
+
+- [tapis de fitness pliable : guide](/tapis-fitness-pliable)
+

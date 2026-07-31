@@ -1,55 +1,332 @@
 {
-  "_comment": "URLs de PRODUITS/SERVICES identifiés pour chaque article (intention directe ou indirecte de l'internaute). Sources: recherches web réelles Amazon.fr (juillet 2026). À transformer en lien affilié via l'interface Amazon Partenaires (coller l'URL -> Amazon génère le lien avec ton tag), puis remplacer le champ 'url' par le lien tagué. Ne jamais inventer d'ASIN. Champs: type = 'produit' (dp/ASIN trouvé), 'recherche' (URL de recherche Amazon valide), 'service-non-amazon' (pas de produit Amazon pertinent -> pas de CTA Amazon).",
+  "_comment": "URLs de PRODUITS/SERVICES identifiés pour chaque article. Format enrichi avec cta_blocks pour injections multiples. Sources: recherches web réelles Amazon.fr (juillet 2026). Le Store ID (tag) est ajouté automatiquement via config.json > affiliate.amazon_tag. Pour les produits directs: Amazon Partenaires génère le lien tagué automatiquement. Ne jamais inventer d'ASIN. Champs: type = 'produit' (url directe dp/ASIN), 'recherche' (url de recherche), 'service-non-amazon' (pas de produit pertinent -> pas de CTA).",
   "products": {
     "peche-carpe": {
       "canne-carpe-distance": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/Fox-Canne-carpe-12ft-Shrink/dp/B0FKCW976W",
-        "intention": "Canne carpe 12ft 3-3.5lb (Fox EOS X, DAIWA Black Widow cités)",
-        "markdown": "[Canne carpe 12ft 3-3.5lb](https://www.amazon.fr/Fox-Canne-carpe-12ft-Shrink/dp/B0FKCW976W)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Fox-Canne-carpe-12ft-Shrink/dp/B0FKCW976W",
+            "label": "Voir le produit recommandé",
+            "intention": "Canne carpe 12ft 3-3.5lb (Fox EOS X) - modèle testé",
+            "tag": "monsitein06d7-21"
+          },
+          "erreurs_frequentes": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=canne+carpe+distance",
+            "label": "Comparer les alternatives : quel matériel éviter ?",
+            "intention": "Alternatives/recherche pour comparer les options de canne-carpe-distance",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/Fox-Canne-carpe-12ft-Shrink/dp/B0FKCW976W",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Canne carpe 12ft 3-3.5lb (Fox EOS X)",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "etang-carpe-debutant": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
-        "intention": "Bouillettes carpe (amorce) - complément à l'annuaire étangs",
-        "markdown": "[Bouillettes carpe](https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe)"
-      },
-      "bouillette-saison": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
-        "intention": "Bouillettes carpe 15-20mm toutes saisons",
-        "markdown": "[Bouillettes carpe 15-20mm toutes saisons](https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
+            "label": "Matériel d'amorçage essentiel",
+            "intention": "Bouillettes carpe (amorce) - complément à l'annuaire étangs",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Bouillettes carpe 15-20mm toutes saisons",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "annuaire-etangs-nokill": {
-        "type": "service-non-amazon",
-        "url": "",
-        "intention": "Annuaire géo (sans produit Amazon) - pas de CTA Amazon, rôle SEO uniquement",
-        "markdown": "[Annuaire géo]()"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "",
+            "label": "",
+            "intention": "Annuaire géo (sans produit Amazon) - pas de CTA Amazon, rôle SEO uniquement"
+          }
+        }
+      },
+      "bouillette-saison": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
+            "label": "Les meilleures bouillettes saisonnières",
+            "intention": "Bouillettes carpe parfum saison",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Bouillettes carpe 15-20mm toutes saisons",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "moulinet-carpe-comment-choisir": {
-        "type": "produit",
-        "url": "https://www.amazon.fr/Moulinet-p%C3%AAche-Puissant-Double-Taille/dp/B0GW5FLJL9",
-        "intention": "Moulinet carpe 6000-8000 (TICA, Shimano Baitrunner)",
-        "markdown": "[Moulinet carpe 6000-8000](https://www.amazon.fr/Moulinet-p%C3%AAche-Puissant-Double-Taille/dp/B0GW5FLJL9)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Moulinet-p%C3%AAche-Puissant-Double-Taille/dp/B0GW5FLJL9",
+            "label": "Voir le produit recommandé",
+            "intention": "Moulinet carpe 6000-8000 (TICA, Shimano Baitrunner)",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "produit",
+            "url": "https://www.amazon.fr/Moulinet-p%C3%AAche-Puissant-Double-Taille/dp/B0GW5FLJL9",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Moulinet carpe 6000-8000 (TICA, Shimano Baitrunner)",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
       "base-de-ligne-carpe-montee": {
-        "type": "recherche",
-        "url": "https://www.amazon.fr/bas-de-ligne-carpe/s?k=bas+de+ligne+carpe",
-        "intention": "Bas de ligne / montages carpe (line aligner, chod)",
-        "markdown": "[Bas de ligne / montages carpe](https://www.amazon.fr/bas-de-ligne-carpe/s?k=bas+de+ligne+carpe)"
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/montage-carpe/s?k=montage+carpe",
+            "label": "Kits de montage complets",
+            "intention": "Montage / bas de ligne carpe (line aligner, chod)",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bas-de-ligne-carpe/s?k=bas+de+ligne+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Bas de ligne / montages carpe",
+            "tag": "monsitein06d7-21"
+          }
+        }
       },
-      "canne-carpe-au-coup": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-au-coup/s?k=canne+carpe+au+coup", "intention": "Canne carpe au coup (feeder/anglaise)", "markdown": "[Canne carpe au coup](https://www.amazon.fr/canne-carpe-au-coup/s?k=canne+carpe+au+coup)" },
-      "ensemble-canne-carpe-moulinet": { "type": "recherche", "url": "https://www.amazon.fr/ensemble-canne-moulinet-carpe/s?k=ensemble+canne+moulinet+carpe", "intention": "Ensemble canne + moulinet carpe", "markdown": "[Ensemble canne + moulinet carpe](https://www.amazon.fr/ensemble-canne-moulinet-carpe/s?k=ensemble+canne+moulinet+carpe)" },
-      "canne-carpe-haut-de-gamme": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-haute-gamme/s?k=canne+carpe+haute+gamme", "intention": "Canne carpe haut de gamme", "markdown": "[Canne carpe haut de gamme](https://www.amazon.fr/canne-carpe-haute-gamme/s?k=canne+carpe+haute+gamme)" },
-      "canne-carpe-daiwa": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-daiwa/s?k=canne+carpe+daiwa", "intention": "Canne carpe Daiwa (Black Widow)", "markdown": "[Canne carpe Daiwa](https://www.amazon.fr/canne-carpe-daiwa/s?k=canne+carpe+daiwa)" },
-      "canne-carpe-fox": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-fox/s?k=canne+carpe+fox", "intention": "Canne carpe Fox (EOS)", "markdown": "[Canne carpe Fox](https://www.amazon.fr/canne-carpe-fox/s?k=canne+carpe+fox)" },
-      "canne-carpe-10-pieds-decathlon": { "type": "recherche", "url": "https://www.amazon.fr/canne-carpe-10-pieds-decathlon/s?k=canne+carpe+10+pieds+decathlon", "intention": "Canne carpe 10 pieds Decathlon (Caperlan)", "markdown": "[Canne carpe 10 pieds Decathlon](https://www.amazon.fr/canne-carpe-10-pieds-decathlon/s?k=canne+carpe+10+pieds+decathlon)" },
-      "etang-prive-carpe-nuit": { "type": "recherche", "url": "https://www.amazon.fr/bivvy-carpe/s?k=bivvy+carpe", "intention": "Matériel session nuit étang privé (bivvy, éclairage)", "markdown": "[Matériel session nuit carpe](https://www.amazon.fr/bivvy-carpe/s?k=bivvy+carpe)" },
-      "etang-carpe-nord": { "type": "service-non-amazon", "url": "", "intention": "Annuaire étangs carpe Nord (sans produit Amazon)", "markdown": "[Annuaire étangs Nord]()" },
-      "etang-prive-carpe-region-centre": { "type": "service-non-amazon", "url": "", "intention": "Annuaire étangs carpe Centre (sans produit Amazon)", "markdown": "[Annuaire étangs Centre]()" },
-      "confection-bas-de-ligne-carpe": { "type": "recherche", "url": "https://www.amazon.fr/montage-carpe/s?k=montage+carpe", "intention": "Montage / bas de ligne carpe (line aligner, chod)", "markdown": "[Montage carpe](https://www.amazon.fr/montage-carpe/s?k=montage+carpe)" },
-      "bouillette-carpe-parfum-saison": { "type": "recherche", "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe", "intention": "Bouillettes carpe parfum saison", "markdown": "[Bouillettes carpe](https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe)" },
-      "moulinet-carpe-8000": { "type": "recherche", "url": "https://www.amazon.fr/moulinet-carpe-8000/s?k=moulinet+carpe+8000", "intention": "Moulinet carpe 8000", "markdown": "[Moulinet carpe 8000](https://www.amazon.fr/moulinet-carpe-8000/s?k=moulinet+carpe+8000)" }
+      "canne-carpe-au-coup": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-au-coup/s?k=canne+carpe+au+coup",
+            "label": "Canne carpe au coup (feeder/anglaise)",
+            "intention": "Canne carpe au coup",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-au-coup/s?k=canne+carpe+au+coup",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Canne carpe au coup (feeder/anglaise)",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "ensemble-canne-carpe-moulinet": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ensemble-canne-moulinet-carpe/s?k=ensemble+canne+moulinet+carpe",
+            "label": "Ensembles canne + moulinet complets",
+            "intention": "Ensemble canne + moulinet carpe",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/ensemble-canne-moulinet-carpe/s?k=ensemble+canne+moulinet+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Ensemble canne + moulinet carpe",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "canne-carpe-haut-de-gamme": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-haute-gamme/s?k=canne+carpe+haute+gamme",
+            "label": "Matériel haut de gamme pour pros",
+            "intention": "Canne carpe haut de gamme",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-haute-gamme/s?k=canne+carpe+haute+gamme",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Canne carpe haut de gamme",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "canne-carpe-daiwa": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-daiwa/s?k=canne+carpe+daiwa",
+            "label": "Canne carpe Daiwa (Black Widow)",
+            "intention": "Canne carpe Daiwa",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-daiwa/s?k=canne+carpe+daiwa",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Canne carpe Daiwa (Black Widow)",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "canne-carpe-fox": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-fox/s?k=canne+carpe+fox",
+            "label": "Canne carpe Fox (EOS)",
+            "intention": "Canne carpe Fox",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-fox/s?k=canne+carpe+fox",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Canne carpe Fox (EOS)",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "canne-carpe-10-pieds-decathlon": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-10-pieds-decathlon/s?k=canne+carpe+10+pieds+decathlon",
+            "label": "Canne carpe 10 pieds Decathlon (Caperlan)",
+            "intention": "Canne carpe 10 pieds Decathlon",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/canne-carpe-10-pieds-decathlon/s?k=canne+carpe+10+pieds+decathlon",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Canne carpe 10 pieds Decathlon (Caperlan)",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "etang-prive-carpe-nuit": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bivvy-carpe/s?k=bivvy+carpe",
+            "label": "Matériel session nuit étang privé (bivvy, éclairage)",
+            "intention": "Matériel session nuit carpe",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bivvy-carpe/s?k=bivvy+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Matériel session nuit carpe",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "etang-carpe-nord": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "",
+            "label": "",
+            "intention": "Annuaire étangs carpe Nord (sans produit Amazon)"
+          }
+        }
+      },
+      "etang-prive-carpe-region-centre": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "service-non-amazon",
+            "url": "",
+            "label": "",
+            "intention": "Annuaire étangs carpe Centre (sans produit Amazon)"
+          }
+        }
+      },
+      "confection-bas-de-ligne-carpe": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/montage-carpe/s?k=montage+carpe",
+            "label": "Montage / bas de ligne carpe (line aligner, chod)",
+            "intention": "Montage carpe",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/montage-carpe/s?k=montage+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Montage / bas de ligne carpe",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "bouillette-carpe-parfum-saison": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
+            "label": "Bouillettes carpe parfum saison",
+            "intention": "Bouillettes carpe parfum saison",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/bouillettes-carpe/s?k=bouillettes+carpe",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Bouillettes carpe parfum saison",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "moulinet-carpe-8000": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/moulinet-carpe-8000/s?k=moulinet+carpe+8000",
+            "label": "Voir le produit recommandé",
+            "intention": "Moulinet carpe 8000",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/moulinet-carpe-8000/s?k=moulinet+carpe+8000",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Moulinet carpe 8000",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      },
+      "peche-en-milieu-sauvage": {
+        "cta_blocks": {
+          "critiques_de_choix": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=canne+a+pecher+durable",
+            "label": "Voir le matériel de pêche durable",
+            "intention": "Canne et matériel pêche en milieu sauvage (équipement minimal)",
+            "tag": "monsitein06d7-21"
+          },
+          "conclusion": {
+            "type": "recherche",
+            "url": "https://www.amazon.fr/s?k=canne+a+pecher+durable",
+            "label": "Voir le prix et la disponibilité",
+            "intention": "Matériel pêche en milieu sauvage",
+            "tag": "monsitein06d7-21"
+          }
+        }
+      }
     }
   }
 }

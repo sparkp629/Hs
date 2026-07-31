@@ -1,47 +1,69 @@
-# Prompts d'images pieces-auto (conformes PROMPTS.md — NEWS INSTRUCTIONS + MAJ pédagogique)
+# Prompts images — pieces-auto
+Total articles : 5
+Images prévues : 25
 
-Générés le 2026-07-28. À lancer dès réactivation d'un moteur d'image.
-Chaque image = intention de recherche + TEXTURES + lien PÉDAGOGIQUE
-(tuto changement plaquettes, diagnostic feux, page info compatibilité).
-Aucun vivant, main masculine si main visible.
+## ampoule-phare-homologation — Changer une ampoule : réglage phare et homologation
+Cluster : Éclairage auto
 
-Dossier destination : `apps/pieces-auto/public/media/img-auto/`
+1. Vue complète du produit Changer une ampoule : réglage phare et homologation sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
 
-## changer-plaquettes-soi-meme-outils (tuto : montage)
-### D1 — textures + outils
-Slug : `changer-plaquettes-soi-meme-outils`
-Prompt: close-up of a brake caliper with new brake pads, semi-metallic
-friction material texture, steel backing plate, a torque wrench in a masculine
-hand, on a workshop surface, ultra-realistic macro photography
-Lien péda: montre le montage des plaquettes (tuto outils)
+2. Image annotée des dimensions et caractéristiques de Changer une ampoule : réglage phare et homologation avec mesures inscrites, échelle cohérente
 
-## plaquettes-freins-compatibilite (comparatif)
-### D2 — comparatif références
-Slug : `plaquettes-freins-compatibilite`
-Prompt: two brake pad sets side by side, different backing plate stampings
-and friction compound colours, on a neutral surface, ultra-realistic product
-photography
-Lien péda: compare références (page compatibilité modèle)
+3. Montage ou installation étape par étape pour Changer une ampoule : réglage phare et homologation, mains masculines visibles à chaque étape, arrière-plan lisible
 
-## ampoule-phare-homologation (tuto : faisceau/marquage)
-### D3 — texture + marquage E
-Slug : `ampoule-phare-homologation`
-Prompt: close-up of a headlight bulb base showing the "E" homologation mark
-etched on glass, metal contacts, held by a masculine hand, ultra-realistic
-macro photography
-Lien péda: montre le marquage E (page homologation)
+4. Démontage, entretien ou remplacement d'une pièce de Changer une ampoule : réglage phare et homologation, gros plan sur les détails, sens de rotation indiqué
 
-## diagnostiquer-feux-defectueux (page info : diagnostic)
-### D4 — texture connecteur
-Slug : `diagnostiquer-feux-defectueux`
-Prompt: close-up of a headlight connector, weathered plastic housing, metal
-pins with slight oxidation, on a neutral surface, ultra-realistic detail
-photography
-Lien péda: montre le point de contrôle (page diagnostic)
+5. Résultat obtenu avec Changer une ampoule : réglage phare et homologation ou comparaison avant/après, conditions reproductibles
 
-## pare-chocs-entretien (page info : peinture/brut)
-### D5 — texture peint vs brut
-Slug : `pare-chocs-entretien`
-Prompt: two bumper corners side by side: one painted matte finish, one raw
-black plastic texture, on a neutral surface, ultra-realistic product photography
-Lien péda: compare peint vs brut (page entretien)
+## changer-plaquettes-soi-meme-outils — Changer ses plaquettes de frein soi-même : outils et étapes
+Cluster : Freinage auto
+
+1. Vue complète du produit Changer ses plaquettes de frein soi-même : outils et étapes sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Changer ses plaquettes de frein soi-même : outils et étapes avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Changer ses plaquettes de frein soi-même : outils et étapes, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Changer ses plaquettes de frein soi-même : outils et étapes, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Changer ses plaquettes de frein soi-même : outils et étapes ou comparaison avant/après, conditions reproductibles
+
+## diagnostiquer-feux-defectueux — Diagnostiquer des feux défectueux : causes et vérifications
+Cluster : Éclairage auto
+
+1. Vue complète du produit Diagnostiquer des feux défectueux : causes et vérifications sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Diagnostiquer des feux défectueux : causes et vérifications avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Diagnostiquer des feux défectueux : causes et vérifications, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Diagnostiquer des feux défectueux : causes et vérifications, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Diagnostiquer des feux défectueux : causes et vérifications ou comparaison avant/après, conditions reproductibles
+
+## pare-chocs-entretien — Pare-chocs et carrosserie : prix et pièces d'usure
+Cluster : Carrosserie & entretien
+
+1. Vue complète du produit Pare-chocs et carrosserie : prix et pièces d'usure sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Pare-chocs et carrosserie : prix et pièces d'usure avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Pare-chocs et carrosserie : prix et pièces d'usure, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Pare-chocs et carrosserie : prix et pièces d'usure, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Pare-chocs et carrosserie : prix et pièces d'usure ou comparaison avant/après, conditions reproductibles
+
+## plaquettes-freins-compatibilite — Plaquettes de frein : compatibilité par modèle et niveau
+Cluster : Freinage auto
+
+1. Vue complète du produit Plaquettes de frein : compatibilité par modèle et niveau sous plusieurs angles, sur fond neutre, mains masculines tenues à la lumière
+
+2. Image annotée des dimensions et caractéristiques de Plaquettes de frein : compatibilité par modèle et niveau avec mesures inscrites, échelle cohérente
+
+3. Montage ou installation étape par étape pour Plaquettes de frein : compatibilité par modèle et niveau, mains masculines visibles à chaque étape, arrière-plan lisible
+
+4. Démontage, entretien ou remplacement d'une pièce de Plaquettes de frein : compatibilité par modèle et niveau, gros plan sur les détails, sens de rotation indiqué
+
+5. Résultat obtenu avec Plaquettes de frein : compatibilité par modèle et niveau ou comparaison avant/après, conditions reproductibles
+

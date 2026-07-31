@@ -22,11 +22,11 @@ Surchauffe/court-circuit : avertissement avant le prix. BMS intégré recommand�
 - **Capacité (Ah / Wh)** : [[DONNÉE: LiFePO4 capacité Wh]] à confirmer par modèle.
 - **Tension** : 12 V standard en nomade.
 - **Courant de décharge max** : pour un onduleur puissant.
-- **BMS** : protections surcharge, décharge profonde, court-circuit, équilibrage.
+- **BMS** : protections surcharge, décharge profonde, court-circuit, équilibrage. Le régulateur MPPT participe à cette protection — voir [MPPT vs PWM](/mppt-vs-pwm) et le [kit solaire complet](/kit-solaire-200w).
 
 ## 4. Dimensionnement avec marge
 
-Capacité utile = consommation quotidienne Wh / (profondeur de décharge autorisée × 0,8 de marge). La LiFePO4 supporte ~80 % de décharge, mais on garde une marge.
+Capacité utile = consommation quotidienne Wh / (profondeur de décharge autorisée × 0,8 de marge). La LiFePO4 supporte ~80 % de décharge, mais on garde une marge. Voir [dimensionnement du kit solaire](/kit-solaire-200w).
 
 ## 5. Entretien
 

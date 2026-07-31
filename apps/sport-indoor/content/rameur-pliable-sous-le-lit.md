@@ -18,3 +18,7 @@ Plus le rangement est compact, plus il faut vérifier :
 ## Notre réponse courte
 
 Le range-sous-le-lit gagne sur l'encombrement mais réduit l'amplitude ; mesurez la hauteur sous votre lit avant tout.
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+

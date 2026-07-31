@@ -5,7 +5,7 @@ cluster: "Annuaire étangs"
 updated: "2026-07-27"
 ---
 
-Trouver le bon plan d'eau fait la moitié du plaisir. Voici comment repérer un étang no-kill adapté à votre niveau.
+Trouver le bon plan d'eau fait la moitié du plaisir. Voici comment repérer un étang no-kill adapté à votre niveau. Pour une préparation complète, voir [commencer la pêche à la carpe](/etang-carpe-debutant).
 
 ## 1. Critères de choix
 

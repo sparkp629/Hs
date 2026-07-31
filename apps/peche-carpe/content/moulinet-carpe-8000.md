@@ -7,7 +7,7 @@ updated: "2026-07-28"
 
 ## Le 8000 a un usage précis
 
-Le moulinet 8000 sert la grande distance et le combat long sur gros poissons. Sur une canne 3lb, il déséquilibre.
+Le moulinet 8000 sert la grande distance et le combat long sur gros poissons. Sur une canne 3lb, il déséquilibre. Voir le [guide complet du moulinet carpe](/moulinet-carpe-comment-choisir) et [choix de canne par distance](/canne-carpe-distance).
 
 ## Critères
 

@@ -45,3 +45,8 @@ En randonnée, la source la plus proche n'est pas forcément potable. Filtrer l'
 ## 6. Avertissement
 
 Le matériel ne remplace pas une formation. Reconnaissance des sources, premiers secours, algues/toxines locale : renseignez-vous avant le départ.
+
+## Voir aussi
+
+- [filtre à eau de survie](/filtre-eau-survie)
+- [réserve d'eau de survie](/reserve-eau-survie)

@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { InterSiteLinks } from "@/components/InterSiteLinks";
 import type { Metadata } from "next";
 import { getAllSlugs, getArticle } from "@/lib/content";
 import { pageMetadata, articleJsonLd } from "@/lib/seo";
@@ -6,7 +7,16 @@ import { AffiliateDisclosure } from "@/components/AffiliateDisclosure";
 import { AffiliateCta } from "@/components/AffiliateCta";
 import Link from "next/link";
 import { ArticleEnhancements } from "@/components/ArticleEnhancements";
-import { merchantLink } from "@/lib/affiliate";
+import { merchantLink, ctaLabel } from "@/lib/affiliate";
+// === Stratégie CTA multiple - injecté par système d'orchestration ===
+const CTA_BLOCKS: Record<string, string[]> = {
+  "pieces-auto": ["critiques_de_choix", "conclusion"],
+};
+const CTA_TITLES: Record<string, { eyebrow: string; title: string; text: string }> = {
+  critiques_de_choix: { eyebrow: "Matériel testé · Amazon", title: "Notre sélection éditoriale", text: "Voici le matériel que nous avons retenu après comparaison des critères pratiques et du rapport qualité/prix." },
+  conclusion: { eyebrow: "Lien rémunéré · Amazon", title: "Besoin de passer à l'action ?", text: "Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide." }
+};
+// === Fin stratégie CTA ===
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -37,7 +47,31 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
       <AffiliateDisclosure />
       <ArticleEnhancements slug={article.slug} title={article.title} description={article.description} />
       <div dangerouslySetInnerHTML={{ __html: article.html }} />
-      <AffiliateCta eyebrow="Lien rémunéré · Amazon" title="Besoin de passer à l’action ?" text="Vérifiez les options disponibles chez le marchand après avoir comparé les critères de ce guide." href={merchantLink(article.slug)} label="Voir le prix et la disponibilité" />
+      {(() => {
+  const blocks = CTA_BLOCKS["pieces-auto"] || [];
+  return blocks
+    .filter((b) => {
+      const link = merchantLink(article.slug, b, "pieces-auto");
+      return link && link.length > 0;
+    })
+    .map((b) => {
+      const link = merchantLink(article.slug, b, "pieces-auto");
+      const label = ctaLabel(article.slug, b, "pieces-auto");
+      const { eyebrow, title, text } = CTA_TITLES[b] || CTA_TITLES["conclusion"];
+      return (
+        <AffiliateCta
+          key={b}
+          block={b}
+          eyebrow={eyebrow}
+          title={title}
+          text={text}
+          href={link}
+          label={label}
+        />
+      );
+    });
+})()}
+      <InterSiteLinks slug={article.slug} siteKey="pieces-auto" />
     </article>
     <aside className="article-aside"><div className="aside-box"><strong>Dans ce guide</strong><p>Une réponse claire, des étapes concrètes et les erreurs fréquentes à éviter.</p><span>Lecture : 6–9 min</span></div><Link className="aside-help" href="/ampoule-phare-homologation"><small>À lire aussi</small><strong>Choisir une ampoule homologuée</strong><span>Voir le guide →</span></Link></aside>
     </div>

@@ -25,7 +25,7 @@ Poser et suivre un kit solaire en van ne demande pas d'être électricien, mais 
 
 ## 4. Dimensionnement avec marge
 
-Capacité batterie = consommation Wh / profondeur décharge × 1,2. Puissance panneau = consommation Wh / heures soleil × 1,2. Voir [[DONNÉE: conso van Wh]] et [[DONNÉE: heures soleil]] à confirmer.
+Capacité batterie = consommation Wh / profondeur décharge × 1,2. Puissance panneau = consommation Wh / heures soleil × 1,2. Voir [dimensionnement du kit solaire](/kit-solaire-200w) et [batterie LiFePO4](/batterie-lifepo4). Voir [[DONNÉE: conso van Wh]] et [[DONNÉE: heures soleil]] à confirmer.
 
 ## 5. Entretien
 

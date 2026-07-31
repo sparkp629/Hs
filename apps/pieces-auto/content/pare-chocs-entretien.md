@@ -27,7 +27,7 @@ La carrosserie et l'entretien courant forment le cœur de la récurrence auto : 
 ## 3. Pièces d'usure courantes
 
 - **Filtres** (huile, air, habitacle) : à intervalles réguliers selon le carnet d'entretien.
-- **Plaquettes / ampoules** : à surveiller, usure liée au kilométrage.
+- **Plaquettes / ampoules** : à surveiller, usure liée au kilométrage. Voir [plaquettes de frein : compatibilité](/plaquettes-freins-compatibilite) et [changer une ampoule](/ampoule-phare-homologation).
 - **Liquides** (frein, lave-glace) : contrôle visuel périodique.
 
 ## 4. Récurrence

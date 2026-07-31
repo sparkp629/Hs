@@ -19,4 +19,8 @@ Go Sport propose des rameurs pliables d'entrée de gamme, souvent destinés à u
 
 Le rameur Go Sport convient à un usage découverte ; pour un entraînement régulier, privilégiez résistance magnétique et charge max confirmée.
 
+## Voir aussi
+
+- [rameur pliable : guide complet](/rameur-pliable-epaisseur)
+
 > Placeholders : modèle Go Sport exact, charge max → `provenance` + `verifiedAt` ([[DONNÉE: rameur Go Sport ref X]]).

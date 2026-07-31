@@ -4,7 +4,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
-APP_DIR="$ROOT/apps/aquariophilie"
+APP_DIR="$ROOT/apps/pieces-auto"
 ENV_FILE="$ROOT/.env"
 
 # 1) Charger le token depuis .env si présent
@@ -20,7 +20,7 @@ if [ -z "${VERCEL_TOKEN:-}" ]; then
 fi
 
 # 2) Pré-vol : avertir si des TODO légaux/domaine subsistent (n'empêche pas un déploiement de test)
-if grep -q '"TODO' "$APP_DIR/config.json" || grep -q 'aquaguide.example' "$APP_DIR/config.json"; then
+if grep -q '"TODO' "$APP_DIR/config.json" || grep -q 'autoguide.example' "$APP_DIR/config.json"; then
   echo "⚠️  Placeholders détectés dans config.json (domaine / amazon_tag / éditeur)."
   echo "    OK pour un déploiement de TEST (URL *.vercel.app), à compléter avant la prod."
 fi

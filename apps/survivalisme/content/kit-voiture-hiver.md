@@ -24,4 +24,10 @@ Une panne en zone isolée par grand froid expose à un risque réel. Le kit voit
 
 Le kit voiture hiver couvre chaleur + éclairage + énergie ; un oubli en zone isolée est un risque réel, pas une gêne.
 
+## Voir aussi
+
+- [batterie portable de secours](/batterie-portable-secours)
+- [éclairage de secours](/eclairage-secours)
+- [couverture de survie](/couverture-survie)
+
 > Placeholders : contenu kit voiture, température min → `provenance` + `verifiedAt` ([[DONNÉE: kit voiture hiver contenu]]).

@@ -24,4 +24,9 @@ Le kit d'urgence familial vise les premières heures d'une coupure ou d'une pert
 
 Le kit familial couvre eau + nourriture + éclairage pour quelques jours ; un matériel testé vaut mieux qu'un stock théorique.
 
+## Voir aussi
+
+- [liste de courses préparation crise](/liste-courses-preparation-crise)
+- [sac d'urgence 72h](/sac-urgence-72h)
+
 > Placeholders : contenance kit, poids → `provenance` + `verifiedAt` ([[DONNÉE: kit urgence familial contenu]]).

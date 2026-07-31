@@ -20,9 +20,9 @@ Exemple de dimensionnement (valeurs à confirmer par modèle) :
 
 ## 2. Composants
 
-- **Panneau** : 100–200 W selon usage.
-- **Régulateur MPPT** : meilleur rendement que PWM.
-- **Batterie LiFePO4** : sûre, cycles nombreux.
+- **Panneau** : 100–200 W selon usage. Voir [panneau solaire pliable ou rigide](/panneau-solaire-pliable-ou-rigide) pour choisir le type.
+- **Régulateur MPPT** : meilleur rendement que PWM. Voir [MPPT vs PWM](/mppt-vs-pwm) pour le dimensionner.
+- **Batterie LiFePO4** : sûre, cycles nombreux. Voir [sécurité et cycles de la batterie](/batterie-lifepo4).
 
 ## 3. Critères de choix
 
@@ -41,8 +41,8 @@ LiFePO4 : risque surcharge/court-circuit → avertissement avant le prix. Dimens
 
 - Sous-dimensionner la batterie (« 100 W suffiront »).
 - Oublier la marge de sécurité hivernale.
-- Brancher un panneau 24 V sur une batterie 12 V sans régulateur MPPT.
-- Négliger la section des câbles (chute de tension, échauffement).
+- Brancher un panneau 24 V sur une batterie 12 V sans régulateur MPPT. Voir [MPPT vs PWM](/mppt-vs-pwm).
+- Négliger la section des câbles (chute de tension, échauffement). Voir [installation solaire van](/entretien-installation-solaire-van).
 
 ## 6. FAQ
 

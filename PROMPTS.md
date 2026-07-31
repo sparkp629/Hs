@@ -2991,3 +2991,66 @@ Une banner pour exposer les noms des marques partenaires, même s'il n'y en a qu
 Le projet à avancer, 6 nouvelles niches ont été ajouter dans le fichier PROMPS.MD, il faut que tu me fasse leur anlayse seo uniquement.
 
 Approfondie la recherche de mots-clés pp5ur trouver des gros volumes de recherche de LSI et des potentiels gros volumes de recherche avec des fautes de syntaxe.
+
+Je pensais plutôt diminuer les informations textuels du site aquariophilie, ainsi que les autres sites qui seront fait dans le futur, en présentant de manière beaucoup plus intuitive les réponses aux intentions, par des images illustratives décisionnelles. Par exemple, une image d'un filtre adapté avec un émoji de validation vs à côté une autre image d'un filtre non adapté, avec un émoji croix rouge représentant la non validation. Autre exemple pour une manoeuvre d'installation de filtre, même principe, les choses à faire et celles à ne pas faire, en les présentant de la même manière intuitive. Selon les infos dans le fichier data/classement-final.md à la racine, et précise le choix de l'UI et UX et justifie ton choix.
+Compare le design des sites concurrent pour décrire brièvement comment l'UI et l'UX aux intentions des internautes et précise ces informations dans un nouveau fichier spécifique json.
+
+Idée d'une logique très efficace : remplacer une partie des explications longues par des réponses visuelles avec des légendes explicatives, très concises, permettant de faciliter la compréhension intuitivement, et donc, la décision d’agir du visiteur, en fonction de son intention et de son positionnement dans le funnel (selon la page).
+Voici  par ex 20 brèves illustrations de modèles UI/UX adaptés à un site de niche comme l’aquariophilie.
+Comparaison visuelle “adapté / non adapté”
+Deux images côte à côte avec ✅ et ❌.
+Exemple de légendes : filtre externe adapté à un aquarium de 200 litres face à un petit filtre interne insuffisant.
+Les choses : “À faire / À éviter”
+Chaque conseil est présenté dans une section illustrée verte ou rouge.
+Exemple : placer la sortie du filtre près de la surface ✅ ; la diriger vers le fond sans remous ❌.
+Sélecteurs visuels interactifs selon le besoin.
+L’internaute choisit directement son intention parmi plusieurs images / icônes.
+Exemple : « Eau trouble », « Algues », « Poissons malades », « Choisir un filtre », « Démarrer un aquarium ».
+Assistant interactif de choix, étape par étape.
+Une question simple et courte est affichée à chaque écran, avec des réponses illustrées.
+Exemple : volume de l’aquarium → type de population → niveau de plantation → filtres recommandés.
+Arbre de décision interactif.
+Le visiteur suit un parcours de questions en cliquant sur « oui » ou « non », il faut néanmoins être créatif quant à la nature des questions, conformément au besoin, pour faciliter son parcours utilisateur jusqu'au CTA.
+Exemple : « Le débit du filtre a-t-il diminué ? » → vérifier la mousse → nettoyer les tuyaux → contrôler la pompe.
+Schéma d’installation annoté
+Une image complète de l’aquarium indique visuellement où placer chaque équipement.
+Exemple : aspiration du filtre, rejet, chauffage, thermomètre et diffuseur de CO₂.
+Image avec zones cliquables
+Chaque partie d’un aquarium peut être sélectionnée pour afficher une explication ciblée.
+Exemple : cliquer sur le filtre pour voir son entretien, ou sur le sol pour connaître son épaisseur recommandée.
+Tutoriel visuel sous forme de séquence
+Une action est décomposée en quatre à six illustrations numérotées.
+Exemple : amorcer un filtre externe, raccorder les tuyaux, remplir la cuve et lancer la pompe.
+Avant / après avec curseur interactif
+Le visiteur déplace un curseur pour comparer deux états.
+Exemple : aquarium avant et après correction de l’éclairage ou traitement d’une invasion d’algues.
+Matrice de compatibilité visuelle
+Un tableau utilise des photos, des couleurs et des symboles plutôt que de longs textes.
+Exemple : compatibilité entre crevettes, bettas, guppys, corydoras et poissons territoriaux.
+Indicateur de compatibilité immédiat
+Après avoir sélectionné deux espèces ou deux équipements, un résultat apparaît :
+✅ compatible, ⚠️ possible sous conditions ou ❌ déconseillé.
+Système de feux tricolores
+Les valeurs techniques sont interprétées automatiquement.
+Exemple : nitrates à 10 mg/l en vert, 30 mg/l en orange et 60 mg/l en rouge.
+Jauge visuelle de dimensionnement
+Une jauge montre si un équipement est sous-dimensionné, correct ou surdimensionné.
+Exemple : filtre de 400 l/h pour un aquarium de 150 litres : « débit probablement insuffisant ».
+Calculateur avec résultat illustré
+L’utilisateur renseigne quelques données et reçoit une recommandation graphique.
+Exemple : volume réel du bac, puissance du chauffage, quantité de sol ou débit de filtration nécessaire.
+Cartes de profils d’utilisateurs
+Le contenu est organisé selon le niveau ou l’objectif du visiteur.
+Exemple : « Mon premier aquarium », « Aquarium planté », « Élevage de crevettes » ou « Aquariophile expérimenté ».
+Photos d’erreurs fréquentes
+Une galerie présente les erreurs réelles les plus communes avec une correction visuelle.
+Exemple : aquarium surpeuplé ❌, plantes encore dans leurs pots ❌, chauffage entièrement immergé ✅.
+Superposition transparente “bonne position”
+Une silhouette ou une zone colorée montre la position correcte d’un élément.
+Exemple : emplacement idéal de la canne d’aspiration et de la sortie du filtre pour obtenir une bonne circulation.
+Checklist visuelle de validation
+Le visiteur coche les éléments nécessaires avant une action.
+Exemple avant l’introduction des poissons : aquarium cyclé, nitrites à zéro, température stable et acclimatation préparée.
+Résumé décisionnel fixe à l’écran
+Pendant la lecture, une petite fiche reste visible avec les informations essentielles.
+Exemple : « Pour 120 litres : filtre conseillé 600–900 l/h, chauffage 100 W, entretien toutes les deux à quatre semaines ».

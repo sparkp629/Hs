@@ -21,7 +21,11 @@ Les restrictions ci-dessus s'appliquent avant même de chercher une date. Pourqu
 - **Poids maximum** : entre 90 et 100 kg tout équipé, selon la voilure et le moniteur.
 - **Restrictions médicales** : grossesse, opération récente, problèmes cardiaques ou de dos à déclarer. Le certificat médical peut être exigé.
 
-## 2. Critères de choix du prestataire
+## 2. Choisir son centre par région
+
+Avant de réserver, identifiez le centre le plus adapté à votre région — altitude, météo et vue influencent l'expérience. Décortiquons les [critères de choix d'un centre de saut par région](/choisir-centre-parachute-region).
+
+## 3. Critères de choix du prestataire
 
 Ne vous fiez pas au seul tarif. Un bon prestataire se repère à plusieurs signes :
 
@@ -31,15 +35,13 @@ Ne vous fiez pas au seul tarif. Un bon prestataire se repère à plusieurs signe
 4. **Transparence** : limites d'âge et de poids clairement affichées, pas enfouies dans les CGV.
 5. **Conditions météo** : un pro vous explique qu'un saut peut être reporté pour le vent ou la pluie, sans surcoût injustifié.
 
-## 3. Choix par département
-
-Commencez par la proximité : un centre à moins de deux heures de route évite le stress du jour J. Comparez ensuite la note de la structure et le nombre de créneaux proposés.
+## 4. Choix par département : un centre à moins de deux heures de route évite le stress du jour J. Comparez ensuite la note de la structure et le nombre de créneaux proposés.
 
 > **Disponibilités** — Nous distinguons toujours une disponibilité **« confirmée »** (créneau garanti, encadrant présent) d'une disponibilité **« indicative »** (créneau probable selon météo et affluence). Aucune disponibilité n'est inventée : en cas de doute, le prestataire confirme par téléphone.
 
-## 4. Préparation du saut
+## 5. Préparation du saut
 
-La veille et le jour J, quelques règles simples améliorent l'expérience :
+La veille et le jour J, quelques règles simples améliorent l'expérience. Pour la checklist complète, voir [préparer son premier saut en parachute](/preparer-premier-saut-parachute).
 
 - **Sommeil** : une nuit correcte réduit le stress.
 - **Tenue** : baskets fermées, vêtements confortables, pas de bijoux ni de objet lâche.
@@ -47,7 +49,7 @@ La veille et le jour J, quelques règles simples améliorent l'expérience :
 - **Documents** : pièce d'identité, autorisation parentale si mineur.
 - **Météo** : prévoyez une demi-journée de marge, le report est fréquent.
 
-## 5. FAQ
+## 6. FAQ
 
 **Faut-il savoir sauter ou avoir un brevet ?** Non. En tandem, le moniteur commande tout. Vous profitez du paysage.
 
